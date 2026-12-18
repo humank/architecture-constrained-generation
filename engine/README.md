@@ -158,9 +158,9 @@ A sensor never throws: a missing or malformed artifact is a finding.
 ```bash
 cd engine && bun run test        # 97 tests: the engine, on fixtures that are not the sample,
                                  #   including one full init→done conductor loop
-cd engine && bun run test:sample # 201 tests: the coffeeshop, including its deliberate reds
-cd engine && bun run test:all    # 298
-cd engine && bunx tsc --noEmit
+cd engine && bun run test:sample # 202 tests: the coffeeshop, including its deliberate reds
+cd engine && bun run test:all    # 299
+cd engine && bun run typecheck
 ```
 
 The coffeeshop `.arch/` is the regression fixture. Tests that write use a scratch clone

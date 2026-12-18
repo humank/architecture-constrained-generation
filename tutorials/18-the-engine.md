@@ -385,9 +385,9 @@ before trusting a green board.
 cd engine && bun install         # once
 
 bun run test                     # 97 tests: the engine, on fixtures that are NOT the sample
-bun run test:sample              # 201 tests: the coffeeshop, including its deliberate reds
-bun run test:all                 # 298
-bunx tsc --noEmit
+bun run test:sample              # 202 tests: the coffeeshop, including its deliberate reds
+bun run test:all                 # 299
+bun run typecheck
 ```
 
 The split matters. `bun run test` runs against two fixture domains deliberately unlike the

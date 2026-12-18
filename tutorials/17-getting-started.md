@@ -338,7 +338,7 @@ architecture-constrained-generation/
 │   │   ├── intent.ts              # Write isolation
 │   │   └── sensors/               # 23 sensors + registry
 │   ├── hooks/                     # PreToolUse / Stop / PreCompact
-│   └── tests/                     # 298 tests; 2 fixture domains unlike the sample
+│   └── tests/                     # 299 tests; 2 fixture domains unlike the sample
 ├── artifact-schemas/              # What the sensors validate against
 ├── knowledge-base/                # 50+ methodology documents
 ├── docs/

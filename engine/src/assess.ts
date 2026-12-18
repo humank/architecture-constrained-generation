@@ -5,6 +5,7 @@ import { parse, stringify } from "yaml";
 import { archDir, repoRoot } from "./paths.ts";
 import { loadState, now, saveState } from "./state.ts";
 import { audit } from "./audit.ts";
+import { assertEngineWrite } from "./guard.ts";
 
 export interface AssessmentDoc {
   id: string;
@@ -72,6 +73,9 @@ export function lockAssessment(id: string, root = repoRoot()): AssessmentDoc {
   const required = REQUIRED[id] ?? [];
   const missing = required.filter((k) => doc.answers?.[k] == null || doc.answers[k] === "");
   if (missing.length) throw new Error(`Cannot lock ${id}: missing ${missing.join(", ")}`);
+  // Refuse before touching the file: saveState below would refuse anyway, and an
+  // assessment that says `locked` while the state records no lock is a half-lock.
+  assertEngineWrite(assessmentPath(id, root));
   doc.status = "locked";
   doc.locked_at = now();
   doc.fingerprint = fingerprintAnswers(doc.answers);

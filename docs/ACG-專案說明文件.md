@@ -384,9 +384,9 @@ bun engine/src/acg.ts profile                       # 生態系相關的感測�
 ```bash
 cd engine
 bun run test          # 97 個：引擎本身，跑在「不是範例」的兩個 fixture 領域上
-bun run test:sample   # 201 個：咖啡店，含它故意的紅燈
-bun run test:all      # 298
-bunx tsc --noEmit
+bun run test:sample   # 202 個：咖啡店，含它故意的紅燈
+bun run test:all      # 299
+bun run typecheck
 ```
 
 兩個 fixture 領域刻意跟範例不一樣：一個包裹櫃系統（有 UI、有雲、英文），一個 ETL 批次管線（沒有 UI、沒有雲、Python、**中文領域語彙**）。只在咖啡店上會過的東西，就是咖啡店形狀的假設。

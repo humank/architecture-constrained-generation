@@ -184,7 +184,7 @@ architecture-constrained-generation/
 │   ├── data/profiles/            # where each stack keeps its values
 │   ├── hooks/                    # PreToolUse / Stop / PreCompact
 │   ├── data/                     # phase-graph.yaml, scopes.yaml
-│   └── tests/                    # 298 tests, no network; 2 non-sample fixture domains
+│   └── tests/                    # 299 tests, no network; 2 non-sample fixture domains
 ├── artifact-schemas/             # JSON Schema / YAML schema per artifact
 ├── examples/
 │   └── coffeeshop-requirements.md # Complete example requirements

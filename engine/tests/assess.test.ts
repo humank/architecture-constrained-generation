@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, test } from "bun:test";
-import { rmSync } from "node:fs";
+import { readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import {
   fingerprintAnswers,
@@ -53,6 +53,25 @@ describe("lockAssessment", () => {
     expect(locked.status).toBe("locked");
     expect(locked.fingerprint).toMatch(/^[0-9a-f]{64}$/);
     expect(loadState(root).locks["assessment-2"]?.fingerprint).toBe(locked.fingerprint!);
+  });
+
+  test("without the engine marker the lock is refused before the assessment is touched", () => {
+    const root = scratch();
+    const doc = readArch<Record<string, unknown>>(root, "assessment-2.yaml");
+    doc.status = "draft";
+    doc.fingerprint = null;
+    writeArch(root, "assessment-2.yaml", doc);
+    const before = readFileSync(join(root, ".arch", "assessment-2.yaml"), "utf8");
+    const previous = process.env.ACG_ENGINE;
+    delete process.env.ACG_ENGINE;
+    try {
+      expect(() => lockAssessment("assessment-2", root)).toThrow(/owned by acg\.ts/);
+    } finally {
+      process.env.ACG_ENGINE = previous;
+    }
+    // A half-lock — the file says locked, the state has no lock — is worse than none.
+    expect(readFileSync(join(root, ".arch", "assessment-2.yaml"), "utf8")).toBe(before);
+    expect(loadState(root).locks["assessment-2"]).toBeUndefined();
   });
 
   test("a missing required answer refuses the lock", () => {
