@@ -1,5 +1,5 @@
-import { existsSync, lstatSync, readlinkSync, realpathSync, statSync } from "node:fs";
-import { basename, dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { existsSync, lstatSync, readlinkSync, statSync } from "node:fs";
+import { basename, dirname, isAbsolute, join, parse, relative, resolve, sep } from "node:path";
 import { orderedPhases, phaseById } from "./graph.ts";
 import { loadState } from "./state.ts";
 import { repoRoot, statePath } from "./paths.ts";
@@ -75,9 +75,14 @@ export function checkWrite(path: string, root = repoRoot()): WriteVerdict {
   let resolved: string;
   let fold: boolean;
   try {
-    const realRoot = realpathSync(resolve(root));
-    fold = caseInsensitiveFs(realRoot);
-    resolved = norm(repoRelative(realPathOf(resolve(root, path)), realRoot, fold));
+    const realRoot = realPathOf(resolve(root));
+    // Never `resolve(root, path)` here: that collapses `<symlink>/..` lexically, which is
+    // not what the kernel does with it. The raw string goes to the walker.
+    const real = realPathOf(isAbsolute(path) ? path : `${resolve(root)}${sep}${path}`);
+    // Each lookup folds case or not according to the file system it lands on, so fold
+    // if either the repo or the target's nearest existing directory is case-insensitive.
+    fold = caseInsensitiveFs(realRoot) || caseInsensitiveFs(nearestExisting(real));
+    resolved = norm(repoRelative(real, realRoot, fold));
   } catch (err) {
     // Fails closed. A path the guard cannot resolve is a path it cannot vouch for;
     // "does not exist yet" is already handled inside realPathOf and never lands here.
@@ -195,78 +200,133 @@ function repoRelative(abs: string, base: string, foldCase: boolean): string {
 }
 
 /**
- * Most symlinks followed by hand along a dangling chain. As with Linux's MAXSYMLINKS (40),
- * the 40th link is still followed and needing a 41st is ELOOP.
+ * Most symlinks followed while resolving one path. As with Linux's MAXSYMLINKS (40), the
+ * 40th link is still followed and needing a 41st is ELOOP.
  */
 const MAX_LINK_HOPS = 40;
 
 /**
- * Where a write to `abs` would land, symlinks followed.
+ * Where a write to `path` (absolute, not normalised) would land, resolved the way the
+ * kernel resolves it: one component at a time, left to right, following each symlink
+ * before the next component is looked up. `<link>/..` is therefore the parent of the
+ * link's *target*, never the directory holding the link — `path.resolve` collapses it
+ * lexically, and that let `notes/disc/../acg-state.yaml` (disc -> .arch/01-discovery)
+ * read as `notes/acg-state.yaml` while the write landed on the engine state file.
  *
- * An existing target is `realpath`ed. A target that does not exist yet is the realpath of
- * its nearest existing ancestor with the rest appended — except that a dangling symlink on
- * the way is followed, not appended: writing through `docs/x.md -> ../.arch/audit/new.md`
- * creates the audit file. Any error other than "does not exist" is thrown.
+ * Once a component does not exist the rest is appended as written: it is what the write
+ * will create, and a directory created on the way is not a symlink, so `..` after it is
+ * plain. A dangling symlink is followed like any other, because writing through it
+ * creates its target. Errors other than "does not exist" are thrown, as is ELOOP after
+ * MAX_LINK_HOPS links.
  */
-export function realPathOf(abs: string): string {
-  let current = abs;
-  const rest: string[] = [];
+export function realPathOf(path: string): string {
+  const { root } = parse(path);
+  if (!root) throw Object.assign(new Error(`not an absolute path: ${path}`), { code: "EINVAL" });
+  const pending = components(path.slice(root.length));
+  let current = root;
+  let missing = false; // `current` does not exist; everything from here on is appended
+  let isDir = true;
   let hops = 0;
-  for (;;) {
-    try {
-      return join(realpathSync(current), ...rest);
-    } catch (err) {
-      if (errorCode(err) !== "ENOENT") throw err;
-    }
-    let link: string | null = null;
-    try {
-      if (lstatSync(current).isSymbolicLink()) link = readlinkSync(current);
-    } catch (err) {
-      if (errorCode(err) !== "ENOENT") throw err;
-    }
-    if (link !== null) {
-      if (++hops > MAX_LINK_HOPS) {
-        throw Object.assign(new Error(`too many links: ${abs}`), { code: "ELOOP" });
-      }
-      current = resolve(dirname(current), link);
+  while (pending.length > 0) {
+    const name = pending.shift()!;
+    if (name === ".") continue;
+    if (name === "..") {
+      if (!missing && !isDir) throw enotdir(current);
+      current = dirname(current);
+      isDir = true;
       continue;
     }
-    const parent = dirname(current);
-    if (parent === current) return join(current, ...rest);
-    rest.unshift(basename(current));
-    current = parent;
+    const next = join(current, name);
+    if (missing) {
+      current = next;
+      continue;
+    }
+    if (!isDir) throw enotdir(current);
+    let stat;
+    try {
+      stat = lstatSync(next);
+    } catch (err) {
+      if (errorCode(err) !== "ENOENT") throw err;
+      missing = true;
+      current = next;
+      continue;
+    }
+    if (stat.isSymbolicLink()) {
+      if (++hops > MAX_LINK_HOPS) {
+        throw Object.assign(new Error(`too many links: ${path}`), { code: "ELOOP" });
+      }
+      const target = readlinkSync(next);
+      const targetRoot = parse(target).root;
+      // An absolute target restarts from its own root; a relative one from the link's
+      // directory, which is `current` and already real.
+      if (targetRoot) current = targetRoot;
+      pending.unshift(...components(target.slice(targetRoot.length)));
+      isDir = true;
+      continue;
+    }
+    current = next;
+    isDir = stat.isDirectory();
   }
+  return current;
 }
+
+/** `/` everywhere; a backslash too on Windows only, since elsewhere it is a legal filename byte. */
+const SEPARATORS = sep === "\\" ? /[\\/]+/ : /\/+/;
+
+function components(rest: string): string[] {
+  return rest.split(SEPARATORS).filter((c) => c !== "");
+}
+
+function enotdir(at: string): Error {
+  return Object.assign(new Error(`not a directory: ${at}`), { code: "ENOTDIR" });
+}
+
+/** The deepest directory of a real (symlink-free, normalised) path that exists. */
+function nearestExisting(real: string): string {
+  let dir = real;
+  while (!existsSync(dir) && dirname(dir) !== dir) dir = dirname(dir);
+  return dir;
+}
+
+/** The part of `statSync` the case probe needs; injectable so tests can fake a mount. */
+type StatFn = (path: string) => { dev: number | bigint; ino: number | bigint };
 
 /**
  * Whether the file system holding `dir` ignores case.
  *
  * Probed, not assumed from the platform: macOS volumes can be case-sensitive, Linux can
- * mount case-insensitive ones, and Windows folds case per directory. The probe flips the
- * case of an existing name and asks whether that opens the same file.
+ * mount case-insensitive ones, and Windows folds case per directory. The probe takes the
+ * nearest component of `dir` that has an ASCII letter, flips its case, and asks whether
+ * that opens the same file.
+ *
+ * A component only counts if both it and its parent are on `dir`'s device: the lookup of
+ * a name happens in its parent, so a mount point's name is judged by the file system it
+ * is mounted on, not the one it holds. When no component qualifies the answer is "yes":
+ * folding when it was not needed refuses a few more paths; not folding when it was needed
+ * lets `.ARCH/acg-state.yaml` through.
  */
-export function caseInsensitiveFs(dir: string): boolean {
-  for (let probe = dir; ; probe = dirname(probe)) {
+export function caseInsensitiveFs(dir: string, stat: StatFn = statSync): boolean {
+  const device = stat(dir).dev;
+  for (let probe = dir; dirname(probe) !== probe; probe = dirname(probe)) {
     const name = basename(probe);
-    const flipped = flipCase(name);
-    if (flipped !== name) {
-      const real = statSync(probe);
-      try {
-        const other = statSync(join(dirname(probe), flipped));
-        return other.ino === real.ino && other.dev === real.dev;
-      } catch (err) {
-        if (errorCode(err) === "ENOENT" || errorCode(err) === "ENOTDIR") return false;
-        throw err;
-      }
+    const flipped = flipAsciiCase(name);
+    if (flipped === name) continue; // no ASCII letter to flip
+    const parent = dirname(probe);
+    const here = stat(probe);
+    if (here.dev !== device || stat(parent).dev !== device) continue;
+    try {
+      const other = stat(join(parent, flipped));
+      return other.dev === here.dev && other.ino === here.ino;
+    } catch (err) {
+      if (errorCode(err) === "ENOENT" || errorCode(err) === "ENOTDIR") return false;
+      throw err;
     }
-    if (dirname(probe) === probe) return false; // no cased name anywhere up the path
   }
+  return true; // nothing on this device to probe: take the stricter reading
 }
 
-function flipCase(name: string): string {
-  return [...name]
-    .map((c) => (c === c.toLowerCase() ? c.toUpperCase() : c.toLowerCase()))
-    .join("");
+function flipAsciiCase(name: string): string {
+  return name.replace(/[A-Za-z]/g, (c) => (c <= "Z" ? c.toLowerCase() : c.toUpperCase()));
 }
 
 function errorCode(err: unknown): string {

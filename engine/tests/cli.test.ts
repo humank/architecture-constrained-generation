@@ -231,6 +231,23 @@ describe("hooks", () => {
     expect(decision.hookSpecificOutput.permissionDecisionReason).toMatch(/engine-owned/);
   });
 
+  test("the write guard denies `<symlink>/..` that lands on the state file", async () => {
+    const root = scratch();
+    await acg(root, "import");
+    mkdirSync(join(root, "notes"));
+    symlinkSync("../.arch/01-discovery", join(root, "notes/disc"));
+    const run = await hook("guard-write.ts", {
+      tool_name: "Write",
+      tool_input: { file_path: `${root}/notes/disc/../acg-state.yaml` },
+      cwd: root,
+    });
+    const decision = JSON.parse(run.out) as {
+      hookSpecificOutput: { permissionDecision: string; permissionDecisionReason: string };
+    };
+    expect(decision.hookSpecificOutput.permissionDecision).toBe("deny");
+    expect(decision.hookSpecificOutput.permissionDecisionReason).toMatch(/engine-owned/);
+  });
+
   test("the write guard denies a path it cannot resolve instead of failing open", async () => {
     const root = scratch();
     await acg(root, "import");

@@ -346,6 +346,77 @@ describe("checkWrite through symlinks", () => {
     }
   });
 
+  // Found in review of PR #24: `path.resolve` collapsed `<symlink>/..` lexically before
+  // the symlink was followed. The kernel follows `disc` first, so `disc/..` is `.arch/`.
+  test("`..` after a symlink is the parent of the link's target, not of the link", () => {
+    const root = cursorAt("01a-dst");
+    mkdirSync(join(root, "notes"));
+    symlinkSync("../.arch/01-discovery", join(root, "notes/disc"));
+    for (const sneaky of [
+      "notes/disc/../acg-state.yaml",
+      "notes/disc/../audit/2099-05.md",
+      "notes/disc/../quality-reports/01a-dst.yaml",
+      "./notes/./disc/../acg-state.yaml",
+      `${root}/notes/disc/../acg-state.yaml`,
+    ]) {
+      const verdict = checkWrite(sneaky, root);
+      expect(verdict.allowed, sneaky).toBe(false);
+      expect(verdict.reason, sneaky).toMatch(/resolves to \.arch\/.*engine-owned/);
+    }
+    // Intent isolation through the same trick.
+    const stolen = checkWrite("notes/disc/../01-discovery/event-storm.yaml", root);
+    expect(stolen.allowed).toBe(false);
+    expect(stolen.reason).toMatch(/produced by 01b-storm/);
+  });
+
+  test("nested symlinks with `..` are resolved link by link", () => {
+    const root = cursorAt("01a-dst");
+    mkdirSync(join(root, "notes"));
+    // l2 -> l1 -> .arch/01-discovery/domain-stories; lexically notes/l2/../.. is the root.
+    symlinkSync("../.arch/01-discovery/domain-stories", join(root, "notes/l1"));
+    symlinkSync("l1", join(root, "notes/l2"));
+    // A link whose own target walks through another link and back up.
+    symlinkSync("l1/../..", join(root, "notes/up"));
+    for (const sneaky of [
+      "notes/l2/../../acg-state.yaml",
+      "notes/l2/../../audit/2099-06.md",
+      "notes/up/acg-state.yaml",
+      "notes/up/quality-reports/x.yaml",
+      "notes/l2/../l2/../../acg-state.yaml",
+    ]) {
+      const verdict = checkWrite(sneaky, root);
+      expect(verdict.allowed, sneaky).toBe(false);
+      expect(verdict.reason, sneaky).toMatch(/engine-owned/);
+    }
+  });
+
+  test("a missing tail after `<symlink>/..` is still placed under the link's target", () => {
+    const root = cursorAt("01a-dst");
+    mkdirSync(join(root, "notes"));
+    symlinkSync("../.arch/01-discovery", join(root, "notes/disc"));
+    for (const sneaky of [
+      "notes/disc/../audit/new-dir/deeper/2099-07.md",
+      "notes/disc/../quality-reports/missing/x.yaml",
+      "notes/disc/../audit/new-dir/../2099-08.md",
+    ]) {
+      const verdict = checkWrite(sneaky, root);
+      expect(verdict.allowed, sneaky).toBe(false);
+      expect(verdict.reason, sneaky).toMatch(/engine-owned/);
+    }
+    const real = realPathOf(realpathSync(root));
+    expect(realPathOf(`${root}/notes/disc/../audit/new-dir/x.md`)).toBe(
+      join(real, ".arch/audit/new-dir/x.md"),
+    );
+  });
+
+  test("control: `<symlink>/..` into the running phase's own output is allowed", () => {
+    const root = cursorAt("01a-dst");
+    mkdirSync(join(root, "notes"));
+    symlinkSync("../.arch/01-discovery", join(root, "notes/disc"));
+    const verdict = checkWrite("notes/disc/../01-discovery/domain-stories/99-new.yaml", root);
+    expect(verdict.allowed).toBe(true);
+  });
+
   test("realPathOf resolves the nearest existing ancestor and appends the rest", () => {
     const root = scratch();
     const real = realpathSync(root);
@@ -380,6 +451,65 @@ describe("checkWrite and case-only variants", () => {
     const root = scratch();
     expect(caseInsensitiveFs(root)).toBe(CASE_INSENSITIVE);
     expect(caseInsensitiveFs(join(root, ".arch"))).toBe(CASE_INSENSITIVE);
+  });
+
+  /** A fake file system for the probe: path -> [device, inode]; absent means ENOENT. */
+  function fakeStat(entries: Record<string, [number, number]>) {
+    return (path: string) => {
+      const hit = entries[path];
+      if (!hit) throw Object.assign(new Error(`ENOENT: ${path}`), { code: "ENOENT" });
+      return { dev: hit[0], ino: hit[1] };
+    };
+  }
+
+  test("the case probe skips names with no ASCII letter and probes the next one up", () => {
+    const stat = fakeStat({ "/": [1, 1], "/Repo": [1, 2], "/Repo/2026": [1, 3], "/rEPO": [1, 2] });
+    expect(caseInsensitiveFs("/Repo/2026", stat)).toBe(true);
+    const sensitive = fakeStat({ "/": [1, 1], "/Repo": [1, 2], "/Repo/2026": [1, 3] });
+    expect(caseInsensitiveFs("/Repo/2026", sensitive)).toBe(false);
+    // Non-ASCII letters are not flipped: toLowerCase is not the file system's rule for them.
+    const cjk = fakeStat({ "/": [1, 1], "/Repo": [1, 2], "/Repo/專案": [1, 3], "/rEPO": [1, 2] });
+    expect(caseInsensitiveFs("/Repo/專案", cjk)).toBe(true);
+    // A name whose only letters are non-ASCII cannot be probed honestly: `Ü` -> `ü` may or
+    // may not be folded by the file system even where ASCII is. With nothing else on the
+    // path, the probe takes the stricter answer instead of reading a miss as "sensitive".
+    const accented = fakeStat({ "/": [1, 1], "/ÜÉ": [1, 2] });
+    expect(caseInsensitiveFs("/ÜÉ", accented)).toBe(true);
+  });
+
+  test("the case probe does not judge a file system by the one it is mounted on", () => {
+    // /mnt/Vol is a case-insensitive volume (device 2) mounted on a case-sensitive one
+    // (device 1). Looking up /mnt/vOL happens on device 1 and finds nothing, which says
+    // nothing about device 2. The repo's own name has no letter to flip, so the probe
+    // has no honest answer and must take the stricter one.
+    const stat = fakeStat({
+      "/": [1, 1],
+      "/mnt": [1, 2],
+      "/mnt/Vol": [2, 1],
+      "/mnt/Vol/2026": [2, 5],
+    });
+    expect(caseInsensitiveFs("/mnt/Vol/2026", stat)).toBe(true);
+    // With a probeable name inside the volume, the volume answers for itself.
+    const inside = fakeStat({
+      "/": [1, 1],
+      "/mnt": [1, 2],
+      "/mnt/Vol": [2, 1],
+      "/mnt/Vol/Repo": [2, 5],
+    });
+    expect(caseInsensitiveFs("/mnt/Vol/Repo", inside)).toBe(false);
+  });
+
+  test("the case probe falls back to case-insensitive when nothing on the device can be probed", () => {
+    // The repo is the root of its volume and its name has no letter: no probe is possible.
+    const stat = fakeStat({ "/": [1, 1], "/mnt": [1, 2], "/mnt/2026": [2, 1] });
+    expect(caseInsensitiveFs("/mnt/2026", stat)).toBe(true);
+    const noLetters = fakeStat({ "/": [1, 1], "/1": [1, 2], "/1/2": [1, 3] });
+    expect(caseInsensitiveFs("/1/2", noLetters)).toBe(true);
+  });
+
+  test("control: the case probe says sensitive when the flipped name is a different file", () => {
+    const stat = fakeStat({ "/": [1, 1], "/Repo": [1, 2], "/rEPO": [1, 9] });
+    expect(caseInsensitiveFs("/Repo", stat)).toBe(false);
   });
 
   test.skipIf(!CASE_INSENSITIVE)(
