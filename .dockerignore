@@ -1,0 +1,48 @@
+# Docker build context for the backend services (docker-compose.yaml and the
+# CodeBuild commit stage both build with the repo root as context and
+# `-f services/<name>/Dockerfile`). The Dockerfiles only need:
+#   gradlew, gradle/, build.gradle.kts, settings.gradle.kts,
+#   shared-kernel/, services/<name>/
+# They compile inside the builder stage, so host build output must never be
+# sent: a stale services/<name>/build/libs would otherwise end up next to the
+# freshly built jar.
+# The frontend uses its own context (./frontend) and frontend/.dockerignore.
+
+# Local build output and caches
+**/build/
+**/.gradle/
+**/.kotlin/
+**/out/
+**/bin/
+**/node_modules/
+**/dist/
+**/cdk.out/
+
+# VCS, IDE and OS files
+.git/
+.github/
+.idea/
+.vscode/
+**/*.iml
+**/*.swp
+**/.DS_Store
+**/Thumbs.db
+
+# Local secrets
+**/.env
+**/.env.*
+
+# Not used by any backend Dockerfile
+.arch/
+.claude/
+artifact-schemas/
+docs/
+examples/
+frontend/
+iac/
+infra/
+k8s/
+knowledge-base/
+scripts/
+tutorials/
+*.md
