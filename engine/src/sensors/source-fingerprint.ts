@@ -42,6 +42,10 @@ export function sourceFingerprint(root = repoRoot()): SensorFinding[] {
     ];
   }
 
+  // What the closing `pass` may claim: only checks that actually ran. A check that
+  // reported `na` or `warn` was not examined, and must not be summarised as passing.
+  const examined: string[] = [];
+
   // 1. Every Storm domain event exists as a source type.
   const sources = collectSources(root, roots, extensions);
   const declared = new Set<string>();
@@ -60,6 +64,7 @@ export function sourceFingerprint(root = repoRoot()): SensorFinding[] {
   } else if (declared.size === 0) {
     findings.push(warn(SENSOR, "No declared types found in the source roots — skipping event type fingerprint"));
   } else {
+    examined.push(`${storm.domain_events?.length ?? 0} event type(s) match the Event Storm`);
     for (const event of storm.domain_events ?? []) {
       if (!declared.has(event.event)) {
         findings.push(
@@ -103,6 +108,7 @@ export function sourceFingerprint(root = repoRoot()): SensorFinding[] {
           findings.push(fail(SENSOR, `${routerRel} routes "${m[1]}", which no Actor View declares`));
         }
       }
+      examined.push(`${routed.size} route(s) in ${routerRel} checked against ${viewPaths.size} Actor View page(s)`);
       // The other direction, moved here from Phase 3: the router is this phase's
       // output, so this is the first phase that can honestly ask the question.
       for (const declared of viewPaths) {
@@ -122,6 +128,7 @@ export function sourceFingerprint(root = repoRoot()): SensorFinding[] {
   const declaresTest = profile.sources.test_declaration
     ? new RegExp(profile.sources.test_declaration)
     : null;
+  let storiesDeclared = 0;
   for (const story of stories) {
     if (story.purity === "as-is") continue;
     const named = testFiles.filter((f) => f.includes(story.id));
@@ -146,15 +153,25 @@ export function sourceFingerprint(root = repoRoot()): SensorFinding[] {
           `${named.join(", ")} is named after ${story.id} but declares no test — the name was delivered and the test was not`,
         ),
       );
+      continue;
     }
+    storiesDeclared++;
     // What this cannot check: whether the test exercises the story. A declaration
     // asserting a loading spinner satisfies everything above. Said out loud so the gate
     // is not read as journey coverage — that judgement is the reviewer's.
   }
 
-  if (findings.every((f) => f.status !== "fail")) {
+  if (storiesDeclared > 0) {
+    examined.push(`${storiesDeclared} to-be story(ies) each have a test file that declares a test`);
+  }
+
+  if (examined.length && findings.every((f) => f.status !== "fail")) {
     findings.push(
-      pass(SENSOR, `${storm.domain_events?.length ?? 0} event type(s) and every route match the design; each to-be story has a test file that declares a test (profile ${profile.id}). Whether those tests exercise the stories is not checked here`),
+      pass(
+        SENSOR,
+        `${examined.join("; ")} (profile ${profile.id})` +
+          (storiesDeclared > 0 ? ". Whether those tests exercise the stories is not checked here" : ""),
+      ),
     );
   }
   return findings;

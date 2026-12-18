@@ -19,7 +19,8 @@ import { filesExist } from "../src/sensors/files-exist.ts";
 import { docsEventsMatchStorm } from "../src/sensors/docs-events.ts";
 import { sourceFingerprint } from "../src/sensors/source-fingerprint.ts";
 import { commandsImplemented } from "../src/sensors/commands-implemented.ts";
-import { resolveProfileId } from "../src/profile.ts";
+import { activeProfile, resolveProfileId } from "../src/profile.ts";
+import { loadStorm } from "../src/load.ts";
 import { cleanup, editArchText, fails, fixtureRoot, lockFixture } from "./helpers.ts";
 
 const roots: string[] = [];
@@ -193,6 +194,70 @@ describe("no sensor may pass without checking anything", () => {
     const findings = filesExist(domain("parcel-locker"), "00-requirements");
     expect(findings[0]!.status).toBe("na");
     expect(findings[0]!.message).toMatch(/declares no inputs/);
+  });
+
+  /**
+   * Found in review: with no `test_declaration` in the profile, `source-fingerprint`
+   * reported each story `na` ("matched by name only") and then closed with a `pass`
+   * saying every story had a test file that declares a test — the one thing it had
+   * just said it could not check. No shipped profile has a null `test_declaration`
+   * (they all inherit generic's), so the loaded profile is edited for this test only.
+   */
+  function withoutTestDeclaration<T>(root: string, run: () => T): T {
+    const { profile } = activeProfile(root);
+    const saved = profile.sources.test_declaration;
+    profile.sources.test_declaration = null;
+    try {
+      return run();
+    } finally {
+      profile.sources.test_declaration = saved;
+    }
+  }
+
+  function withEventTypesAndNamedTest(root: string): void {
+    const events = (loadStorm(root).domain_events ?? []).map((e) => e.event);
+    expect(events.length).toBeGreaterThan(0);
+    mkdirSync(join(root, "src"), { recursive: true });
+    writeFileSync(join(root, "src/events.py"), events.map((e) => `class ${e}:\n    pass\n`).join("\n"));
+    mkdirSync(join(root, "tests"), { recursive: true });
+    // Named after the story, declares nothing — exactly what cannot be told apart
+    // from a real test when the profile has no declaration syntax.
+    writeFileSync(join(root, "tests/test_DS-01.py"), "# DS-01 replay\n");
+  }
+
+  test("a profile with no test_declaration never passes the story-declaration check", () => {
+    const root = domain("etl-batch");
+    withEventTypesAndNamedTest(root);
+    const findings = withoutTestDeclaration(root, () => sourceFingerprint(root));
+    expect(fails(findings)).toEqual([]);
+    const unexamined = findings.find((f) => f.status === "na" && /DS-01/.test(f.message));
+    expect(unexamined?.message).toMatch(/matched by name only/);
+    const passes = findings.filter((f) => f.status === "pass");
+    // The event check did run, so it may pass — saying how much it checked …
+    expect(passes).toHaveLength(1);
+    expect(passes[0]!.message).toMatch(/\d+ event type\(s\) match/);
+    // … but nothing in it may claim the declaration check that never ran.
+    expect(passes[0]!.message).not.toMatch(/declares a test/);
+    expect(passes[0]!.message).not.toMatch(/exercise the stories/);
+  });
+
+  test("with test_declaration set, the same named-only file is refused", () => {
+    // The control: the fix above must not have turned the declaration check off.
+    const root = domain("etl-batch");
+    withEventTypesAndNamedTest(root);
+    const bad = fails(sourceFingerprint(root));
+    expect(bad.some((f) => /named after DS-01 but declares no test/.test(f.message))).toBe(true);
+  });
+
+  test("when nothing in source-fingerprint ran, it reports no pass at all", () => {
+    // etl-batch ships no source: event types warn, routes are na, the story fails by
+    // name. Give it a named file so nothing fails, and check no summary pass appears.
+    const root = domain("etl-batch");
+    mkdirSync(join(root, "tests"), { recursive: true });
+    writeFileSync(join(root, "tests/test_DS-01.py"), "# DS-01 replay\n");
+    const findings = withoutTestDeclaration(root, () => sourceFingerprint(root));
+    expect(fails(findings)).toEqual([]);
+    expect(findings.some((f) => f.status === "pass")).toBe(false);
   });
 
   test("every pass message states what was actually examined", () => {

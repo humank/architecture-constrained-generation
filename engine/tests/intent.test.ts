@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, test } from "bun:test";
 import { rmSync } from "node:fs";
 import { join } from "node:path";
-import { checkWrite, intentFor } from "../src/intent.ts";
+import { checkWrite, intentFor, relativize } from "../src/intent.ts";
 import { orderedPhases } from "../src/graph.ts";
 import { importFromArch } from "../src/importer.ts";
 import { loadState, saveState } from "../src/state.ts";
@@ -124,6 +124,50 @@ describe("checkWrite", () => {
   test("absolute paths inside the repo are resolved before checking", () => {
     const root = cursorAt("01a-dst");
     expect(checkWrite(join(root, ".arch/acg-state.yaml"), root).allowed).toBe(false);
+  });
+
+  test("`..` segments are resolved, so they cannot walk around a refusal", () => {
+    // Found in review: only a leading `./` was stripped, so this read as a path under
+    // engine/ — which no phase produces — and was allowed.
+    const root = cursorAt("01a-dst");
+    for (const sneaky of [
+      "engine/../.arch/acg-state.yaml",
+      "./engine/../.arch/./acg-state.yaml",
+      "docs/a/b/../../../.arch/audit/2026-09.md",
+      join(root, "engine/../.arch/acg-state.yaml"),
+      `${join(root, "engine")}/../.arch/quality-reports/01a-dst.yaml`,
+    ]) {
+      const verdict = checkWrite(sneaky, root);
+      expect(verdict.allowed, sneaky).toBe(false);
+      expect(verdict.reason, sneaky).toMatch(/engine-owned/);
+    }
+    // Intent isolation, not only engine records: another phase's artifact via `..`.
+    const stolen = checkWrite("docs/../.arch/01-discovery/event-storm.yaml", root);
+    expect(stolen.allowed).toBe(false);
+    expect(stolen.reason).toMatch(/produced by 01b-storm/);
+  });
+
+  test("relative paths are taken from the repo root and `.` segments are dropped", () => {
+    const root = cursorAt("01a-dst");
+    expect(relativize("./.arch/./glossary.yaml", root)).toBe(".arch/glossary.yaml");
+    expect(relativize("engine/../README.md", root)).toBe("README.md");
+    expect(relativize(join(root, "docs/x/../notes.md"), root)).toBe("docs/notes.md");
+    expect(checkWrite("engine/../.arch/01-discovery/domain-stories/04-new.yaml", root).allowed).toBe(
+      true,
+    );
+  });
+
+  test("a path that leaves the repo matches no phase's produces", () => {
+    const root = cursorAt("01a-dst");
+    // A sibling directory sharing the root's name as a prefix is not inside the repo.
+    // The old prefix test sliced it into a repo-relative path anyway.
+    const sibling = `${root}-other/services/x/Y.java`;
+    expect(relativize(sibling, root)).toBe(sibling);
+    expect(checkWrite(sibling, root).allowed).toBe(true);
+    expect(relativize("../elsewhere/services/x/Y.java", root)).toBe(
+      join(root, "../elsewhere/services/x/Y.java"),
+    );
+    expect(checkWrite("../elsewhere/.arch/acg-state.yaml", root).allowed).toBe(true);
   });
 
   test("with no engine state on disk nothing is isolated yet", () => {

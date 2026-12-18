@@ -258,6 +258,18 @@ export function report(
   const def = phaseById(phaseId);
 
   if (result === "rejected") {
+    // A finished phase cannot be rejected: the state machine's only way out of `[x]`
+    // or `[S]` is back to `[ ]`, and that is `redo`, which also resets every later
+    // phase built on this one. Rejecting in place used to overwrite the blockers and
+    // print "→ revising" while the phase stayed `[x]`.
+    if (rec.state === "completed" || rec.state === "skipped") {
+      const mark = rec.state === "completed" ? "[x]" : "[S]";
+      return {
+        ok: false,
+        findings: [],
+        message: `Refuse rejected: ${phaseId} is ${rec.state} ${mark}; reopen it with \`redo --phase ${phaseId}\` (cascades to later phases), then report again`,
+      };
+    }
     if (rec.state === "pending") transition(state, phaseId, "in_progress");
     if (rec.state === "in_progress" || rec.state === "awaiting_approval") {
       transition(state, phaseId, "revising");

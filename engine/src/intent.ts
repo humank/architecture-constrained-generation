@@ -1,4 +1,5 @@
 import { existsSync } from "node:fs";
+import { isAbsolute, relative, resolve, sep } from "node:path";
 import { orderedPhases, phaseById } from "./graph.ts";
 import { loadState } from "./state.ts";
 import { repoRoot, statePath } from "./paths.ts";
@@ -111,9 +112,21 @@ function norm(p: string): string {
   return p.replace(/^\.\//, "");
 }
 
+/**
+ * A write target as a repo-relative path, with `.` and `..` resolved.
+ *
+ * Relative paths are taken from the repo root; absolute ones (what Claude Code passes)
+ * are made relative to it. A path that leaves the repo comes back absolute, so it
+ * matches no phase's produces. Only stripping a leading `./` let
+ * `engine/../.arch/acg-state.yaml` walk past every prefix check.
+ */
 export function relativize(path: string, root = repoRoot()): string {
-  if (!path.startsWith("/")) return path;
-  return path.startsWith(root) ? path.slice(root.length + 1) : path;
+  const base = resolve(root);
+  const abs = resolve(base, path);
+  const rel = relative(base, abs);
+  if (rel === "") return ".";
+  if (isAbsolute(rel) || rel.split(sep)[0] === "..") return abs;
+  return rel.split(sep).join("/");
 }
 
 function unique(xs: string[]): string[] {
