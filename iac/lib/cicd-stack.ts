@@ -216,6 +216,9 @@ export class CiCdStack extends cdk.Stack {
         codebuild.BuildSpec.fromObject({
           version: '0.2',
           phases: {
+            install: {
+              'runtime-versions': { java: 'corretto21' },
+            },
             pre_build: {
               commands: [
                 'echo Logging in to Amazon ECR...',
@@ -224,14 +227,21 @@ export class CiCdStack extends cdk.Stack {
             },
             build: {
               commands: [
-                'echo "=== Commit stage: compile, unit tests, lint, SAST, SCA ==="',
-                'cd services/$SERVICE_NAME',
-                './gradlew clean build test',
-                './gradlew checkstyleMain spotbugsMain',
-                './gradlew dependencyCheckAnalyze || true',
+                'echo "=== Commit stage: compile, unit tests, SCA ==="',
+                // Run the root Gradle wrapper against this service's project;
+                // there is no wrapper inside services/<name>. Stay at the source
+                // root so post_build writes build_info.env where `artifacts`
+                // expects it.
+                './gradlew -p services/$SERVICE_NAME clean build test',
+                // TODO: re-add `checkstyleMain spotbugsMain` once the checkstyle
+                // and spotbugs plugins are applied in build.gradle.kts; the tasks
+                // do not exist today, so the line could only fail the build.
+                './gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true',
                 'echo "=== Building Docker image ==="',
                 'export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION',
-                'docker build -t $ECR_REPO_URI:$IMAGE_TAG .',
+                // Same build as docker-compose.yaml: repo root as context, the
+                // service's Dockerfile selected with -f.
+                'docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .',
               ],
             },
             post_build: {
@@ -265,8 +275,7 @@ export class CiCdStack extends cdk.Stack {
             build: {
               commands: [
                 'echo "=== Integration tests (Testcontainers + LocalStack) ==="',
-                'cd services/$SERVICE_NAME',
-                './gradlew integrationTest',
+                './gradlew -p services/$SERVICE_NAME integrationTest',
               ],
             },
           },
@@ -296,8 +305,7 @@ export class CiCdStack extends cdk.Stack {
               build: {
                 commands: [
                   'echo "=== BDD acceptance tests (Cucumber) ==="',
-                  'cd services/$SERVICE_NAME',
-                  './gradlew acceptanceTest',
+                  './gradlew -p services/$SERVICE_NAME acceptanceTest',
                 ],
               },
             },
@@ -328,8 +336,7 @@ export class CiCdStack extends cdk.Stack {
               build: {
                 commands: [
                   'echo "=== Pact contract verification ==="',
-                  'cd services/$SERVICE_NAME',
-                  './gradlew pactVerify',
+                  './gradlew -p services/$SERVICE_NAME pactVerify',
                 ],
               },
             },
