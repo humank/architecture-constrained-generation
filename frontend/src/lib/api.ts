@@ -17,7 +17,7 @@ const api = axios.create({
 api.interceptors.response.use(
   (response) => {
     // Guard against CloudFront returning HTML (e.g. index.html) for unknown paths
-    const ct = response.headers["content-type"] || "";
+    const ct = String(response.headers["content-type"] ?? "");
     if (!ct.includes("application/json")) {
       return Promise.reject(new Error("Backend service is unavailable"));
     }
