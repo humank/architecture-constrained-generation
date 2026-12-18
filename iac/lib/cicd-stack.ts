@@ -162,6 +162,14 @@ export class CiCdStack extends cdk.Stack {
       privileged: false,
     };
 
+    /**
+     * install phase for every project that runs Gradle: the build uses a Java 21
+     * toolchain and has no toolchain resolver, so pin the image's JDK to 21.
+     */
+    const javaInstallPhase = {
+      'runtime-versions': { java: 'corretto21' },
+    };
+
     /** Create a CodeBuild project scoped to a service + stage. */
     const makeProject = (
       idSuffix: string,
@@ -216,9 +224,7 @@ export class CiCdStack extends cdk.Stack {
         codebuild.BuildSpec.fromObject({
           version: '0.2',
           phases: {
-            install: {
-              'runtime-versions': { java: 'corretto21' },
-            },
+            install: javaInstallPhase,
             pre_build: {
               commands: [
                 'echo Logging in to Amazon ECR...',
@@ -274,6 +280,7 @@ export class CiCdStack extends cdk.Stack {
         codebuild.BuildSpec.fromObject({
           version: '0.2',
           phases: {
+            install: javaInstallPhase,
             build: {
               commands: [
                 'echo "=== Integration tests (Testcontainers + LocalStack) ==="',
@@ -304,6 +311,7 @@ export class CiCdStack extends cdk.Stack {
           codebuild.BuildSpec.fromObject({
             version: '0.2',
             phases: {
+              install: javaInstallPhase,
               build: {
                 commands: [
                   'echo "=== BDD acceptance tests (Cucumber) ==="',
@@ -335,6 +343,7 @@ export class CiCdStack extends cdk.Stack {
           codebuild.BuildSpec.fromObject({
             version: '0.2',
             phases: {
+              install: javaInstallPhase,
               build: {
                 commands: [
                   'echo "=== Pact contract verification ==="',
