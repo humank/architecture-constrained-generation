@@ -223,6 +223,9 @@ export class CiCdStack extends cdk.Stack {
               commands: [
                 'echo Logging in to Amazon ECR...',
                 'aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com',
+                // Set before `build` so post_build (which runs even when build
+                // fails) never sees an empty tag.
+                'export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION',
               ],
             },
             build: {
@@ -238,7 +241,6 @@ export class CiCdStack extends cdk.Stack {
                 // do not exist today, so the line could only fail the build.
                 './gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true',
                 'echo "=== Building Docker image ==="',
-                'export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION',
                 // Same build as docker-compose.yaml: repo root as context, the
                 // service's Dockerfile selected with -f.
                 'docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .',
