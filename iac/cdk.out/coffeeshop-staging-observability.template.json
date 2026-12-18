@@ -554,7 +554,21 @@
        "\",{\"stat\":\"Maximum\"}]],\"yAxis\":{}}}]}"
       ]
      ]
-    }
+    },
+    "Tags": [
+     {
+      "Key": "Environment",
+      "Value": "staging"
+     },
+     {
+      "Key": "ManagedBy",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Project",
+      "Value": "coffeeshop"
+     }
+    ]
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-observability/ServiceHealthDashboard/Resource"
@@ -563,7 +577,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/z2NwQ7CIBBEv8U7rIYa70bvJurdbKGmtBQadrEHwr9bbOJp3rw5jAJ1bOCww4WkNqN0toX8YNSjWNUrkyfIzzBbLS5v/4MitAvJLMi6h3x2GKe6bXBF6tuA0VT1L6XUeks8Jy7CB9PBQPuPauC0fg9krYzJs506uG/5Ba0Tz2+YAAAA"
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/z2JsQ7CIBRFv6U7PJVB7Wh0b6Lu5hVqSkuh4YEdCP+u2KTTPedcAeJUw77ChbhUIze6hfQIKEf2S69EliA93awlu77tHzKTxkW1YJA9pItBP5VvhRtS3zr0qqRNci7axDDHkJl1qoOBdh9xhDMcqoG05j7aoKcO7ut+Ae4wciOYAAAA"
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-observability/CDKMetadata/Default"

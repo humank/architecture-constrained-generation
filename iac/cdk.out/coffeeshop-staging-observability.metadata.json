@@ -1,6 +1,17 @@
 {
   "/coffeeshop-staging-observability": [
     {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshop-staging-observability.template.json"
+    },
+    {
       "type": "aws:cdk:stack-tags",
       "data": [
         {
@@ -22,102 +33,268 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "AlarmTopicArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:137:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/DashboardName": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DashboardName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:138:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-observability/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-observability/AlarmNotifications/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AlarmNotificationsA4AFC78C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Topic2 in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:71:24)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/DlqAlarm-preparation-from-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DlqAlarmpreparationfromorderingF4229130"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:78 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:77:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/DlqAlarm-ordering-from-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DlqAlarmorderingfrompreparation4230F4C6"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:78 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:77:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/DlqAlarm-inventory-from-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DlqAlarminventoryfrompreparationAB83D982"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:78 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:77:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/DlqAlarm-reporting-from-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DlqAlarmreportingfromorderingE904C66C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:78 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:77:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/DlqAlarm-reporting-from-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DlqAlarmreportingfrominventory6D539735"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:78 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:77:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/QueueDepth-preparation-from-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "QueueDepthpreparationfromorderingA4D850E4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:95 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:94:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/QueueDepth-ordering-from-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "QueueDepthorderingfrompreparation22E18155"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:95 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:94:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/QueueDepth-inventory-from-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "QueueDepthinventoryfrompreparationA42A85DB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:95 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:94:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/QueueDepth-reporting-from-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "QueueDepthreportingfromordering3E437BC1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:95 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:94:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/QueueDepth-reporting-from-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "QueueDepthreportingfrominventoryBD8B7173"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Alarm2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:95 (:)",
+        "Array.forEach (:)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:94:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/ServiceHealthDashboard/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ServiceHealthDashboard0DCECFF0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Dashboard2 in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:109:23)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-observability/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
   "/coffeeshop-staging-compute": [
     {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshop-staging-compute.template.json"
+    },
+    {
       "type": "aws:cdk:stack-tags",
       "data": [
         {
@@ -16,6 +27,44 @@
           "value": "coffeeshop"
         }
       ]
+    }
+  ],
+  "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshopstagingcomputeawscdkawseksClusterResourceProviderDC6BFBDB.nested.template.json"
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshopstagingcomputeawscdkawseksClusterResourceProviderDC6BFBDB.nested.template.json"
+    }
+  ],
+  "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshopstagingcomputeawscdkawseksKubectlProvider8184D744.nested.template.json"
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshopstagingcomputeawscdkawseksKubectlProvider8184D744.nested.template.json"
     }
   ],
   "/coffeeshop-staging-compute/Custom::AWSCDKOpenIdConnectProviderCustomResourceProvider": [
@@ -34,48 +83,113 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "ClusterName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:118:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/ClusterEndpoint": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ClusterEndpoint"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:119:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/ClusterArn": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ClusterArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:120:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/KubectlLayer/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "KubectlLayer600207B5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, new KubectlV31Layer in @aws-cdk/lambda-layer-kubectl-v31...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:31:21)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/KubectlReadyBarrier": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterKubectlReadyBarrier867A2F20"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/HasEcrPublic": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterHasEcrPublic1D12A0AE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/OnEventHandler": [
@@ -94,24 +208,57 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "coffeeshopstagingcomputeawscdkawseksClusterResourceProviderOnEventHandlerServiceRole0D0FDC91Arn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/coffeeshopstagingcomputeawscdkawseksClusterResourceProviderIsCompleteHandlerServiceRoleC50C406AArn": [
     {
       "type": "aws:cdk:logicalId",
       "data": "coffeeshopstagingcomputeawscdkawseksClusterResourceProviderIsCompleteHandlerServiceRoleC50C406AArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/coffeeshopstagingcomputeawscdkawseksClusterResourceProviderframeworkonEvent56C282F4Arn": [
     {
       "type": "aws:cdk:logicalId",
       "data": "coffeeshopstagingcomputeawscdkawseksClusterResourceProviderframeworkonEvent56C282F4Arn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider.NestedStack/@aws-cdk--aws-eks.ClusterResourceProvider.NestedStackResource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "awscdkawseksClusterResourceProviderNestedStackawscdkawseksClusterResourceProviderNestedStackResource9827C454"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/Handler": [
@@ -124,468 +271,1096 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "coffeeshopstagingcomputeawscdkawseksKubectlProviderframeworkonEventF52515A9Arn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/reference-to-coffeeshopstagingcomputeKubectlLayer10D19F90Ref": [
     {
       "type": "aws:cdk:logicalId",
       "data": "referencetocoffeeshopstagingcomputeKubectlLayer10D19F90Ref"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/reference-to-coffeeshopstagingcomputeCoffeeshopClusterKubectlHandlerRole7CE978F7Arn": [
     {
       "type": "aws:cdk:logicalId",
       "data": "referencetocoffeeshopstagingcomputeCoffeeshopClusterKubectlHandlerRole7CE978F7Arn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/reference-to-coffeeshopstagingcomputeCoffeeshopCluster76CF0B7AClusterSecurityGroupId": [
     {
       "type": "aws:cdk:logicalId",
       "data": "referencetocoffeeshopstagingcomputeCoffeeshopCluster76CF0B7AClusterSecurityGroupId"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider.NestedStack/@aws-cdk--aws-eks.KubectlProvider.NestedStackResource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "awscdkawseksKubectlProviderNestedStackawscdkawseksKubectlProviderNestedStackResourceA7AEBA6B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/Custom::AWSCDKOpenIdConnectProviderCustomResourceProvider/Role": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomAWSCDKOpenIdConnectProviderCustomResourceProviderRole517FED65"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/Custom::AWSCDKOpenIdConnectProviderCustomResourceProvider/Handler": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomAWSCDKOpenIdConnectProviderCustomResourceProviderHandlerF2C543E0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/AWSCDKCfnUtilsProviderCustomResourceProvider/Role": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AWSCDKCfnUtilsProviderCustomResourceProviderRoleFE0EE867"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/AWSCDKCfnUtilsProviderCustomResourceProvider/Handler": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AWSCDKCfnUtilsProviderCustomResourceProviderHandlerCF82AA57"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/Exports/Output{\"Ref\":\"CoffeeshopCluster0BADC19F\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefCoffeeshopCluster0BADC19FA4573C3A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/Exports/Output{\"Fn::GetAtt\":[\"CoffeeshopCluster0BADC19F\",\"Arn\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttCoffeeshopCluster0BADC19FArn7698F3A9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/KubectlHandlerRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterKubectlHandlerRole208DE6B0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterRoleC18F2A18"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ControlPlaneSecurityGroup/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterControlPlaneSecurityGroupF03BD70B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/NodegroupAppNodeGroup/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterNodegroupAppNodeGroupEB2273DE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:43:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/NodeProxyAgentLayer/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "NodeProxyAgentLayer924C1971"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/OnEventHandler/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "OnEventHandler42BEBAE0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/IsCompleteHandler/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IsCompleteHandler7073F4DA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/Handler/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Handler886CB40B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/AwsCliLayer/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AwsCliLayerF44AAF94"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/KubectlHandlerRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterKubectlHandlerRoleDefaultPolicyC1CC5C28"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/Resource/CreationRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterCreationRole8A496F49"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/Resource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopCluster0BADC19F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/NodegroupAppNodeGroup/NodeGroupRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterNodegroupAppNodeGroupNodeGroupRoleBF65B7CC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:43:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AwsLoadBalancerController/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAwsLoadBalancerControllerRole0CD96338"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/OpenIdConnectProvider/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterOpenIdConnectProviderB3245541"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/chart-AwsLoadBalancerController/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterchartAwsLoadBalancerControllerADC1E55E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addHelmChart in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:67:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ClusterAutoscaler/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterClusterAutoscalerRoleD21E4FD7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:83:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/chart-ClusterAutoscaler/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterchartClusterAutoscaler4F887E18"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addHelmChart in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:92:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/manifest-AppNamespace/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClustermanifestAppNamespaceA845A374"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addManifest in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:111:38)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/OrderingServiceAccount/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterOrderingServiceAccountRole8091D944"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:33:32)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/PreparationServiceAccount/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterPreparationServiceAccountRoleD0BE7FA2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:54:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/InventoryServiceAccount/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterInventoryServiceAccountRoleED2C6645"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:74:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ReportingServiceAccount/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterReportingServiceAccountRole087C7949"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:94:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AdotCollector/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAdotCollectorRole82A99364"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:25:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/manifest-OtelNamespace/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClustermanifestOtelNamespace1DD0DCAE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addManifest in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:47:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/chart-AdotCollector/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterchartAdotCollector131A349C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addHelmChart in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:55:13)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/OnEventHandler/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "OnEventHandlerServiceRole15A26729"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/IsCompleteHandler/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IsCompleteHandlerServiceRole5810CC58"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onEvent/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonEvent83C1D0A7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-isComplete/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkisComplete26D7B0CB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onTimeout/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonTimeout0B47CA38"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/waiter-state-machine/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Providerwaiterstatemachine5D4A9DF0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/Provider/framework-onEvent/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonEvent83C1D0A7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Cluster2 in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/Resource/CreationRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterCreationRoleDefaultPolicy1EFC6CA6"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AwsAuth/manifest/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAwsAuthmanifest93406088"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AwsLoadBalancerController/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAwsLoadBalancerControllerConditionJson3D185523"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AwsLoadBalancerController/manifest-AwsLoadBalancerControllerServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAwsLoadBalancerControllermanifestAwsLoadBalancerControllerServiceAccountResourceD93D6252"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ClusterAutoscaler/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterClusterAutoscalerConditionJson9C642B24"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:83:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ClusterAutoscaler/manifest-ClusterAutoscalerServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterClusterAutoscalermanifestClusterAutoscalerServiceAccountResourceEAA348BE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:83:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/OrderingServiceAccount/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterOrderingServiceAccountConditionJson58966B5C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:33:32)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/OrderingServiceAccount/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterOrderingServiceAccountRoleDefaultPolicyE0CB5633"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/OrderingServiceAccount/manifest-OrderingServiceAccountServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterOrderingServiceAccountmanifestOrderingServiceAccountServiceAccountResource66B91260"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:33:32)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/PreparationServiceAccount/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterPreparationServiceAccountConditionJson2FF0B174"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:54:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/PreparationServiceAccount/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterPreparationServiceAccountRoleDefaultPolicyCB94EB58"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/PreparationServiceAccount/manifest-PreparationServiceAccountServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterPreparationServiceAccountmanifestPreparationServiceAccountServiceAccountResource2E538A40"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:54:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/InventoryServiceAccount/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterInventoryServiceAccountConditionJson17537AC3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:74:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/InventoryServiceAccount/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterInventoryServiceAccountRoleDefaultPolicyBE2F5C6E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/InventoryServiceAccount/manifest-InventoryServiceAccountServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterInventoryServiceAccountmanifestInventoryServiceAccountServiceAccountResourceF904CAB1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:74:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ReportingServiceAccount/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterReportingServiceAccountConditionJsonF8DB099C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:94:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ReportingServiceAccount/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterReportingServiceAccountRoleDefaultPolicy4C1FC116"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/ReportingServiceAccount/manifest-ReportingServiceAccountServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterReportingServiceAccountmanifestReportingServiceAccountServiceAccountResourceF800DB29"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:94:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AdotCollector/ConditionJson/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAdotCollectorConditionJson7727384C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:25:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AdotCollector/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAdotCollectorRoleDefaultPolicy641DDAE1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:33:31)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/CoffeeshopCluster/AdotCollector/manifest-AdotCollectorServiceAccountResource/Resource/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopClusterAdotCollectormanifestAdotCollectorServiceAccountResource0582500E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:25:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onEvent/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonEventServiceRole9FF04296"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-isComplete/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkisCompleteServiceRoleB1087139"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onTimeout/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonTimeoutServiceRole28643D26"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/waiter-state-machine/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderwaiterstatemachineRole0C7159F9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/Provider/framework-onEvent/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonEventServiceRole9FF04296"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onEvent/ServiceRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonEventServiceRoleDefaultPolicy48CD2133"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-isComplete/ServiceRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkisCompleteServiceRoleDefaultPolicy2E7140AC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onTimeout/ServiceRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonTimeoutServiceRoleDefaultPolicy2688969F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/waiter-state-machine/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderwaiterstatemachineRoleDefaultPolicyD3C3DA1A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-compute/@aws-cdk--aws-eks.KubectlProvider/Provider/framework-onEvent/ServiceRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ProviderframeworkonEventServiceRoleDefaultPolicy48CD2133"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ]
 }
