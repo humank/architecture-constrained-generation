@@ -56,6 +56,9 @@ anything unfinished → [S] skipped   (jump, with a recorded reason)
 
 Illegal transitions throw. `[x]` requires: every blocking sensor green, a human
 `approved`, and on `reviewer: true` phases an independent reviewer verdict.
+`report --result rejected` on a `[x]` or `[S]` phase is refused (exit 2) and records
+nothing: the only way out of a finished phase is `redo`, which also resets what was
+built on it.
 
 ## Directives
 
@@ -156,10 +159,10 @@ A sensor never throws: a missing or malformed artifact is a finding.
 ## Tests
 
 ```bash
-cd engine && bun run test        # 97 tests: the engine, on fixtures that are not the sample,
+cd engine && bun run test        # 103 tests: the engine, on fixtures that are not the sample,
                                  #   including one full init→done conductor loop
-cd engine && bun run test:sample # 202 tests: the coffeeshop, including its deliberate reds
-cd engine && bun run test:all    # 299
+cd engine && bun run test:sample # 204 tests: the coffeeshop, including its deliberate reds
+cd engine && bun run test:all    # 307
 cd engine && bun run typecheck
 ```
 

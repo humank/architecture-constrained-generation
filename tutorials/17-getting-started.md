@@ -44,7 +44,7 @@ The skills themselves need no build step — they live in `.claude/commands/` an
 ```bash
 bun engine/src/acg.ts doctor      # 139 checks: graph vs skills vs disk vs locks
 bun engine/src/acg.ts sensors     # the 23-sensor catalogue
-cd engine && bun run test && cd .. # 97 tests, no network
+cd engine && bun run test && cd .. # 103 tests, no network
 ```
 
 Then start a session:
@@ -338,7 +338,7 @@ architecture-constrained-generation/
 │   │   ├── intent.ts              # Write isolation
 │   │   └── sensors/               # 23 sensors + registry
 │   ├── hooks/                     # PreToolUse / Stop / PreCompact
-│   └── tests/                     # 299 tests; 2 fixture domains unlike the sample
+│   └── tests/                     # 307 tests; 2 fixture domains unlike the sample
 ├── artifact-schemas/              # What the sensors validate against
 ├── knowledge-base/                # 50+ methodology documents
 ├── docs/

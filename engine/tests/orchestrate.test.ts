@@ -233,6 +233,30 @@ describe("report", () => {
     expect(rec.blockers?.[0]?.message).toBe("hotspot unresolved");
   });
 
+  for (const [finished, mark] of [
+    ["completed", "[x]"],
+    ["skipped", "[S]"],
+  ] as const) {
+    test(`rejected on a ${finished} ${mark} phase is refused and points to redo`, () => {
+      const root = scratch();
+      importFromArch(root);
+      const state = loadState(root);
+      state.phases["01b-storm"].state = finished;
+      state.phases["01b-storm"].blockers = [];
+      writeState(root, state);
+      const before = readArch<Record<string, unknown>>(root, "acg-state.yaml");
+      const out = report("01b-storm", "rejected", "too late", root);
+      expect(out.ok).toBe(false);
+      expect(out.message).toContain("redo --phase 01b-storm");
+      expect(out.message).toContain(mark);
+      // Nothing recorded: the board still says what it said before.
+      expect(readArch<Record<string, unknown>>(root, "acg-state.yaml")).toEqual(before);
+      const rec = loadState(root).phases["01b-storm"];
+      expect(rec.state).toBe(finished);
+      expect(rec.blockers).toEqual([]);
+    });
+  }
+
   test("an unknown phase is refused", () => {
     const root = scratch();
     importFromArch(root);

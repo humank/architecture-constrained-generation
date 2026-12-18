@@ -8,6 +8,8 @@ inherit it.
 
 ```bash
 git clone <this repo> ~/tools/acg          # the toolkit lives here
+cd ~/tools/acg/engine && bun install       # once: the engine's dependencies
+
 cd ~/work/my-system
 bun ~/tools/acg/engine/src/acg.ts init --project my-system --profile generic
 ```
@@ -106,6 +108,7 @@ without touching your artifacts:
 
 ```bash
 git -C ~/tools/acg pull
+(cd ~/tools/acg/engine && bun install)     # in case the engine's dependencies moved
 bun ~/tools/acg/engine/src/acg.ts init --upgrade
 bun ~/tools/acg/engine/src/acg.ts doctor
 ```
@@ -129,6 +132,7 @@ Then you have the sample's `.arch/` and its deliberate reds. Clear them:
 
 ```bash
 rm -rf .arch/0* .arch/acg-state.yaml .arch/audit .arch/quality-reports .arch/glossary.yaml
+(cd engine && bun install)
 bun engine/src/acg.ts init --project my-system
 rm engine/tests/sample-coffeeshop.test.ts    # or point it at your own artifacts
 ```

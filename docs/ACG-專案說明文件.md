@@ -383,9 +383,9 @@ bun engine/src/acg.ts profile                       # 生態系相關的感測�
 
 ```bash
 cd engine
-bun run test          # 97 個：引擎本身，跑在「不是範例」的兩個 fixture 領域上
-bun run test:sample   # 202 個：咖啡店，含它故意的紅燈
-bun run test:all      # 299
+bun run test          # 103 個：引擎本身，跑在「不是範例」的兩個 fixture 領域上
+bun run test:sample   # 204 個：咖啡店，含它故意的紅燈
+bun run test:all      # 307
 bun run typecheck
 ```
 
