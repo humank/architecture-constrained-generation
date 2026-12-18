@@ -58,3 +58,14 @@ vocabulary:
     - backpressure
     - retry
     - throttl
+
+pipeline:
+  definitions:
+    # CDK pipelines are read from the synthesized templates, where each CodeBuild
+    # project's buildspec and environment are already expanded per service. Findings
+    # point back into `source`. Run `npx cdk synth` after changing the stack.
+    - { kind: cloudformation, glob: "iac/cdk.out/*.template.json", source: ["iac/lib/*.ts"] }
+    - { kind: buildspec, glob: "buildspec*.yml" }
+  ports:
+    - { glob: "services/*/Dockerfile", pattern: "^\\s*EXPOSE\\s+(\\d+)" }
+    - { glob: "services/*/src/main/resources/application.yml", kind: yaml, keys: [server.port] }

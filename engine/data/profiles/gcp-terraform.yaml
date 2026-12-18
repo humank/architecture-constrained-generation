@@ -36,3 +36,8 @@ build_files:
       framework: go
 
 cl_check_set: http-json
+
+# Cloud Build (`cloudbuild.yaml`) is not a format pipeline-refs-exist reads yet, so it
+# reports n/a here rather than guessing at a file it cannot parse.
+pipeline:
+  definitions: []

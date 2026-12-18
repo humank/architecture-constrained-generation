@@ -271,6 +271,9 @@ try {
       console.log(`  messaging:      ${profile.messaging.file ?? "(none)"}`);
       console.log(`  cl check set:   ${profile.cl_check_set}`);
       console.log(`  build files:    ${Object.keys(profile.build_files).join(", ") || "(none)"}`);
+      console.log(
+        `  pipeline:       ${profile.pipeline.definitions.map((d) => `${d.glob} (${d.kind})`).join(", ") || "(none)"}`,
+      );
       console.log(`\navailable: ${listProfiles().join(", ")}`);
       break;
     }

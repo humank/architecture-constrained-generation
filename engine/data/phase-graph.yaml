@@ -197,6 +197,11 @@ phases:
       - id: decision-not-restated
         when: { assessment: assessment-2, key: deployment_target, not_in: [none, on-prem] }
       - e2e-story-coverage
+      # The pipeline written here calls Gradle tasks, npm scripts, files and ports. At 05
+      # the code they live in may not exist yet (08 writes it): such references report
+      # n/a and are checked at 09, where nothing is deferred. Where to read the pipeline
+      # comes from the profile; a profile with none reports n/a.
+      - pipeline-refs-exist
       - id: messaging-matches-context-map
         when: { assessment: assessment-2, key: communication, not_in: [sync_http, in_process_events, none] }
 
@@ -290,3 +295,5 @@ phases:
       - id: decision-not-restated
         when: { assessment: assessment-2, key: deployment_target, not_in: [none, on-prem] }
       - e2e-story-coverage
+      # Everything the pipeline calls must exist by now: no later phase writes code.
+      - pipeline-refs-exist

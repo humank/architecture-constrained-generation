@@ -12,7 +12,7 @@ consumes:
   - .arch/01-discovery/domain-stories/
 produces:
   - .arch/08-implementation/implementation-report.md
-sensors: [files-exist, decision-not-restated, e2e-story-coverage]
+sensors: [files-exist, decision-not-restated, e2e-story-coverage, pipeline-refs-exist]
 ---
 
 # Phase 9: Deploy and Verify

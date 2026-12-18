@@ -5,6 +5,7 @@ import { decisionNotRestated } from "../src/sensors/decision-not-restated.ts";
 import { docsEventsMatchStorm } from "../src/sensors/docs-events.ts";
 import { frameworkVersionMatrix } from "../src/sensors/framework-version-matrix.ts";
 import { sourceFingerprint } from "../src/sensors/source-fingerprint.ts";
+import { pipelineRefsExist } from "../src/sensors/pipeline-refs-exist.ts";
 import { gherkinActorMatchesDst } from "../src/sensors/gherkin-actor.ts";
 import { messagingMatchesContextMap } from "../src/sensors/messaging-context-map.ts";
 import Ajv from "ajv";
@@ -221,6 +222,117 @@ describe("source-fingerprint", () => {
     expect(bad.some((f) => /OrderDelivered has no matching type/.test(f.message))).toBe(true);
     expect(bad.some((f) => /no Actor View declares/.test(f.message))).toBe(true);
     expect(bad.some((f) => /named after DS-01/.test(f.message))).toBe(true);
+  });
+});
+
+describe("pipeline-refs-exist", () => {
+  /**
+   * The pipeline gaps the sample keeps on purpose. Each is a test suite or a value the
+   * methodology requires and nobody has supplied yet — the owner's CodeStar connection,
+   * the integration/acceptance/contract suites, the k6 script, Playwright and Lighthouse
+   * CI. Writing them, or deleting their stages, is a product decision; the engine's job
+   * is to say so at the gate.
+   */
+  const KEPT: [RegExp, string][] = [
+    [/source setting ConnectionArn=.*connection\/PLACEHOLDER/, "the CodeStar connection is a placeholder"],
+    [/source setting FullRepositoryId=your-org\/coffeeshop/, "the source repository is a placeholder"],
+    [/Gradle task "dependencyCheckAnalyze" is not defined/, "SCA plugin not applied (masked by || true)"],
+    [/Gradle task "integrationTest" is not defined/, "no integration test suite"],
+    [/Gradle task "acceptanceTest" is not defined/, "no BDD acceptance suite"],
+    [/Gradle task "pactVerify" is not defined/, "no Pact verification"],
+    [/directory services\/ordering-service\/k6 does not exist/, "no k6 directory"],
+    [/file services\/ordering-service\/k6\/load-test\.js does not exist/, "no k6 load test"],
+    [/npx binary "playwright"/, "Playwright is not set up"],
+    [/npx binary "lhci"/, "Lighthouse CI is not set up"],
+  ];
+
+  test("reports exactly the pipeline gaps the sample keeps, and no others", () => {
+    const bad = fails(pipelineRefsExist(REPO, "05-delivery"));
+    for (const [pattern, why] of KEPT) {
+      expect(bad.filter((f) => pattern.test(f.message)).length, why).toBe(1);
+    }
+    expect(bad.map((f) => f.message).filter((m) => !KEPT.some(([p]) => p.test(m)))).toEqual([]);
+    expect(bad.every((f) => f.blocking)).toBe(true);
+  });
+
+  test("every red light names the line in the CDK source to fix", () => {
+    for (const f of fails(pipelineRefsExist(REPO, "05-delivery"))) {
+      expect(f.message).toMatch(/^iac\/lib\/cicd-stack\.ts:\d+/);
+    }
+  });
+
+  test("the same red lights at 09-deploy, where nothing is deferred", () => {
+    const at05 = fails(pipelineRefsExist(REPO, "05-delivery")).map((f) => f.message);
+    const at09 = fails(pipelineRefsExist(REPO, "09-deploy")).map((f) => f.message);
+    expect(at09).toEqual(at05);
+    // The sample's code exists, so 05 had nothing to defer either.
+    expect(pipelineRefsExist(REPO, "05-delivery").some((f) => f.status === "na")).toBe(false);
+  });
+
+  test("the gaps that were plain bugs stay fixed", () => {
+    const messages = pipelineRefsExist(REPO).map((f) => f.message).join("\n");
+    expect(messages).not.toMatch(/k8s\/overlays/); // deploy uses the Helm chart
+    expect(messages).not.toMatch(/localhost:8080/); // per-service port
+    expect(messages).not.toMatch(/test:component/); // the script exists
+    expect(messages).not.toMatch(/k8s\/coffeeshop/); // the chart is in the deploy's input
+  });
+
+  interface CodeBuildProject {
+    name: string;
+    spec: { artifacts?: { files?: string[] } };
+    env: { Name: string; Value: unknown }[];
+  }
+
+  /** A scratch clone whose cicd template is a real copy, with its CodeBuild projects edited. */
+  function withProjects(edit: (projects: CodeBuildProject[]) => void): string {
+    const root = scratch();
+    rmSync(join(root, "iac/cdk.out"));
+    mkdirSync(join(root, "iac/cdk.out"), { recursive: true });
+    const file = "iac/cdk.out/coffeeshop-staging-cicd.template.json";
+    const template = JSON.parse(readFileSync(join(REPO, file), "utf8"));
+    const projects: (CodeBuildProject & { props: Record<string, any> })[] = [];
+    for (const res of Object.values(template.Resources) as { Type: string; Properties: Record<string, any> }[]) {
+      if (res.Type !== "AWS::CodeBuild::Project" || typeof res.Properties.Source.BuildSpec !== "string") continue;
+      projects.push({
+        name: res.Properties.Name,
+        spec: JSON.parse(res.Properties.Source.BuildSpec),
+        env: res.Properties.Environment.EnvironmentVariables,
+        props: res.Properties,
+      });
+    }
+    edit(projects);
+    for (const p of projects) p.props.Source.BuildSpec = JSON.stringify(p.spec, null, 2);
+    writeFileSync(join(root, file), JSON.stringify(template, null, 1));
+    return root;
+  }
+
+  test("taking k8s/ out of the commit artifact is caught: the deploy runs on that artifact", () => {
+    const root = withProjects((projects) => {
+      for (const p of projects) {
+        if (p.spec.artifacts?.files) p.spec.artifacts.files = p.spec.artifacts.files.filter((f) => f !== "k8s/**/*");
+      }
+    });
+    const bad = fails(pipelineRefsExist(root));
+    const chart = bad.find((f) => /k8s\/coffeeshop/.test(f.message));
+    expect(chart?.message).toContain("not in input artifact BuildOutput");
+    expect(chart?.message).toMatch(/^iac\/lib\/cicd-stack\.ts:\d+/);
+    expect(bad).toHaveLength(KEPT.length + 1);
+  });
+
+  test("a health check on a port the service does not listen on is caught", () => {
+    const root = withProjects((projects) => {
+      for (const p of projects.filter((x) => x.name === "coffeeshop-staging-ordering-deploy")) {
+        p.env.find((e) => e.Name === "SERVICE_PORT")!.Value = "8080";
+      }
+    });
+    const port = fails(pipelineRefsExist(root)).find((f) => /localhost:8080/.test(f.message));
+    expect(port?.message).toContain("8081 in services/ordering-service/Dockerfile");
+    expect(port?.message).toContain("coffeeshop-staging-ordering-deploy");
+  });
+
+  test("the 05-delivery gate refuses on it", () => {
+    const findings = runSensors(["pipeline-refs-exist"], REPO, { phase: "05-delivery" });
+    expect(findings.filter((f) => f.blocking && f.status === "fail")).toHaveLength(KEPT.length);
   });
 });
 

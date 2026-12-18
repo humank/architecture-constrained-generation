@@ -10,7 +10,7 @@ bun run test:all      # both
 
 ## `bun run test` — the engine
 
-`text`, `state`, `fixture-domains`, `intent`, `init`, `workflow-loop`.
+`text`, `state`, `fixture-domains`, `intent`, `init`, `workflow-loop`, `pipeline-refs`.
 
 These never read the repo's `.arch/`. The sensor coverage runs against
 `tests/fixtures/domains/*`, two domains chosen to be unlike each other:
@@ -30,7 +30,8 @@ green.** A failure here means the engine is broken, not that your artifacts diff
 These read the repo's own `.arch/`, and several of them assert that a sensor **fails** —
 the sample deliberately ships the lies the engine exists to catch (see plan §10:
 cashier vs Waiter, `ap-east-2` vs `us-east-1`, `OrderPaid`, seven unrouted actor-view
-pages, Spring Boot 4.x vs Gradle 3.4.4).
+pages, Spring Boot 4.x vs Gradle 3.4.4, and a pipeline calling test suites, a load
+test, Playwright and a CodeStar connection that do not exist yet).
 
 **If you have replaced `.arch/`, this suite is expected to fail.** Point it at your own
 artifacts or delete it; it is a test of the example, not of the engine.

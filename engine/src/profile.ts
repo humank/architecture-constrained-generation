@@ -19,6 +19,31 @@ export interface BuildFile {
   framework: string;
 }
 
+/**
+ * Where a CI/CD pipeline definition lives, and in what shape.
+ *
+ * `cloudformation`: synthesized templates (CDK's `cdk.out`). Each CodeBuild project's
+ * buildspec and environment come out fully expanded per service, and the CodePipeline
+ * wiring says which artifact each build runs on. `source` names the hand-written
+ * files they came from, so a finding can point at a line a human can edit.
+ * `buildspec`: a CodeBuild buildspec YAML kept in the repository.
+ */
+export interface PipelineDefinition {
+  kind: "cloudformation" | "buildspec";
+  /** Repo-relative glob. `*` matches within one path segment; there is no `**`. */
+  glob: string;
+  source?: string[];
+}
+
+/** A file that declares the port a workload listens on. */
+export interface PortSource {
+  glob: string;
+  /** Regex with one capture group. Omit for `kind: yaml`. */
+  pattern?: string;
+  kind?: "yaml";
+  keys?: string[];
+}
+
 export interface Profile {
   id: string;
   extends?: string;
@@ -38,6 +63,14 @@ export interface Profile {
   build_files: Record<string, BuildFile[]>;
   cl_check_set: string;
   vocabulary: { technical: string[]; event_suffixes: string[] };
+  pipeline: {
+    definitions: PipelineDefinition[];
+    ports: PortSource[];
+    /** Values that mark a template left unfilled: `your-org`, `PLACEHOLDER`. Case-insensitive. */
+    placeholders: string[];
+    /** Path segments a build creates rather than reads (`build`, `dist`). Never in the repo. */
+    generated_dirs: string[];
+  };
 }
 
 const cache = new Map<string, Profile>();
@@ -90,6 +123,7 @@ export function loadProfile(id: string, seen: string[] = []): Profile {
     build_files: { ...base.build_files, ...(raw.build_files ?? {}) },
     cl_check_set: raw.cl_check_set ?? base.cl_check_set,
     vocabulary: { ...base.vocabulary, ...(raw.vocabulary ?? {}) },
+    pipeline: { ...base.pipeline, ...(raw.pipeline ?? {}) },
   };
   cache.set(id, merged);
   return merged;
@@ -111,6 +145,7 @@ const EMPTY: Profile = {
   build_files: {},
   cl_check_set: "none",
   vocabulary: { technical: [], event_suffixes: [] },
+  pipeline: { definitions: [], ports: [], placeholders: [], generated_dirs: [] },
 };
 
 /**
