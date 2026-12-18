@@ -26,6 +26,7 @@ import { testStackMatrix } from "./test-stack-matrix.ts";
 import { sourceFingerprint } from "./source-fingerprint.ts";
 import { commandsImplemented } from "./commands-implemented.ts";
 import { godAggregate } from "./god-aggregate.ts";
+import { pipelineRefsExist } from "./pipeline-refs-exist.ts";
 
 export type SensorRunner = (root?: string, phase?: string) => SensorFinding[];
 
@@ -45,6 +46,7 @@ const RUNNERS: Record<string, SensorRunner> = {
   "gherkin-actor-matches-dst": gherkinActorMatchesDst,
   "e2e-story-coverage": e2eStoryCoverage,
   "decision-not-restated": decisionNotRestated,
+  "pipeline-refs-exist": pipelineRefsExist,
   "messaging-matches-context-map": messagingMatchesContextMap,
   "docs-events-match-storm": docsEventsMatchStorm,
   "framework-version-matrix": frameworkVersionMatrix,

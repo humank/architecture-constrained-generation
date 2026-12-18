@@ -604,7 +604,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\",\n      \"k8s/**/*\",\n      \"scripts/ci/**/*\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -2001,6 +2001,21 @@
          ]
         ]
        }
+      },
+      {
+       "Name": "CHART_KEY",
+       "Type": "PLAINTEXT",
+       "Value": "ordering"
+      },
+      {
+       "Name": "SERVICE_PORT",
+       "Type": "PLAINTEXT",
+       "Value": "8081"
+      },
+      {
+       "Name": "IMAGE_REPOSITORY",
+       "Type": "PLAINTEXT",
+       "Value": "coffeeshop-staging/ordering-service"
       }
      ],
      "Image": "aws/codebuild/standard:7.0",
@@ -2016,7 +2031,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -LO \\\"https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl\\\"\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"cd k8s/overlays/$ENVIRONMENT\",\n        \"kustomize edit set image $ECR_REPO_URI:$IMAGE_TAG\",\n        \"kubectl apply -k .\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n coffeeshop --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n coffeeshop -- curl -sf http://localhost:8080/actuator/health\"\n      ]\n    }\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl\",\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl.sha256\",\n        \"echo \\\"$(cat kubectl.sha256)  kubectl\\\" | sha256sum --check\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"sha256sum --check helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"tar xzf helm-v3.16.4-linux-amd64.tar.gz\",\n        \"mv linux-amd64/helm /usr/local/bin/helm\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"bash scripts/ci/helm-upgrade.sh coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n $ENVIRONMENT --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n $ENVIRONMENT -- wget -q -O- http://localhost:$SERVICE_PORT/actuator/health\"\n      ]\n    }\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -2037,6 +2052,59 @@
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-ordering/Resource"
+   }
+  },
+  "DeployAccessorderingA61A8018": {
+   "Type": "AWS::EKS::AccessEntry",
+   "Properties": {
+    "AccessPolicies": [
+     {
+      "AccessScope": {
+       "Namespaces": [
+        "staging"
+       ],
+       "Type": "namespace"
+      },
+      "PolicyArn": {
+       "Fn::Join": [
+        "",
+        [
+         "arn:",
+         {
+          "Ref": "AWS::Partition"
+         },
+         ":eks::aws:cluster-access-policy/AmazonEKSEditPolicy"
+        ]
+       ]
+      }
+     }
+    ],
+    "ClusterName": {
+     "Fn::ImportValue": "coffeeshop-staging-compute:ExportsOutputRefCoffeeshopCluster0BADC19FA4573C3A"
+    },
+    "PrincipalArn": {
+     "Fn::GetAtt": [
+      "DeployorderingRole113D1C50",
+      "Arn"
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "Environment",
+      "Value": "staging"
+     },
+     {
+      "Key": "ManagedBy",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Project",
+      "Value": "coffeeshop"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "coffeeshop-staging-cicd/DeployAccess-ordering/Resource"
    }
   },
   "PipelineorderingRole38C55A7F": {
@@ -3401,7 +3469,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\",\n      \"k8s/**/*\",\n      \"scripts/ci/**/*\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -4517,6 +4585,21 @@
          ]
         ]
        }
+      },
+      {
+       "Name": "CHART_KEY",
+       "Type": "PLAINTEXT",
+       "Value": "preparation"
+      },
+      {
+       "Name": "SERVICE_PORT",
+       "Type": "PLAINTEXT",
+       "Value": "8082"
+      },
+      {
+       "Name": "IMAGE_REPOSITORY",
+       "Type": "PLAINTEXT",
+       "Value": "coffeeshop-staging/preparation-service"
       }
      ],
      "Image": "aws/codebuild/standard:7.0",
@@ -4532,7 +4615,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -LO \\\"https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl\\\"\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"cd k8s/overlays/$ENVIRONMENT\",\n        \"kustomize edit set image $ECR_REPO_URI:$IMAGE_TAG\",\n        \"kubectl apply -k .\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n coffeeshop --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n coffeeshop -- curl -sf http://localhost:8080/actuator/health\"\n      ]\n    }\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl\",\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl.sha256\",\n        \"echo \\\"$(cat kubectl.sha256)  kubectl\\\" | sha256sum --check\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"sha256sum --check helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"tar xzf helm-v3.16.4-linux-amd64.tar.gz\",\n        \"mv linux-amd64/helm /usr/local/bin/helm\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"bash scripts/ci/helm-upgrade.sh coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n $ENVIRONMENT --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n $ENVIRONMENT -- wget -q -O- http://localhost:$SERVICE_PORT/actuator/health\"\n      ]\n    }\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -4553,6 +4636,59 @@
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-preparation/Resource"
+   }
+  },
+  "DeployAccesspreparation309A5C62": {
+   "Type": "AWS::EKS::AccessEntry",
+   "Properties": {
+    "AccessPolicies": [
+     {
+      "AccessScope": {
+       "Namespaces": [
+        "staging"
+       ],
+       "Type": "namespace"
+      },
+      "PolicyArn": {
+       "Fn::Join": [
+        "",
+        [
+         "arn:",
+         {
+          "Ref": "AWS::Partition"
+         },
+         ":eks::aws:cluster-access-policy/AmazonEKSEditPolicy"
+        ]
+       ]
+      }
+     }
+    ],
+    "ClusterName": {
+     "Fn::ImportValue": "coffeeshop-staging-compute:ExportsOutputRefCoffeeshopCluster0BADC19FA4573C3A"
+    },
+    "PrincipalArn": {
+     "Fn::GetAtt": [
+      "DeploypreparationRoleC35007C9",
+      "Arn"
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "Environment",
+      "Value": "staging"
+     },
+     {
+      "Key": "ManagedBy",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Project",
+      "Value": "coffeeshop"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "coffeeshop-staging-cicd/DeployAccess-preparation/Resource"
    }
   },
   "PipelinepreparationRole193B34D0": {
@@ -5804,7 +5940,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\",\n      \"k8s/**/*\",\n      \"scripts/ci/**/*\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -6920,6 +7056,21 @@
          ]
         ]
        }
+      },
+      {
+       "Name": "CHART_KEY",
+       "Type": "PLAINTEXT",
+       "Value": "inventory"
+      },
+      {
+       "Name": "SERVICE_PORT",
+       "Type": "PLAINTEXT",
+       "Value": "8083"
+      },
+      {
+       "Name": "IMAGE_REPOSITORY",
+       "Type": "PLAINTEXT",
+       "Value": "coffeeshop-staging/inventory-service"
       }
      ],
      "Image": "aws/codebuild/standard:7.0",
@@ -6935,7 +7086,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -LO \\\"https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl\\\"\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"cd k8s/overlays/$ENVIRONMENT\",\n        \"kustomize edit set image $ECR_REPO_URI:$IMAGE_TAG\",\n        \"kubectl apply -k .\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n coffeeshop --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n coffeeshop -- curl -sf http://localhost:8080/actuator/health\"\n      ]\n    }\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl\",\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl.sha256\",\n        \"echo \\\"$(cat kubectl.sha256)  kubectl\\\" | sha256sum --check\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"sha256sum --check helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"tar xzf helm-v3.16.4-linux-amd64.tar.gz\",\n        \"mv linux-amd64/helm /usr/local/bin/helm\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"bash scripts/ci/helm-upgrade.sh coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n $ENVIRONMENT --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n $ENVIRONMENT -- wget -q -O- http://localhost:$SERVICE_PORT/actuator/health\"\n      ]\n    }\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -6956,6 +7107,59 @@
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-inventory/Resource"
+   }
+  },
+  "DeployAccessinventory0EF7D93B": {
+   "Type": "AWS::EKS::AccessEntry",
+   "Properties": {
+    "AccessPolicies": [
+     {
+      "AccessScope": {
+       "Namespaces": [
+        "staging"
+       ],
+       "Type": "namespace"
+      },
+      "PolicyArn": {
+       "Fn::Join": [
+        "",
+        [
+         "arn:",
+         {
+          "Ref": "AWS::Partition"
+         },
+         ":eks::aws:cluster-access-policy/AmazonEKSEditPolicy"
+        ]
+       ]
+      }
+     }
+    ],
+    "ClusterName": {
+     "Fn::ImportValue": "coffeeshop-staging-compute:ExportsOutputRefCoffeeshopCluster0BADC19FA4573C3A"
+    },
+    "PrincipalArn": {
+     "Fn::GetAtt": [
+      "DeployinventoryRole3D3D23EB",
+      "Arn"
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "Environment",
+      "Value": "staging"
+     },
+     {
+      "Key": "ManagedBy",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Project",
+      "Value": "coffeeshop"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "coffeeshop-staging-cicd/DeployAccess-inventory/Resource"
    }
   },
   "PipelineinventoryRoleFBB72748": {
@@ -8207,7 +8411,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"runtime-versions\": {\n        \"java\": \"corretto21\"\n      }\n    },\n    \"pre_build\": {\n      \"commands\": [\n        \"echo Logging in to Amazon ECR...\",\n        \"aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com\",\n        \"export IMAGE_TAG=$CODEBUILD_RESOLVED_SOURCE_VERSION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Commit stage: compile, unit tests, SCA ===\\\"\",\n        \"./gradlew -p services/$SERVICE_NAME clean build test\",\n        \"./gradlew -p services/$SERVICE_NAME dependencyCheckAnalyze || true\",\n        \"echo \\\"=== Building Docker image ===\\\"\",\n        \"docker build -f services/$SERVICE_NAME/Dockerfile -t $ECR_REPO_URI:$IMAGE_TAG .\"\n      ]\n    },\n    \"post_build\": {\n      \"commands\": [\n        \"docker push $ECR_REPO_URI:$IMAGE_TAG\",\n        \"echo \\\"IMAGE_TAG=$IMAGE_TAG\\\" > build_info.env\",\n        \"echo Build completed on `date`\"\n      ]\n    }\n  },\n  \"artifacts\": {\n    \"files\": [\n      \"services/$SERVICE_NAME/build/**/*\",\n      \"build_info.env\",\n      \"k8s/**/*\",\n      \"scripts/ci/**/*\"\n    ],\n    \"discard-paths\": \"no\"\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -8761,6 +8965,21 @@
          ]
         ]
        }
+      },
+      {
+       "Name": "CHART_KEY",
+       "Type": "PLAINTEXT",
+       "Value": "reporting"
+      },
+      {
+       "Name": "SERVICE_PORT",
+       "Type": "PLAINTEXT",
+       "Value": "8084"
+      },
+      {
+       "Name": "IMAGE_REPOSITORY",
+       "Type": "PLAINTEXT",
+       "Value": "coffeeshop-staging/reporting-service"
       }
      ],
      "Image": "aws/codebuild/standard:7.0",
@@ -8776,7 +8995,7 @@
      ]
     },
     "Source": {
-     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -LO \\\"https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl\\\"\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"cd k8s/overlays/$ENVIRONMENT\",\n        \"kustomize edit set image $ECR_REPO_URI:$IMAGE_TAG\",\n        \"kubectl apply -k .\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n coffeeshop --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n coffeeshop -- curl -sf http://localhost:8080/actuator/health\"\n      ]\n    }\n  }\n}",
+     "BuildSpec": "{\n  \"version\": \"0.2\",\n  \"phases\": {\n    \"install\": {\n      \"commands\": [\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl\",\n        \"curl -fsSLO https://dl.k8s.io/release/v1.31.4/bin/linux/amd64/kubectl.sha256\",\n        \"echo \\\"$(cat kubectl.sha256)  kubectl\\\" | sha256sum --check\",\n        \"chmod +x kubectl && mv kubectl /usr/local/bin/\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz\",\n        \"curl -fsSLO https://get.helm.sh/helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"sha256sum --check helm-v3.16.4-linux-amd64.tar.gz.sha256sum\",\n        \"tar xzf helm-v3.16.4-linux-amd64.tar.gz\",\n        \"mv linux-amd64/helm /usr/local/bin/helm\",\n        \"aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION\"\n      ]\n    },\n    \"build\": {\n      \"commands\": [\n        \"echo \\\"=== Deploying $SERVICE_NAME to EKS ===\\\"\",\n        \"export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)\",\n        \"bash scripts/ci/helm-upgrade.sh coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m\",\n        \"kubectl rollout status deployment/$SERVICE_NAME -n $ENVIRONMENT --timeout=300s\",\n        \"echo \\\"=== Health check ===\\\"\",\n        \"kubectl exec deploy/$SERVICE_NAME -n $ENVIRONMENT -- wget -q -O- http://localhost:$SERVICE_PORT/actuator/health\"\n      ]\n    }\n  }\n}",
      "Type": "NO_SOURCE"
     },
     "Tags": [
@@ -8797,6 +9016,59 @@
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-reporting/Resource"
+   }
+  },
+  "DeployAccessreporting8A054272": {
+   "Type": "AWS::EKS::AccessEntry",
+   "Properties": {
+    "AccessPolicies": [
+     {
+      "AccessScope": {
+       "Namespaces": [
+        "staging"
+       ],
+       "Type": "namespace"
+      },
+      "PolicyArn": {
+       "Fn::Join": [
+        "",
+        [
+         "arn:",
+         {
+          "Ref": "AWS::Partition"
+         },
+         ":eks::aws:cluster-access-policy/AmazonEKSEditPolicy"
+        ]
+       ]
+      }
+     }
+    ],
+    "ClusterName": {
+     "Fn::ImportValue": "coffeeshop-staging-compute:ExportsOutputRefCoffeeshopCluster0BADC19FA4573C3A"
+    },
+    "PrincipalArn": {
+     "Fn::GetAtt": [
+      "DeployreportingRole3140D8E1",
+      "Arn"
+     ]
+    },
+    "Tags": [
+     {
+      "Key": "Environment",
+      "Value": "staging"
+     },
+     {
+      "Key": "ManagedBy",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Project",
+      "Value": "coffeeshop"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "coffeeshop-staging-cicd/DeployAccess-reporting/Resource"
    }
   },
   "PipelinereportingRole714156DE": {
@@ -11353,7 +11625,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/5WPT0/DMAzFP8t6TgMUiX+3bdw3lSNCqE3N5DZNqjgZTFG+O0lTUThy8kue/Xt2xav7R369aT6pFN1QSmy5f7GNGFj8evcgDPc1TJrQanNh+w+1vgKjW+53Tgxgk5PVqy9G/EJVPBW/qQkX22eLeG7dOqufQYKFQ9uDsFSEN5ato5YoLis1v//BzgPxFAsjqBkdmNAdtA5lx/3R6BSZEhYZGDZjvFZLmO9MdV0jq4yYcAKJCiJlUXPHokNge0dWjzWQdkZk2o/+Y8XoM3Zgdg0B2xKBjRufUJ3SzMHZycW1VIzkPV2dqzv+wG82PSGWximLI/A612++TqSNyQEAAA=="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/5VQy07DMBD8lubsGAgSr1taOLcKR4RQ4izV5mFHXrtQWf537Dgi5chpZz27MzsueHH/yK839Rflou3zARvuXk0tehaePhwIzV0FkyI0Sp/Z7lOunWd0y93Wih5MZBJ6c9mI3yizp+xSNcqF8ZkinkZLa9QzDGBg33QgDGX+nSXqoAYU51U19f/QTgshioER5CztmVAtNBaHlruDVtEyOizQM6zHkFYNMOeMdT0jIc+gJ+5KIYDoRZr0JRdt8phwggElBJsFzRIL9p7tLBk1VkDKapHsfvEfKtx2whb0tiZgJRGYEOmI8hh39tZMNtwtgyXv6OpU3PEHfrPpCDHXVhocgVep/gBh++vg6gEAAA=="
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/CDKMetadata/Default"

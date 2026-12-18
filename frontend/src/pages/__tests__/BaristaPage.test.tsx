@@ -1,4 +1,5 @@
 import { render, screen, waitFor } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { describe, it, expect } from "vitest";
@@ -47,7 +48,10 @@ describe("BaristaPage", () => {
 
     // Click inventory tab
     const inventoryTab = await screen.findByText(/Inventory/i);
-    inventoryTab.click();
+    // Radix Tabs switches on mousedown/focus, not on a bare click event, so
+    // `element.click()` never changed the tab. user-event fires the full
+    // pointer sequence a real click does.
+    await userEvent.click(inventoryTab);
 
     await waitFor(() => {
       // Milk should show as low stock (25%, alertTriggered=true)

@@ -461,7 +461,9 @@
        }
       ]
      },
-     "accessConfig": {}
+     "accessConfig": {
+      "authenticationMode": "API_AND_CONFIG_MAP"
+     }
     },
     "AssumeRoleArn": {
      "Fn::GetAtt": [

@@ -16,7 +16,7 @@ produces:
   - .arch/05-delivery/runbooks/
   - iac/
   - k8s/
-sensors: [files-exist, decision-not-restated, e2e-story-coverage, messaging-matches-context-map]
+sensors: [files-exist, decision-not-restated, e2e-story-coverage, pipeline-refs-exist, messaging-matches-context-map]
 ---
 
 # Phase 5: Delivery Pipeline & Observability
@@ -279,5 +279,11 @@ Present:
 5. `cdk synth` verification result
 
 Quality gate: check pipeline completeness, SLO coverage, IaC deployability.
+
+`pipeline-refs-exist` reads the pipeline from the synthesized templates, so run
+`cdk synth` before the gate. It refuses a pipeline that calls a Gradle task, npm script,
+`npx` binary, file, directory or port the repository does not have, or whose source
+stage is still a placeholder. A stage whose test suite is not written yet stays red
+until it is written; do not delete the stage or mask the call with `|| true` to pass.
 
 $ARGUMENTS

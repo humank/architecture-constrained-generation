@@ -3,7 +3,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node, ts-node..."
       ]
     },
@@ -34,8 +34,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     },
@@ -53,8 +53,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     },
@@ -87,8 +87,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:118:5)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:121:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -101,8 +101,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:119:5)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:122:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -115,8 +115,8 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:120:5)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:123:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -156,8 +156,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...aws-cdk-lib, new KubectlV31Layer in @aws-cdk/lambda-layer-kubectl-v31...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:31:21)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:31:21)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -171,8 +171,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -186,8 +186,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -213,7 +213,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -227,7 +227,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -241,7 +241,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -255,8 +255,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -276,7 +276,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -290,7 +290,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -304,7 +304,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -318,7 +318,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -332,8 +332,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -373,8 +373,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:60:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)"
       ]
     }
   ],
@@ -387,8 +387,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:60:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)"
       ]
     }
   ],
@@ -401,7 +401,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)",
         "...node internals..."
       ]
     }
@@ -441,8 +441,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -456,8 +456,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -471,8 +471,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -486,8 +486,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:43:18)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:46:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -501,7 +501,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)"
       ]
     }
   ],
@@ -514,8 +514,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)"
       ]
     }
   ],
@@ -528,8 +528,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)"
       ]
     }
   ],
@@ -542,7 +542,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)"
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)"
       ]
     }
   ],
@@ -555,8 +555,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals..."
       ]
     }
@@ -570,8 +570,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)"
       ]
     }
   ],
@@ -584,7 +584,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...App.synth in aws-cdk-lib...",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)"
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:98:5)"
       ]
     }
   ],
@@ -597,7 +597,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)"
       ]
     }
   ],
@@ -610,8 +610,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -625,8 +625,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -640,8 +640,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:43:18)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:46:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -655,8 +655,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:60:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -683,8 +683,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addHelmChart in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:67:18)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:70:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -698,8 +698,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:83:39)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:86:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -713,8 +713,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addHelmChart in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:92:18)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:95:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -728,8 +728,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addManifest in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:111:38)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:114:38)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -743,8 +743,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:33:32)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:33:32)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -758,8 +758,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:54:35)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:54:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -773,8 +773,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:74:33)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:74:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -788,8 +788,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:94:33)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:94:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -803,8 +803,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:25:28)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/observability-stack.ts:25:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:76:28)",
         "...node internals, ts-node, ts-node..."
       ]
     }
@@ -818,8 +818,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addManifest in aws-cdk-lib...",
-        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:47:35)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/observability-stack.ts:47:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:76:28)",
         "...node internals, ts-node..."
       ]
     }
@@ -833,8 +833,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addHelmChart in aws-cdk-lib...",
-        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:55:13)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/observability-stack.ts:55:13)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:76:28)",
         "...node internals, ts-node..."
       ]
     }
@@ -913,7 +913,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)"
       ]
     }
   ],
@@ -926,7 +926,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Cluster2 in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:25:20)"
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:25:20)"
       ]
     }
   ],
@@ -965,8 +965,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:60:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -980,8 +980,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:57:44)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:60:44)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals..."
       ]
     }
@@ -995,8 +995,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:83:39)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:86:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals, ts-node..."
       ]
     }
@@ -1010,8 +1010,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/compute-stack.ts:83:39)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:49:22)",
+        "new ComputeStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/compute-stack.ts:86:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:49:22)",
         "...node internals..."
       ]
     }
@@ -1025,8 +1025,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:33:32)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:33:32)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node..."
       ]
     }
@@ -1053,8 +1053,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:33:32)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:33:32)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals..."
       ]
     }
@@ -1068,8 +1068,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:54:35)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:54:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node..."
       ]
     }
@@ -1096,8 +1096,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:54:35)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:54:35)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals..."
       ]
     }
@@ -1111,8 +1111,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:74:33)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:74:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node..."
       ]
     }
@@ -1139,8 +1139,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:74:33)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:74:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals..."
       ]
     }
@@ -1154,8 +1154,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:94:33)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:94:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals, ts-node..."
       ]
     }
@@ -1182,8 +1182,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/iam-stack.ts:94:33)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:56:18)",
+        "new IamStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/iam-stack.ts:94:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:56:18)",
         "...node internals..."
       ]
     }
@@ -1197,8 +1197,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:25:28)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/observability-stack.ts:25:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:76:28)",
         "...node internals, ts-node..."
       ]
     }
@@ -1212,8 +1212,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
-        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:33:31)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/observability-stack.ts:33:31)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:76:28)",
         "...node internals..."
       ]
     }
@@ -1227,8 +1227,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...PropertyInjectable.addServiceAccount in aws-cdk-lib...",
-        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/observability-stack.ts:25:28)",
-        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:76:28)",
+        "new ObservabilityStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/observability-stack.ts:25:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:76:28)",
         "...node internals..."
       ]
     }

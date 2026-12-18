@@ -151,16 +151,16 @@
         }
       }
     },
-    "6f20be7e0661e92f36704d328fe01e6eed2f8e6a0bc89b6da284f976a1e46d7f": {
+    "79e2e578602710311b73b2a2a018683e3c549052fa70f89037b1326e8a1ab240": {
       "displayName": "coffeeshop-staging-compute Template",
       "source": {
         "path": "coffeeshop-staging-compute.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "584518143473-us-east-1-10fccc7c": {
+        "584518143473-us-east-1-0d2e2b37": {
           "bucketName": "cdk-hnb659fds-assets-584518143473-us-east-1",
-          "objectKey": "6f20be7e0661e92f36704d328fe01e6eed2f8e6a0bc89b6da284f976a1e46d7f.json",
+          "objectKey": "79e2e578602710311b73b2a2a018683e3c549052fa70f89037b1326e8a1ab240.json",
           "region": "us-east-1",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-file-publishing-role-584518143473-us-east-1"
         }

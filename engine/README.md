@@ -152,6 +152,7 @@ Three rules the catalogue is tested against:
 | `gherkin-actor-matches-dst` | yes | A scenario giving a command to the wrong actor |
 | `e2e-story-coverage` | yes | A to-be story with no journey feature or no pipeline smoke entry |
 | `decision-not-restated` | yes | Infrastructure restating a locked decision as a literal that disagrees with it. Where to look comes from the profile |
+| `pipeline-refs-exist` | yes | A CI/CD pipeline calling what the repository does not have: a Gradle task, an `npm run` script, an `npx` binary no locked package provides, a directory or file (in the artifact that build actually receives), a `localhost` port the deployed workload does not declare, a source stage left at a template placeholder. One finding per reference, at `file:line` in the hand-written source |
 | `docs-events-match-storm` | yes | A diagram inventing an event name |
 | `framework-version-matrix` | yes | A questionnaire framework version the build file cannot honour, in any ecosystem the profile knows |
 | `source-fingerprint` | yes | An event with no type; a route no actor view declares; a declared page nothing routes; a story whose E2E file is a name with no test in it |
@@ -162,13 +163,35 @@ Three rules the catalogue is tested against:
 
 A sensor never throws: a missing or malformed artifact is a finding.
 
+### `pipeline-refs-exist`
+
+Mounted at 05-delivery and 09-deploy. The profile's `pipeline.definitions` says where
+the pipeline is written down: on `aws-cdk-ts` the synthesized templates in
+`iac/cdk.out` (each CodeBuild project's buildspec and environment are already expanded
+per service there, and the CodePipeline wiring says which artifact each build runs on),
+with findings mapped back to `iac/lib/*.ts`; on `terraform-aws` the `buildspec*.yml`
+files. A profile with no pipeline format (`none`, `gcp-terraform`) reports `na`.
+
+- **Gradle tasks are read statically**, not with `./gradlew tasks --all`: a cold Gradle
+  run takes tens of seconds and needs a JDK and the network, and a sensor runs on every
+  gate and in every test. Plugin tasks come from
+  [`data/gradle-tasks.yaml`](data/gradle-tasks.yaml), plus every task a build file
+  registers itself. In a project applying a plugin the catalogue does not know, a task
+  it cannot find is a non-blocking warning, never a failure.
+- **A value only the cloud knows** (an account id, a commit hash, `$(...)`) is counted as
+  not checked, never guessed.
+- **At 05-delivery**, a reference into code a later phase produces (`services/`,
+  `frontend/`) that does not exist yet reports `na`; 09-deploy defers nothing. If the
+  CDK source exists but was never synthesized, 05 says `na` and 09 fails.
+- A failure masked by `|| true` is still a failure, and the finding says it is masked.
+
 ## Tests
 
 ```bash
-cd engine && bun run test        # 103 tests: the engine, on fixtures that are not the sample,
+cd engine && bun run test        # 150 tests: the engine, on fixtures that are not the sample,
                                  #   including one full init→done conductor loop
-cd engine && bun run test:sample # 204 tests: the coffeeshop, including its deliberate reds
-cd engine && bun run test:all    # 307
+cd engine && bun run test:sample # 214 tests: the coffeeshop, including its deliberate reds
+cd engine && bun run test:all    # 364
 cd engine && bun run typecheck
 ```
 
@@ -184,6 +207,7 @@ a sensor **fails** — those are the lies the engine exists to catch:
 | `actor-view-sourced-from-dst` | 7 declared actor-view pages are absent from `router.tsx` |
 | `framework-version-matrix` | The questionnaire asks for Spring Boot 4.x; Gradle builds 3.4.4 |
 | `source-fingerprint` | `OrderDelivered` has no type; no E2E file is named after a story |
+| `pipeline-refs-exist` | The pipeline pulls from `your-org/coffeeshop` over `connection/PLACEHOLDER`, and calls test suites nobody has written: Gradle `dependencyCheckAnalyze` (masked by `\|\| true`), `integrationTest`, `acceptanceTest`, `pactVerify`; `services/ordering-service/k6/load-test.js`; Playwright and Lighthouse CI |
 
 They stay red on purpose. Fixing them is a product decision — change the artifact, or
 change the decision through `redo` and record why. It is never to restate the claim

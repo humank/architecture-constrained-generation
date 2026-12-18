@@ -410,6 +410,11 @@ describe("the conductor loop, end to end", () => {
     }
     expect(na.some((f) => /ui_kind=cli/.test(f.message))).toBe(true);
     expect(na.some((f) => /deployment_target=none/.test(f.message))).toBe(true);
+    // The pipeline check runs at 05 and 09 and has nothing to read on a no-cloud
+    // profile; it says which profile, once per gate, and blocks neither.
+    const pipeline = na.filter((f) => f.sensor === "pipeline-refs-exist");
+    expect(pipeline).toHaveLength(2);
+    for (const f of pipeline) expect(f.message).toMatch(/profile "none" knows no pipeline/);
     // The version matrix now runs for any locked ecosystem and decides for itself; on
     // the `none` profile it says which build file it lacks, naming the ecosystem. It
     // used to be excluded by a `when: equals jvm`, which reported "does not apply" when

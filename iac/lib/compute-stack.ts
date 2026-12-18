@@ -29,6 +29,9 @@ export class ComputeStack extends cdk.Stack {
       defaultCapacity: 0, // We'll add managed node groups explicitly
       version: eks.KubernetesVersion.V1_31,
       kubectlLayer: new KubectlV31Layer(this, 'KubectlLayer'),
+      // Access entries as well as aws-auth: the CI/CD deploy roles are granted
+      // cluster access by access entries in the cicd stack (see cicd-stack.ts).
+      authenticationMode: eks.AuthenticationMode.API_AND_CONFIG_MAP,
       endpointAccess: eks.EndpointAccess.PUBLIC_AND_PRIVATE,
       clusterLogging: [
         eks.ClusterLoggingTypes.API,

@@ -38,6 +38,10 @@ interface ServiceDescriptor {
   hasContractTests: boolean;
   /** Whether this service has a dedicated performance-test stage */
   hasPerformanceTests: boolean;
+  /** Key of this service under `services:` in k8s/coffeeshop/values.yaml */
+  chartKey: string;
+  /** Port the service listens on (server.port, EXPOSE, values.yaml services.<key>.port) */
+  port: number;
 }
 
 const BACKEND_SERVICES: ServiceDescriptor[] = [
@@ -47,6 +51,8 @@ const BACKEND_SERVICES: ServiceDescriptor[] = [
     hasAcceptanceTests: true,
     hasContractTests: true,
     hasPerformanceTests: true,
+    chartKey: 'ordering',
+    port: 8081,
   },
   {
     short: 'preparation',
@@ -54,6 +60,8 @@ const BACKEND_SERVICES: ServiceDescriptor[] = [
     hasAcceptanceTests: true,
     hasContractTests: true,
     hasPerformanceTests: false,
+    chartKey: 'preparation',
+    port: 8082,
   },
   {
     short: 'inventory',
@@ -61,6 +69,8 @@ const BACKEND_SERVICES: ServiceDescriptor[] = [
     hasAcceptanceTests: true,
     hasContractTests: true,
     hasPerformanceTests: false,
+    chartKey: 'inventory',
+    port: 8083,
   },
   {
     short: 'reporting',
@@ -68,8 +78,15 @@ const BACKEND_SERVICES: ServiceDescriptor[] = [
     hasAcceptanceTests: false,
     hasContractTests: false,
     hasPerformanceTests: false,
+    chartKey: 'reporting',
+    port: 8084,
   },
 ];
+
+/** Helm used by the deploy stage; >= 3.14 for --reset-then-reuse-values. */
+const HELM_VERSION = 'v3.16.4';
+/** kubectl used by the deploy stage: the cluster's minor version (KubernetesVersion.V1_31). */
+const KUBECTL_VERSION = 'v1.31.4';
 
 // ===========================================================================
 // Stack
@@ -261,7 +278,9 @@ export class CiCdStack extends cdk.Stack {
             },
           },
           artifacts: {
-            files: ['services/$SERVICE_NAME/build/**/*', 'build_info.env'],
+            // k8s/ and scripts/ci/ travel with the build: the deploy stage runs on
+            // this artifact, not on the source, and installs the Helm chart from it.
+            files: ['services/$SERVICE_NAME/build/**/*', 'build_info.env', 'k8s/**/*', 'scripts/ci/**/*'],
             'discard-paths': 'no',
           },
         }),
@@ -390,6 +409,10 @@ export class CiCdStack extends cdk.Stack {
 
       // -- Stage 6+7: Deploy (staging health-check, then production) ---------
 
+      // Same chart and release as scripts/deploy.sh: one `coffeeshop` release of
+      // k8s/coffeeshop per environment, in the namespace named after the environment
+      // (compute-stack creates it). Each service pipeline upgrades only its own image;
+      // --reset-then-reuse-values keeps the other services at their last release.
       const deployProject = makeProject(
         `Deploy-${svc.short}`,
         `${prefix}-${svc.short}-deploy`,
@@ -399,8 +422,17 @@ export class CiCdStack extends cdk.Stack {
           phases: {
             install: {
               commands: [
-                'curl -LO "https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"',
+                // Pinned to the cluster's minor version, and checked against the
+                // published sha256 before either binary is installed.
+                `curl -fsSLO https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/amd64/kubectl`,
+                `curl -fsSLO https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/amd64/kubectl.sha256`,
+                'echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check',
                 'chmod +x kubectl && mv kubectl /usr/local/bin/',
+                `curl -fsSLO https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz`,
+                `curl -fsSLO https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz.sha256sum`,
+                `sha256sum --check helm-${HELM_VERSION}-linux-amd64.tar.gz.sha256sum`,
+                `tar xzf helm-${HELM_VERSION}-linux-amd64.tar.gz`,
+                'mv linux-amd64/helm /usr/local/bin/helm',
                 'aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION',
               ],
             },
@@ -408,30 +440,50 @@ export class CiCdStack extends cdk.Stack {
               commands: [
                 'echo "=== Deploying $SERVICE_NAME to EKS ==="',
                 'export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)',
-                'cd k8s/overlays/$ENVIRONMENT',
-                'kustomize edit set image $ECR_REPO_URI:$IMAGE_TAG',
-                'kubectl apply -k .',
-                'kubectl rollout status deployment/$SERVICE_NAME -n coffeeshop --timeout=300s',
+                // Every service pipeline upgrades the same release; the wrapper waits
+                // out a concurrent upgrade instead of failing on Helm's release lock.
+                'bash scripts/ci/helm-upgrade.sh coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m',
+                'kubectl rollout status deployment/$SERVICE_NAME -n $ENVIRONMENT --timeout=300s',
                 'echo "=== Health check ==="',
-                'kubectl exec deploy/$SERVICE_NAME -n coffeeshop -- curl -sf http://localhost:8080/actuator/health',
+                // The JRE image has wget, not curl (the Dockerfiles' HEALTHCHECK uses it).
+                'kubectl exec deploy/$SERVICE_NAME -n $ENVIRONMENT -- wget -q -O- http://localhost:$SERVICE_PORT/actuator/health',
               ],
             },
           },
         }),
-        svcEnvVars,
+        {
+          ...svcEnvVars,
+          CHART_KEY: { value: svc.chartKey },
+          SERVICE_PORT: { value: String(svc.port) },
+          IMAGE_REPOSITORY: { value: `${prefix}/${svc.full}` },
+        },
         15,
       );
 
-      // Grant the deploy project access to the EKS cluster via kubectl config
-      // Note: The deploy role must be mapped in the EKS aws-auth ConfigMap.
-      // This is done via `eksctl create iamidentitymapping` or by adding the
-      // role ARN to the compute-stack's awsAuth during initial cluster setup.
       deployProject.addToRolePolicy(
         new iam.PolicyStatement({
           actions: ['eks:DescribeCluster'],
           resources: [cluster.clusterArn],
         }),
       );
+
+      // Kubernetes access for the deploy role: an EKS access entry, scoped to this
+      // environment's namespace with the managed Edit policy (Deployments, Services,
+      // Ingress, HPA, PDB, ConfigMaps, Helm's release Secrets, pods/exec). Without it
+      // `aws eks update-kubeconfig` succeeds and every kubectl/helm call is
+      // Unauthorized. An access entry rather than an aws-auth mapping: aws-auth lives
+      // in the compute stack, and adding this stack's role to it would make the two
+      // stacks depend on each other.
+      new eks.AccessEntry(this, `DeployAccess-${svc.short}`, {
+        cluster,
+        principal: deployProject.role!.roleArn,
+        accessPolicies: [
+          eks.AccessPolicy.fromAccessPolicyName('AmazonEKSEditPolicy', {
+            accessScopeType: eks.AccessScopeType.NAMESPACE,
+            namespaces: [config.environment],
+          }),
+        ],
+      });
 
       // -- Assemble the pipeline ---------------------------------------------
 

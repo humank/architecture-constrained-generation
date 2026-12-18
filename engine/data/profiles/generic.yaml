@@ -73,3 +73,21 @@ vocabulary:
     - Shipped
     - Assigned
     - Closed
+
+# The CI/CD pipeline. `definitions` says where it is written down; empty means the
+# profile knows no pipeline format, and `pipeline-refs-exist` reports n/a.
+pipeline:
+  definitions: []
+  # Files that declare which port a workload listens on.
+  ports: []
+  # A value that still says one of these was never filled in. Matched case-insensitively.
+  placeholders:
+    - PLACEHOLDER
+    - "REPLACE[_-]?ME"
+    - "CHANGE[_-]?ME"
+    - "\\byour-(?:org|account|company|repo|bucket|domain|team)\\b"
+    - "\\bexample\\.(?:com|org)\\b"
+    - "\\b123456789012\\b"
+  # Path segments a build writes rather than reads. A pipeline path through one of
+  # these is an output, not a reference into the repository.
+  generated_dirs: [build, dist, target, out, node_modules, coverage, test-results, .gradle]

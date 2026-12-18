@@ -12,3 +12,10 @@ pinned_values:
 
 messaging:
   file: iac/modules/messaging/main.tf
+
+# Terraform has no synthesized form, so the pipeline is read from the buildspecs the
+# CodeBuild projects point at.
+pipeline:
+  definitions:
+    - { kind: buildspec, glob: "buildspec*.yml" }
+    - { kind: buildspec, glob: "iac/modules/cicd/buildspec*.yml" }

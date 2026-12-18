@@ -28,7 +28,7 @@ const LINKED_TREES = [
 ];
 
 /**
- * Individual files, linked into real directories.
+ * Individual files (and the synthesized `iac/cdk.out`), linked into real directories.
  *
  * `iac/` is symlinked nowhere on purpose: it is 346MB of CDK output, too big to copy,
  * and a test that wrote `iac/environments/staging/main.tf` through a symlink would be
@@ -42,6 +42,13 @@ const LINKED_FILES = [
   "iac/lib/messaging-stack.ts",
   "scripts/deploy.sh",
   "build.gradle.kts",
+  // pipeline-refs-exist reads the synthesized pipeline, points back into its source,
+  // and resolves Gradle tasks against the settings file and the wrapper.
+  "iac/lib/cicd-stack.ts",
+  "iac/cdk.out",
+  "settings.gradle.kts",
+  "gradlew",
+  "scripts/ci",
 ];
 
 /**

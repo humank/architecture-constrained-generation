@@ -1,0 +1,88 @@
+# Which tasks a Gradle plugin adds. Read by `pipeline-refs-exist`, which decides whether
+# a task a pipeline calls exists by reading the build files rather than by running
+# `./gradlew tasks --all`: a cold Gradle run takes tens of seconds, needs a JDK and the
+# network, and a sensor runs on every gate and in every test.
+#
+# The trade is that a task added by a plugin missing from this list cannot be seen.
+# The sensor knows that: in a project that applies a plugin not listed here, a task it
+# cannot find is a warning, never a failure. Add the plugin here to make it bite.
+
+# Present in every Gradle project, whatever it applies.
+always:
+  - help
+  - tasks
+  - projects
+  - properties
+  - dependencies
+  - dependencyInsight
+  - buildEnvironment
+  - components
+  - model
+  - outgoingVariants
+  - resolvableConfigurations
+  - javaToolchains
+  - init
+  - wrapper
+  - prepareKotlinBuildScriptModel
+
+plugins:
+  base: [clean, assemble, build, check]
+  java:
+    extends: [base]
+    tasks:
+      - compileJava
+      - processResources
+      - classes
+      - jar
+      - javadoc
+      - compileTestJava
+      - processTestResources
+      - testClasses
+      - test
+      - buildDependents
+      - buildNeeded
+  java-library: { extends: [java] }
+  java-platform: { extends: [base] }
+  application:
+    extends: [java]
+    tasks: [run, startScripts, distZip, distTar, installDist, assembleDist]
+  groovy:
+    extends: [java]
+    tasks: [compileGroovy, compileTestGroovy, groovydoc]
+  org.jetbrains.kotlin.jvm:
+    extends: [java]
+    tasks: [compileKotlin, compileTestKotlin]
+  org.springframework.boot:
+    tasks:
+      - bootJar
+      - bootRun
+      - bootTestRun
+      - bootBuildImage
+      - bootWar
+      - bootStartScripts
+      - bootDistZip
+      - bootDistTar
+      - bootInstallDist
+      - resolveMainClassName
+      - resolveTestMainClassName
+  io.spring.dependency-management:
+    tasks: [dependencyManagement]
+  jacoco:
+    tasks: [jacocoTestReport, jacocoTestCoverageVerification]
+  checkstyle:
+    tasks: [checkstyleMain, checkstyleTest]
+  pmd:
+    tasks: [pmdMain, pmdTest]
+  com.github.spotbugs:
+    tasks: [spotbugsMain, spotbugsTest]
+  org.owasp.dependencycheck:
+    tasks: [dependencyCheckAnalyze, dependencyCheckAggregate, dependencyCheckUpdate, dependencyCheckPurge]
+  au.com.dius.pact:
+    tasks: [pactVerify, pactPublish, canIDeploy]
+  com.diffplug.spotless:
+    tasks: [spotlessCheck, spotlessApply]
+  maven-publish:
+    tasks: [publish, publishToMavenLocal]
+
+# `kotlin("jvm")` in a plugins block is shorthand for this id.
+kotlin_shorthand: org.jetbrains.kotlin
