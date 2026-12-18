@@ -194,7 +194,10 @@ function repoRelative(abs: string, base: string, foldCase: boolean): string {
   return rel.split(sep).join("/");
 }
 
-/** Symlink hops followed by hand before a dangling chain counts as a loop (Linux's limit). */
+/**
+ * Most symlinks followed by hand along a dangling chain. As with Linux's MAXSYMLINKS (40),
+ * the 40th link is still followed and needing a 41st is ELOOP.
+ */
 const MAX_LINK_HOPS = 40;
 
 /**
