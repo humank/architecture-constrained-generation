@@ -12,6 +12,60 @@ Phase to check: $ARGUMENTS (number 0-7, or "all")
 
 ## Procedure
 
+**Deterministic sensors first.** From the repo root:
+
+```bash
+bun engine/src/acg.ts gate --phase <id>      # run this phase's sensors
+bun engine/src/acg.ts sensors                # what is registered
+bun engine/src/acg.ts doctor                 # graph / frontmatter / input / lock drift
+bun engine/src/acg.ts lessons                # which sensor keeps rejecting which phase
+```
+
+`<id>` is an engine phase id (`01a-dst`, `04-specification`, `05-delivery`, …).
+The engine writes `.arch/quality-reports/<id>.yaml`. Blocking sensor failures
+are authoritative — **do not override them in prose, and do not re-argue them.**
+Findings marked `(advisory)` are reported but never gate completion. Findings marked
+`(not applicable)` mean the sensor could not evaluate this project — the message names
+the locked answer or missing profile entry that excluded it. Never read `na` as `pass`,
+and never argue a red sensor into `na` by editing the phase graph: applicability comes
+from a locked, fingerprinted answer or not at all.
+
+### What is already deterministic
+
+Do not re-check these by reading files; the sensor already did, and its verdict wins.
+
+| Sensor | Blocking | What it refuses |
+|---|---|---|
+| `files-exist` | yes | A phase consuming an artifact that is not on disk |
+| `schema-dst` | yes | Prose domain stories; a step missing `class` or `system_visible` |
+| `story-map-coverage` | yes | An MVP `US-*` no `DS-*` story covers; a one-way `covered_by` claim; a story with an invented backbone |
+| `dst-storm-correspondence` | yes | A visible state-change/handoff with no event; an actor-command with no DST sentence |
+| `hotspot-classified` | yes | An unclassified hot spot; an open `work-unknown` (send it back to 01a-dst) |
+| `swimlane-is-story` | yes | Swimlanes cut by bounded context instead of story; a DST read step with no read model |
+| `handoff-equals-context-map` | yes | A cross-context DST handoff missing from the context map |
+| `actor-view-sourced-from-dst` | yes | A page with no `sourced_from`, or one sourced from a step the system cannot see |
+| `cl-contract-declared` | yes | A missing CL-1..CL-8 declaration; an unclassified query parameter (Phase 3) |
+| `cl-contract-specified` | yes | A check with no Phase 4 scenario that does not say it is inapplicable |
+| `ephemeral-not-persisted` | yes | A spoken-only work object becoming an entity or a table |
+| `test-stack-matrix` | yes | A test strategy naming a runner the locked stack cannot run |
+| `gherkin-actor-matches-dst` | yes | A scenario giving a command to the wrong actor |
+| `e2e-story-coverage` | yes | A to-be story with no journey feature or no pipeline smoke entry |
+| `decision-not-restated` | yes | Infrastructure restating a locked decision as a literal that disagrees with it |
+| `docs-events-match-storm` | yes | A diagram inventing an event name |
+| `framework-version-matrix` | yes | A questionnaire framework version the build file cannot honour, in any ecosystem |
+| `source-fingerprint` | yes | An event with no type, a route no actor view declares, a story whose E2E file has no test in it |
+| `commands-implemented` | yes | A declared command that appears nowhere in the source |
+| `glossary-origin` | yes | A term with no origin; infrastructure vocabulary posing as domain language |
+| `quality-report-written` | no | A gate that ran outside the engine |
+| `god-aggregate` | no | An aggregate over its command/entity budget, or with no invariants |
+
+### What is still yours
+
+The anti-pattern table below covers what no sensor can decide: whether the model
+*means* anything. Anemic Domain Model, Smart UI, Big Ball of Mud and the semantic half
+of God Aggregate are read by you, and on phases marked `reviewer: true` by the
+independent `acg-reviewer` subagent as well.
+
 ### Step 1: Load artifacts for the specified phase
 
 Read from `.arch/` the artifacts produced by the target phase. Also always read `.arch/glossary.yaml`.
@@ -26,7 +80,7 @@ Phase artifact mapping:
 - Phase 6: `.arch/06-review/` (architecture-review.md, adrs/)
 - Phase 7: `.arch/07-documentation/` (c4/*.dsl, uml/*.puml)
 
-### Step 2: Anti-Pattern Detection (21 patterns)
+### Step 2: Anti-Pattern Detection (27 patterns)
 
 Check for these anti-patterns. For each, report status (pass/warn/fail):
 
@@ -60,7 +114,7 @@ Check for these anti-patterns. For each, report status (pass/warn/fail):
 | 26 | Dead Read Model Projection | A CQRS read model endpoint (e.g., Reporting BC) returns empty `[]` or `{}` while the upstream BC has data. Common cause: the event listener or projection that populates the read store was never wired, or events are not being published to the downstream BC. Detection: if an upstream service (e.g., Inventory on port 8084) has data but the downstream projection endpoint (e.g., Reporting on port 8085) returns empty, the projection is dead. Also check: is the endpoint path in the frontend Vite proxy pointing to the right service? |
 | 27 | Endpoint Path Divergence | Backend implements a different endpoint path than what Phase 3 API contract specifies (e.g., contract says `/api/reporting/cashier/sales` but backend implements `/api/reports/sales`). Frontend Vite proxy and `api.ts` may point to the wrong path. Detection: compare Phase 3 `frontend-architecture.yaml` `api_contract.query_endpoints[].path` with actual backend `@GetMapping`/`@PostMapping` paths and frontend `api.ts` request paths. |
 
-### Step 3: Thread Consistency Checks (5 threads)
+### Step 3: Thread Consistency Checks (6 threads)
 
 **Thread 1 — Language Consistency:**
 - Scan all artifacts for terms
@@ -96,7 +150,7 @@ Check for these anti-patterns. For each, report status (pass/warn/fail):
 - Test strategy includes error path tests (≥ 20% of integration tests)
 - TypeScript strict mode enforced (`tsc --noEmit` zero errors)
 
-### Step 4: Feedback Loop Evaluation (23 loops)
+### Step 4: Feedback Loop Evaluation (29 loops)
 
 For each applicable feedback loop, check if the trigger condition is met:
 
@@ -186,7 +240,7 @@ Status: PASS / WARN / FAIL
 
 ## Important Rules
 
-1. **Be thorough**: Check every applicable anti-pattern for the given phase. Not all 21 apply to every phase — note which are not applicable.
+1. **Be thorough**: Check every applicable anti-pattern for the given phase. Not all 27 apply to every phase — note which are not applicable.
 2. **Be specific**: When flagging an issue, cite the exact artifact, field, or term that triggered it.
 3. **Be actionable**: Every warn/fail must include a concrete recommendation.
 4. **Create the report directory** if `.arch/quality-reports/` does not exist.
