@@ -85,6 +85,8 @@ const BACKEND_SERVICES: ServiceDescriptor[] = [
 
 /** Helm used by the deploy stage; >= 3.14 for --reset-then-reuse-values. */
 const HELM_VERSION = 'v3.16.4';
+/** kubectl used by the deploy stage: the cluster's minor version (KubernetesVersion.V1_31). */
+const KUBECTL_VERSION = 'v1.31.4';
 
 // ===========================================================================
 // Stack
@@ -276,9 +278,9 @@ export class CiCdStack extends cdk.Stack {
             },
           },
           artifacts: {
-            // k8s/ travels with the build: the deploy stage runs on this artifact,
-            // not on the source, and installs the Helm chart from it.
-            files: ['services/$SERVICE_NAME/build/**/*', 'build_info.env', 'k8s/**/*'],
+            // k8s/ and scripts/ci/ travel with the build: the deploy stage runs on
+            // this artifact, not on the source, and installs the Helm chart from it.
+            files: ['services/$SERVICE_NAME/build/**/*', 'build_info.env', 'k8s/**/*', 'scripts/ci/**/*'],
             'discard-paths': 'no',
           },
         }),
@@ -420,9 +422,16 @@ export class CiCdStack extends cdk.Stack {
           phases: {
             install: {
               commands: [
-                'curl -LO "https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"',
+                // Pinned to the cluster's minor version, and checked against the
+                // published sha256 before either binary is installed.
+                `curl -fsSLO https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/amd64/kubectl`,
+                `curl -fsSLO https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/amd64/kubectl.sha256`,
+                'echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check',
                 'chmod +x kubectl && mv kubectl /usr/local/bin/',
-                `curl -fsSL https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz | tar xz`,
+                `curl -fsSLO https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz`,
+                `curl -fsSLO https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz.sha256sum`,
+                `sha256sum --check helm-${HELM_VERSION}-linux-amd64.tar.gz.sha256sum`,
+                `tar xzf helm-${HELM_VERSION}-linux-amd64.tar.gz`,
                 'mv linux-amd64/helm /usr/local/bin/helm',
                 'aws eks update-kubeconfig --name $EKS_CLUSTER_NAME --region $AWS_DEFAULT_REGION',
               ],
@@ -431,7 +440,9 @@ export class CiCdStack extends cdk.Stack {
               commands: [
                 'echo "=== Deploying $SERVICE_NAME to EKS ==="',
                 'export IMAGE_TAG=$(cat build_info.env | grep IMAGE_TAG | cut -d= -f2)',
-                'helm upgrade --install coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m',
+                // Every service pipeline upgrades the same release; the wrapper waits
+                // out a concurrent upgrade instead of failing on Helm's release lock.
+                'bash scripts/ci/helm-upgrade.sh coffeeshop k8s/coffeeshop --namespace $ENVIRONMENT --reset-then-reuse-values --set global.namespace=$ENVIRONMENT --set global.image.registry=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com --set services.$CHART_KEY.image.repository=$IMAGE_REPOSITORY --set services.$CHART_KEY.image.tag=$IMAGE_TAG --wait --timeout 10m',
                 'kubectl rollout status deployment/$SERVICE_NAME -n $ENVIRONMENT --timeout=300s',
                 'echo "=== Health check ==="',
                 // The JRE image has wget, not curl (the Dockerfiles' HEALTHCHECK uses it).

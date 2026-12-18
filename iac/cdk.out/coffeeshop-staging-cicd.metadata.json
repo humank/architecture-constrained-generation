@@ -43,9 +43,9 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:803 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:814 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:802:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:813:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -59,9 +59,9 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:803 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:814 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:802:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:813:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -75,9 +75,9 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:803 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:814 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:802:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:813:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -91,9 +91,9 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:803 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:814 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:802:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:813:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -107,7 +107,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:808:5)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:819:5)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -148,9 +148,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Repository2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123:3)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:122:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:124:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -165,9 +165,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Repository2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123:3)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:122:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:124:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -182,9 +182,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Repository2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123:3)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:122:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:124:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -199,9 +199,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Repository2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:123:3)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:125:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:122:18)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:124:18)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -216,7 +216,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Bucket2 in aws-cdk-lib...",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:146:28)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:148:28)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -263,10 +263,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -281,10 +281,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -299,10 +299,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -317,10 +317,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -335,10 +335,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:381: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:381:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:383: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:383:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -353,10 +353,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -371,9 +371,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new AccessEntry2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:466 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:477 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -388,9 +388,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -405,10 +405,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -423,10 +423,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -441,10 +441,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -459,10 +459,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -477,10 +477,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -495,9 +495,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new AccessEntry2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:466 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:477 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -512,9 +512,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -529,10 +529,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -547,10 +547,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -565,10 +565,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -583,10 +583,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -601,10 +601,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -619,9 +619,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new AccessEntry2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:466 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:477 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -636,9 +636,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -653,10 +653,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -671,10 +671,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -689,10 +689,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -707,9 +707,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new AccessEntry2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:466 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:477 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -724,9 +724,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -741,8 +741,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:596:29)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:607:29)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -757,8 +757,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:631:34)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:642:34)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -773,8 +773,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:659:26)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:670:26)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -789,8 +789,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:699:29)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:710:29)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -805,7 +805,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:735:5)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:746:5)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node, ts-node..."
       ]
@@ -834,7 +834,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Bucket2 in aws-cdk-lib...",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:146:28)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:148:28)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals..."
       ]
@@ -868,10 +868,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -885,10 +885,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -902,10 +902,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -919,10 +919,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -936,10 +936,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:381: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:381:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:383: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:383:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -953,10 +953,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -970,9 +970,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals..."
       ]
@@ -987,10 +987,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1004,10 +1004,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1021,10 +1021,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1038,10 +1038,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1055,10 +1055,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1072,9 +1072,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals..."
       ]
@@ -1089,10 +1089,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1106,10 +1106,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1123,10 +1123,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:324:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:326:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1140,10 +1140,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:356:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:358:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1157,10 +1157,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1174,9 +1174,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals..."
       ]
@@ -1191,10 +1191,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:235:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:237:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1208,10 +1208,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:293:3)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:295:3)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1225,10 +1225,10 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:414:2)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:416:2)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)"
       ]
     }
@@ -1242,9 +1242,9 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:568 (:)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:579 (:)",
         "Array.forEach (:)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:210:22)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:212:22)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals..."
       ]
@@ -1259,8 +1259,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:596:29)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:607:29)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -1275,8 +1275,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:631:34)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:642:34)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -1291,8 +1291,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:659:26)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:670:26)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -1307,8 +1307,8 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:699:29)",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:710:29)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -1323,7 +1323,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Pipeline2 in aws-cdk-lib...",
-        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:735:5)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:746:5)",
         "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/bin/app.ts:85:19)",
         "...node internals, ts-node..."
       ]
@@ -1338,7 +1338,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1351,7 +1351,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1364,7 +1364,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1377,7 +1377,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1390,7 +1390,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1403,7 +1403,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1429,7 +1429,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1442,7 +1442,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1455,7 +1455,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1468,7 +1468,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1481,7 +1481,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1507,7 +1507,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1520,7 +1520,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1533,7 +1533,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1546,7 +1546,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1559,7 +1559,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1585,7 +1585,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1598,7 +1598,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1611,7 +1611,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1637,7 +1637,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1650,7 +1650,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1663,7 +1663,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],
@@ -1676,7 +1676,7 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...new Project2 in aws-cdk-lib...",
-        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:197:14)"
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/pipeline-sensor/iac/lib/cicd-stack.ts:199:14)"
       ]
     }
   ],

@@ -36,6 +36,8 @@ interface ProjectSpec {
   env: Record<string, string>;
   commands: string[];
   artifacts?: { files: string[]; "base-directory"?: string };
+  /** `env.variables` in the buildspec itself, which the project's variables override. */
+  buildspecEnv?: Record<string, string>;
 }
 
 /** A pipeline and the repository it builds, as plain data a test can bend. */
@@ -128,6 +130,7 @@ function write(root: string, s: Spec): (command: string) => number {
           Type: "NO_SOURCE",
           BuildSpec: JSON.stringify({
             version: "0.2",
+            ...(p.buildspecEnv ? { env: { variables: p.buildspecEnv } } : {}),
             phases: { build: { commands: p.commands } },
             ...(p.artifacts ? { artifacts: p.artifacts } : {}),
           }),
@@ -303,6 +306,22 @@ describe("pipeline-refs-exist: one blocking finding per missing reference, at fi
     expect(only(bad, /ConnectionArn=.*PLACEHOLDER/).message).toContain(`${SOURCE}:3`);
   });
 
+  test("a project variable wins over the buildspec's own env.variables, as in CodeBuild", () => {
+    const { root } = project((s) => {
+      s.projects.Deploy.buildspecEnv = { SERVICE_PORT: "1234" };
+    });
+    expect(fails(pipelineRefsExist(root))).toEqual([]);
+  });
+
+  test("an absolute task path runs on the root project, wherever Gradle was started", () => {
+    const { root } = project((s) => {
+      s.projects.Integration.commands.push("./gradlew -p services/$SERVICE_NAME :build", "./gradlew -p services/$SERVICE_NAME :bootRun");
+    });
+    const bad = fails(pipelineRefsExist(root));
+    expect(bad.some((f) => /":build"/.test(f.message))).toBe(false);
+    expect(only(bad, /":bootRun"/).message).toContain("in the root project");
+  });
+
   test("a reference decided at run time is counted, never guessed", () => {
     const { root } = project((s) => {
       s.projects.Web.commands.unshift("cd $CODEBUILD_SRC_DIR_Extra");
@@ -322,6 +341,16 @@ describe("pipeline-refs-exist: what exists depends on the phase", () => {
     const deferred = findings.find((f) => f.status === "na");
     expect(deferred?.message).toMatch(/\d+ reference\(s\) point into .*services\//);
     expect(deferred?.message).toContain("09-deploy checks them");
+  });
+
+  test("a failure elsewhere does not hide what was deferred", () => {
+    const { root } = project((s) => {
+      s.files["web/package.json"] = JSON.stringify({ name: "web", scripts: {} });
+    });
+    rmSync(join(root, "services"), { recursive: true, force: true });
+    const findings = pipelineRefsExist(root, "05-delivery");
+    expect(fails(findings).some((f) => /test:unit/.test(f.message))).toBe(true);
+    expect(findings.some((f) => f.status === "na" && /09-deploy checks them/.test(f.message))).toBe(true);
   });
 
   test("at 09-deploy nothing is deferred", () => {

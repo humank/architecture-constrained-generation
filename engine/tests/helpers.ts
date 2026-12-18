@@ -48,6 +48,7 @@ const LINKED_FILES = [
   "iac/cdk.out",
   "settings.gradle.kts",
   "gradlew",
+  "scripts/ci",
 ];
 
 /**

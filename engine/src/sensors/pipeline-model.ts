@@ -183,7 +183,9 @@ function readTemplate(root: string, file: string, sources: string[], model: Pipe
       const flat = flatten(v.Value);
       env[v.Name] = flat == null || flat.includes(TOKEN) ? null : flat;
     }
-    Object.assign(env, buildspecEnv(spec));
+    // The project's variables win over the buildspec's `env.variables`: CodeBuild
+    // gives project-level values precedence over the ones the buildspec declares.
+    for (const [k, v] of Object.entries(buildspecEnv(spec))) if (!(k in env)) env[k] = v;
     projects.set(id, {
       label: typeof props.Name === "string" ? props.Name : id,
       commands: buildspecCommands(spec),

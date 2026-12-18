@@ -306,17 +306,21 @@ describe("pipeline-refs-exist", () => {
     return root;
   }
 
-  test("taking k8s/ out of the commit artifact is caught: the deploy runs on that artifact", () => {
+  test("taking k8s/ or scripts/ci/ out of the commit artifact is caught: the deploy runs on it", () => {
     const root = withProjects((projects) => {
       for (const p of projects) {
-        if (p.spec.artifacts?.files) p.spec.artifacts.files = p.spec.artifacts.files.filter((f) => f !== "k8s/**/*");
+        if (p.spec.artifacts?.files) {
+          p.spec.artifacts.files = p.spec.artifacts.files.filter((f) => f !== "k8s/**/*" && f !== "scripts/ci/**/*");
+        }
       }
     });
     const bad = fails(pipelineRefsExist(root));
-    const chart = bad.find((f) => /k8s\/coffeeshop/.test(f.message));
-    expect(chart?.message).toContain("not in input artifact BuildOutput");
-    expect(chart?.message).toMatch(/^iac\/lib\/cicd-stack\.ts:\d+/);
-    expect(bad).toHaveLength(KEPT.length + 1);
+    for (const ref of [/k8s\/coffeeshop/, /scripts\/ci\/helm-upgrade\.sh/]) {
+      const f = bad.find((x) => ref.test(x.message));
+      expect(f?.message).toContain("not in input artifact BuildOutput");
+      expect(f?.message).toMatch(/^iac\/lib\/cicd-stack\.ts:\d+/);
+    }
+    expect(bad).toHaveLength(KEPT.length + 2);
   });
 
   test("a health check on a port the service does not listen on is caught", () => {

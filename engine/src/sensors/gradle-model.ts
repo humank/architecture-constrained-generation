@@ -209,7 +209,9 @@ export function resolveTask(build: GradleBuild, project: GradleProject, task: st
     const cut = task.lastIndexOf(":");
     name = task.slice(cut + 1);
     const prefix = task.slice(0, cut);
-    const path = prefix.startsWith(":")
+    // `:build` is the root project's task, whichever project Gradle was started in:
+    // absoluteness belongs to the reference, not to what is left once the name is cut.
+    const path = task.startsWith(":")
       ? prefix || ":"
       : `${project.path === ":" ? "" : project.path}:${prefix}`;
     scope = build.projects.filter((p) => p.path === path);

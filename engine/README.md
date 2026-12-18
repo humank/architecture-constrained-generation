@@ -188,10 +188,10 @@ files. A profile with no pipeline format (`none`, `gcp-terraform`) reports `na`.
 ## Tests
 
 ```bash
-cd engine && bun run test        # 147 tests: the engine, on fixtures that are not the sample,
+cd engine && bun run test        # 150 tests: the engine, on fixtures that are not the sample,
                                  #   including one full init→done conductor loop
 cd engine && bun run test:sample # 214 tests: the coffeeshop, including its deliberate reds
-cd engine && bun run test:all    # 361
+cd engine && bun run test:all    # 364
 cd engine && bun run typecheck
 ```
 
