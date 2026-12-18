@@ -76,7 +76,11 @@ built on it.
 ## What the engine owns
 
 `.arch/acg-state.yaml`, `.arch/audit/`, `.arch/quality-reports/`. The PreToolUse hook
-refuses any agent write to these; use the CLI. The state file's shape is
+refuses any agent write to these; use the CLI. A path is judged both as written and as
+the file system resolves it — symlinks followed (a dangling link to where it would create
+a file), the repo root's own links included — and on a case-insensitive file system
+(probed at runtime, not assumed from the OS) `.ARCH/Audit/x.md` counts as `.arch/audit/x.md`.
+A path that cannot be resolved for any reason other than "does not exist yet" is refused. The state file's shape is
 [`artifact-schemas/acg-state.schema.json`](../artifact-schemas/acg-state.schema.json),
 and the engine's own output is tested against it.
 

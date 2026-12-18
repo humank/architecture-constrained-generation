@@ -9,8 +9,13 @@
  *      produces. Writing another phase's artifacts is refused, so Phase 3 cannot
  *      quietly emit Java and call the design done.
  *
- * Fails open. A guard that breaks the session on its own bug is worse than no guard,
- * so anything unexpected allows the write.
+ * Paths are judged as written and as resolved (symlinks followed, case folded on a
+ * case-insensitive file system), so a link or `.ARCH/` cannot reach the engine's records.
+ *
+ * Fails open on its own bugs. A guard that breaks the session on its own bug is worse
+ * than no guard, so anything unexpected allows the write. The one exception is a target
+ * path it cannot resolve (a symlink loop, a permission error): `checkWrite` refuses that
+ * itself, because "cannot tell where this lands" is not the same as "not my business".
  */
 import { checkWrite } from "../src/intent.ts";
 import { repoRoot } from "../src/paths.ts";

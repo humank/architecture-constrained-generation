@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, test } from "bun:test";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, symlinkSync } from "node:fs";
 import { join } from "node:path";
 import { cleanup, scratchRoot } from "./helpers.ts";
 
@@ -212,6 +212,40 @@ describe("hooks", () => {
     });
     expect(run.out.trim()).toBe("");
     expect(run.code).toBe(0);
+  });
+
+  test("the write guard denies the state file reached through a symlinked directory", async () => {
+    const root = scratch();
+    await acg(root, "import");
+    mkdirSync(join(root, "notes"));
+    symlinkSync(join(root, ".arch"), join(root, "notes/arch"));
+    const run = await hook("guard-write.ts", {
+      tool_name: "Write",
+      tool_input: { file_path: join(root, "notes/arch/acg-state.yaml") },
+      cwd: root,
+    });
+    const decision = JSON.parse(run.out) as {
+      hookSpecificOutput: { permissionDecision: string; permissionDecisionReason: string };
+    };
+    expect(decision.hookSpecificOutput.permissionDecision).toBe("deny");
+    expect(decision.hookSpecificOutput.permissionDecisionReason).toMatch(/engine-owned/);
+  });
+
+  test("the write guard denies a path it cannot resolve instead of failing open", async () => {
+    const root = scratch();
+    await acg(root, "import");
+    mkdirSync(join(root, "notes"));
+    symlinkSync("loop", join(root, "notes/loop"));
+    const run = await hook("guard-write.ts", {
+      tool_name: "Write",
+      tool_input: { file_path: join(root, "notes/loop/x.md") },
+      cwd: root,
+    });
+    const decision = JSON.parse(run.out) as {
+      hookSpecificOutput: { permissionDecision: string; permissionDecisionReason: string };
+    };
+    expect(decision.hookSpecificOutput.permissionDecision).toBe("deny");
+    expect(decision.hookSpecificOutput.permissionDecisionReason).toMatch(/cannot be resolved/);
   });
 
   test("the write guard fails open on unparsable input", async () => {
