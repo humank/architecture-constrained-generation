@@ -1,6 +1,23 @@
 {
   "/coffeeshop-staging-network": [
     {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:acknowledged-rules",
+      "data": {
+        "CloudFormation-Validate::W3010": "Literal AZs in template are the result of accessing stack.availabilityZones, this is expected and safe"
+      }
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshop-staging-network.template.json"
+    },
+    {
       "type": "aws:cdk:stack-tags",
       "data": [
         {
@@ -22,186 +39,442 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "VpcId"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:53:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/VpcCidr": [
     {
       "type": "aws:cdk:logicalId",
       "data": "VpcCidr"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:54:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-network/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcE924060A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/IGW": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcIGWB2FC8AC7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/VPCGW": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcVPCGW510BBDA1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/DbSecurityGroup/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DbSecurityGroupE9D701AD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new SecurityGroup2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:39:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/Exports/Output{\"Ref\":\"CoffeeshopVpcPrivateSubnet1SubnetFE59E58C\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefCoffeeshopVpcPrivateSubnet1SubnetFE59E58C7DF1E42E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-network/Exports/Output{\"Ref\":\"CoffeeshopVpcPrivateSubnet2Subnet4F458433\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefCoffeeshopVpcPrivateSubnet2Subnet4F45843304EF5934"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-network/Exports/Output{\"Fn::GetAtt\":[\"DbSecurityGroupE9D701AD\",\"GroupId\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttDbSecurityGroupE9D701ADGroupId7A7C114A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-network/Exports/Output{\"Ref\":\"CoffeeshopVpcE924060A\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefCoffeeshopVpcE924060AD40F2944"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet1/Subnet": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet1SubnetC2CCAC0F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet1/RouteTable": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet1RouteTable4FE1BAE1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet1/RouteTableAssociation": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet1RouteTableAssociation2FED8EF9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet1/DefaultRoute": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet1DefaultRoute6C9617FB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:229 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet1/EIP": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet1EIP19E73EAE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet1/NATGateway": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet1NATGateway6384B7C4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet2/Subnet": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet2SubnetDEDA7095"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet2/RouteTable": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet2RouteTableA6D139D3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet2/RouteTableAssociation": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet2RouteTableAssociation4BEB9080"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PublicSubnet2/DefaultRoute": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPublicSubnet2DefaultRouteD72017FB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:229 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet1/Subnet": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet1SubnetFE59E58C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:293 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet1/RouteTable": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet1RouteTable8424FB62"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:293 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet1/RouteTableAssociation": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet1RouteTableAssociation35D04533"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:293 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet1/DefaultRoute": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet1DefaultRoute1977DD31"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet2/Subnet": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet2Subnet4F458433"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:293 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet2/RouteTable": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet2RouteTableA480F0D8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:293 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet2/RouteTableAssociation": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet2RouteTableAssociation51D796AD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:293 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
     }
   ],
   "/coffeeshop-staging-network/CoffeeshopVpc/PrivateSubnet2/DefaultRoute": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopVpcPrivateSubnet2DefaultRoute68155EE0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new NetworkStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/network-stack.ts:20:16)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:29:22)",
+        "...node internals..."
+      ]
     }
   ]
 }

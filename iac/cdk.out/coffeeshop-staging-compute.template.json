@@ -831,7 +831,7 @@
      ]
     },
     "RejectUnauthorized": false,
-    "CodeHash": "d75c48c9f82cde63e9bf414df335e84e8ac24f11eb34889be255b702aec71e50"
+    "CodeHash": "8fefc46b7a95598bbe46da69916e535333bc7d3258fc9c124ada1a0589b59bfb"
    },
    "UpdateReplacePolicy": "Delete",
    "DeletionPolicy": "Delete",
@@ -2292,7 +2292,7 @@
        {
         "Ref": "AWS::URLSuffix"
        },
-       "/cdk-hnb659fds-assets-584518143473-us-east-1/e62ca83b80955c6038b5723edc2a3499ca5548945aec114469dd9ed7d48decc4.json"
+       "/cdk-hnb659fds-assets-584518143473-us-east-1/1cdf74132782876161b3ca5873e3f92841914093fe0838fb8669671405ab695a.json"
       ]
      ]
     }
@@ -2347,7 +2347,7 @@
        {
         "Ref": "AWS::URLSuffix"
        },
-       "/cdk-hnb659fds-assets-584518143473-us-east-1/551879d8004b55f8f46c30233140f5303232b99eb548c9cb6d33008de2983619.json"
+       "/cdk-hnb659fds-assets-584518143473-us-east-1/8b49866ddef71e4f4099f3650437df2ec5d0724b83348f1f85fe6a2f866ce843.json"
       ]
      ]
     }
@@ -2415,7 +2415,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "d75c48c9f82cde63e9bf414df335e84e8ac24f11eb34889be255b702aec71e50.zip"
+     "S3Key": "8fefc46b7a95598bbe46da69916e535333bc7d3258fc9c124ada1a0589b59bfb.zip"
     },
     "Timeout": 900,
     "MemorySize": 128,
@@ -2426,14 +2426,14 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "CustomAWSCDKOpenIdConnectProviderCustomResourceProviderRole517FED65"
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/Custom::AWSCDKOpenIdConnectProviderCustomResourceProvider/Handler",
-    "aws:asset:path": "asset.d75c48c9f82cde63e9bf414df335e84e8ac24f11eb34889be255b702aec71e50",
+    "aws:asset:path": "asset.8fefc46b7a95598bbe46da69916e535333bc7d3258fc9c124ada1a0589b59bfb",
     "aws:asset:property": "Code"
    }
   },
@@ -2467,7 +2467,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "c398d076c966a47ee4ef862fbaf5ea530bf035b867a0195292c99f77b323ed80.zip"
+     "S3Key": "0f9ba37e959a44fec66494f0055b633ee8c198be61d538a0b9d8e47305ae4af6.zip"
     },
     "Timeout": 900,
     "MemorySize": 128,
@@ -2478,21 +2478,21 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "AWSCDKCfnUtilsProviderCustomResourceProviderRoleFE0EE867"
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/AWSCDKCfnUtilsProviderCustomResourceProvider/Handler",
-    "aws:asset:path": "asset.c398d076c966a47ee4ef862fbaf5ea530bf035b867a0195292c99f77b323ed80",
+    "aws:asset:path": "asset.0f9ba37e959a44fec66494f0055b633ee8c198be61d538a0b9d8e47305ae4af6",
     "aws:asset:property": "Code"
    }
   },
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/1WQzW7CMBCEn6V3x5Sk6rkhh/7QFgQSV2ScBUwcG3nXQSjKu3eTFLWcZndljWe+VLbpUyYfH9QFE11WiTU72a5J6UrwadtitlWIQCjzXgRmchZ1BTRTCMKqelcqWezdp7pC2EBA452ACmVb2IgEQXz7Eg7Bx7PgZ39LfsE80lHM4w6CAwL8Us7sAUmsITRGQ661j47E4gzuvSy8c6BpGXxjSrZ9A1sXRxWoE0bVsl15C/0Pgy69Nfrar+PUCdAp9wIdg6Hr6y3O3aHrxNCR2x+MO4iC8/t6Behj0KP3bf5/5GClob42Lx846kjw3uEWfSDHbxaRzpHjTxn/yy//yUg0sT3OpGI2mmzSZFM5H+dNNh1Qd8IxSnnCSZNm8pktTmhMEhiYqUGuRv0BStmg598BAAA="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/1WQW2/CMAyFfwvvblhbaZe3lT7swjYQSLxOITUQmiYoTopQ1f++tBnaeDq2ZdnnfBnrsocndjfhZ0pEVSdKblm3dlzUEEbfHeXfnAgdsWIQoJzNvKjRzTghKN5sK87Knf7gF7QbtCSNBqyJdaXy5NDCl6lwb40/QVj7a4ozFd4dYO63aDU6pE+u5Q7JwRptKwUWQhivHSxOqN+q0miNwi2taWUVzr6iasoDt64HyRvWrYzC4cOoS6OkuAxtrHpAkYVcKLyV7vJytXMz6HsYM4b0e6n3UAb/plkhGW9FvH2t/w+DsUq6IXZo3ilqJHh74Wp9JBd2Ft6dfLCfBvzPv/ynkWiiBpxJHdgIp5I2T9k81ps8HVH3oANKdqRpm92zR5ZOjiRlYgMw2SBbRf0Bii4jod8BAAA="
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/CDKMetadata/Default"

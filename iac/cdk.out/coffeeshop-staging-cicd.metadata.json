@@ -1,6 +1,17 @@
 {
   "/coffeeshop-staging-cicd": [
     {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshop-staging-cicd.template.json"
+    },
+    {
       "type": "aws:cdk:stack-tags",
       "data": [
         {
@@ -28,72 +39,187 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrUriorderingservice"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:762 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:761:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/EcrUri-preparation-service": [
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrUripreparationservice"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:762 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:761:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/EcrUri-inventory-service": [
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrUriinventoryservice"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:762 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:761:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/EcrUri-reporting-service": [
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrUrireportingservice"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:762 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:761:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ArtifactBucket": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ArtifactBucket"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:767:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Ecr-ordering-service/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Ecrorderingservice20CBEBA7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Repository2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:107:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Ecr-preparation-service/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrpreparationserviceB882794A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Repository2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:107:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Ecr-inventory-service/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrinventoryserviceDC5BCAEE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Repository2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:107:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Ecr-reporting-service/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "EcrreportingserviceF8A9E7CB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Repository2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:108:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:107:18)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/PipelineArtifacts/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineArtifacts4A9B2621"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:131:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     },
     {
       "type": "aws:cdk:analytics:mixin",
@@ -106,192 +232,544 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Commitordering92B0E85C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestorderingB32F7D60"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestordering1C6BAE14"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestordering3B758966"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/PerformanceTest-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PerformanceTestordering1FC8A2E1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:364: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:364:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployorderingAFBEDF94"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingF7CACD3C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitpreparationA50E3858"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestpreparationB04479CC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestpreparationC9650190"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestpreparationAC1BAC8B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Deploypreparation11F65D02"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Pipelinepreparation17E1A938"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitinventoryA60FFF1F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestinventory212FF7F8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestinventoryB6D5D0EA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestinventoryBC02CD6D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Deployinventory59F5303C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryE958646E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-reporting/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitreportingA4770B66"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-reporting/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestreporting8A5709BC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-reporting/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployreportingC2EF8CC8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Pipelinereporting5F1BA693"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-Commit/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FECommitC9939645"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:555:29)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-IntegrationTest/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEIntegrationTestE507E0C5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:590:34)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-E2ETest/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEE2ETestDC9CFC96"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:618:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-Deploy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEDeploy402CC7BD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:658:29)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendEF3D4B58"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:694:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/PipelineArtifacts/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineArtifactsPolicy87787A0D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:131:28)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals..."
+      ]
     },
     {
       "type": "aws:cdk:analytics:mixin",
@@ -304,708 +782,1640 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineArtifactsAutoDeleteObjectsCustomResourceFEF48A36"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitorderingRoleC6B32988"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestorderingRole4C32C899"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestorderingRole00C8E872"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestorderingRoleE289882C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/PerformanceTest-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PerformanceTestorderingRole0201400A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:364: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:364:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployorderingRole113D1C50"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingRole38C55A7F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-preparation/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitpreparationRole150AB119"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-preparation/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestpreparationRole38DA9292"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-preparation/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestpreparationRole0B053728"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-preparation/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestpreparationRole61D34274"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-preparation/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeploypreparationRoleC35007C9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationRole193B34D0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-inventory/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitinventoryRole86FE349B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-inventory/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestinventoryRole3CCF548C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-inventory/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestinventoryRole03AD4D01"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:307:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-inventory/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestinventoryRole6B86F638"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:339:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-inventory/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployinventoryRole3D3D23EB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryRoleFBB72748"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-reporting/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitreportingRole49382855"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:220:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-reporting/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestreportingRole80C3448C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:276:3)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-reporting/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployreportingRole3140D8E1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393: (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:393:2)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingRole714156DE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:527 (:)",
+        "Array.forEach (:)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:195:22)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-Commit/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FECommitRoleCE0FA256"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:555:29)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-IntegrationTest/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEIntegrationTestRole4B3D8A13"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:590:34)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-E2ETest/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEE2ETestRoleB5A84047"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:618:26)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-Deploy/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEDeployRoleBE91FB97"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:658:29)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Role/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendRole66F13191"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Pipeline2 in aws-cdk-lib...",
+        "new CiCdStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:694:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:85:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitorderingRoleDefaultPolicyF266F0C5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestorderingRoleDefaultPolicy1308D168"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestorderingRoleDefaultPolicyBB92966E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestorderingRoleDefaultPolicyBE237D56"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/PerformanceTest-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PerformanceTestorderingRoleDefaultPolicy0468B26E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployorderingRoleDefaultPolicyE1D4CA0F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingRoleDefaultPolicy5DB14D84"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-preparation/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitpreparationRoleDefaultPolicy20CD8996"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-preparation/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestpreparationRoleDefaultPolicy65B99286"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-preparation/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestpreparationRoleDefaultPolicyC40AC588"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-preparation/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestpreparationRoleDefaultPolicyBACFEF22"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-preparation/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeploypreparationRoleDefaultPolicy6068C404"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationRoleDefaultPolicy38965790"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-inventory/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitinventoryRoleDefaultPolicy1DAF91EF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-inventory/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestinventoryRoleDefaultPolicy5C919083"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/AcceptanceTest-inventory/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "AcceptanceTestinventoryRoleDefaultPolicy62E1B95F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/ContractTest-inventory/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ContractTestinventoryRoleDefaultPolicy26903AFB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-inventory/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployinventoryRoleDefaultPolicy66A9F63F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryRoleDefaultPolicy6EE5C3CA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Commit-reporting/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CommitreportingRoleDefaultPolicy56F6C072"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/IntegrationTest-reporting/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "IntegrationTestreportingRoleDefaultPolicy85F5232D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Deploy-reporting/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployreportingRoleDefaultPolicy8955909A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingRoleDefaultPolicyE58A8065"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-Commit/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FECommitRoleDefaultPolicy0208437B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-IntegrationTest/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEIntegrationTestRoleDefaultPolicyAB4A4158"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-E2ETest/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEE2ETestRoleDefaultPolicyD64341CA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/FE-Deploy/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "FEDeployRoleDefaultPolicy87397D7F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Project2 in aws-cdk-lib...",
+        "makeProject (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/cicd-stack.ts:182:14)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Role/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendRoleDefaultPolicy66684D2B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Source/GitHub_Source/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingSourceGitHubSourceCodePipelineActionRoleC0F223EF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Commit/Commit_Build_Test/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingCommitCommitBuildTestCodePipelineActionRoleD68D3AD4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/IntegrationTest/Integration_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingIntegrationTestIntegrationTestsCodePipelineActionRoleAE8D21F2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/AcceptanceTest/BDD_Acceptance_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingAcceptanceTestBDDAcceptanceTestsCodePipelineActionRole3A1317E5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/ContractTest/Pact_Contract_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingContractTestPactContractTestsCodePipelineActionRoleFEE3BE60"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/PerformanceTest/K6_Performance_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingPerformanceTestK6PerformanceTestsCodePipelineActionRoleBBC8B9EE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Approval/Production_Approval/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingApprovalProductionApprovalCodePipelineActionRole332886BF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingProductionDeployDeployToEKSCodePipelineActionRole3639209A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Source/GitHub_Source/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationSourceGitHubSourceCodePipelineActionRoleC0AC10AB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Commit/Commit_Build_Test/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationCommitCommitBuildTestCodePipelineActionRole3DCC874F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/IntegrationTest/Integration_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationIntegrationTestIntegrationTestsCodePipelineActionRoleD1FA8855"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/AcceptanceTest/BDD_Acceptance_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationAcceptanceTestBDDAcceptanceTestsCodePipelineActionRole34BB4336"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/ContractTest/Pact_Contract_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationContractTestPactContractTestsCodePipelineActionRole65903B1D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Approval/Production_Approval/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationApprovalProductionApprovalCodePipelineActionRoleB6EF290B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationProductionDeployDeployToEKSCodePipelineActionRoleC7BD27D0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Source/GitHub_Source/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventorySourceGitHubSourceCodePipelineActionRoleDEE257DE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Commit/Commit_Build_Test/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryCommitCommitBuildTestCodePipelineActionRoleA01DC91E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/IntegrationTest/Integration_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryIntegrationTestIntegrationTestsCodePipelineActionRole38736A1C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/AcceptanceTest/BDD_Acceptance_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryAcceptanceTestBDDAcceptanceTestsCodePipelineActionRoleFE151265"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/ContractTest/Pact_Contract_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryContractTestPactContractTestsCodePipelineActionRoleE8BE85E4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Approval/Production_Approval/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryApprovalProductionApprovalCodePipelineActionRole8302B334"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryProductionDeployDeployToEKSCodePipelineActionRole77AB5DD9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Source/GitHub_Source/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingSourceGitHubSourceCodePipelineActionRole021E3680"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Commit/Commit_Build_Test/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingCommitCommitBuildTestCodePipelineActionRoleF420CD3A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/IntegrationTest/Integration_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingIntegrationTestIntegrationTestsCodePipelineActionRole56DD2869"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Approval/Production_Approval/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingApprovalProductionApprovalCodePipelineActionRole6C54D714"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingProductionDeployDeployToEKSCodePipelineActionRole0AA305B5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Source/GitHub_Source/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendSourceGitHubSourceCodePipelineActionRole080AEE62"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Commit/FE_Commit_Build_Test/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendCommitFECommitBuildTestCodePipelineActionRole7D6A8204"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/IntegrationTest/FE_Component_Tests/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendIntegrationTestFEComponentTestsCodePipelineActionRole80D63369"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/E2ETest/Playwright_Lighthouse/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendE2ETestPlaywrightLighthouseCodePipelineActionRoleE31EEE61"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Approval/Production_Approval/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendApprovalProductionApprovalCodePipelineActionRoleF4746371"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Deploy/S3_CloudFront_Deploy/CodePipelineActionRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendDeployS3CloudFrontDeployCodePipelineActionRole2BE0DBD2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Source/GitHub_Source/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingSourceGitHubSourceCodePipelineActionRoleDefaultPolicyD201B271"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/Commit/Commit_Build_Test/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingCommitCommitBuildTestCodePipelineActionRoleDefaultPolicy9E85631D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/IntegrationTest/Integration_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingIntegrationTestIntegrationTestsCodePipelineActionRoleDefaultPolicy514ABAC3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/AcceptanceTest/BDD_Acceptance_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingAcceptanceTestBDDAcceptanceTestsCodePipelineActionRoleDefaultPolicy40F20777"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/ContractTest/Pact_Contract_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingContractTestPactContractTestsCodePipelineActionRoleDefaultPolicyF698AF3F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/PerformanceTest/K6_Performance_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingPerformanceTestK6PerformanceTestsCodePipelineActionRoleDefaultPolicy1603E561"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-ordering/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineorderingProductionDeployDeployToEKSCodePipelineActionRoleDefaultPolicyF5A36C35"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Source/GitHub_Source/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationSourceGitHubSourceCodePipelineActionRoleDefaultPolicy92818509"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/Commit/Commit_Build_Test/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationCommitCommitBuildTestCodePipelineActionRoleDefaultPolicy76F462C1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/IntegrationTest/Integration_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationIntegrationTestIntegrationTestsCodePipelineActionRoleDefaultPolicy1D854418"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/AcceptanceTest/BDD_Acceptance_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationAcceptanceTestBDDAcceptanceTestsCodePipelineActionRoleDefaultPolicyDE4636B1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/ContractTest/Pact_Contract_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationContractTestPactContractTestsCodePipelineActionRoleDefaultPolicyC5D10515"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-preparation/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinepreparationProductionDeployDeployToEKSCodePipelineActionRoleDefaultPolicy7174DBFB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Source/GitHub_Source/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventorySourceGitHubSourceCodePipelineActionRoleDefaultPolicy2D437F3C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/Commit/Commit_Build_Test/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryCommitCommitBuildTestCodePipelineActionRoleDefaultPolicyD605D833"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/IntegrationTest/Integration_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryIntegrationTestIntegrationTestsCodePipelineActionRoleDefaultPolicyFDDA0B04"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/AcceptanceTest/BDD_Acceptance_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryAcceptanceTestBDDAcceptanceTestsCodePipelineActionRoleDefaultPolicy48BDDEF2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/ContractTest/Pact_Contract_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryContractTestPactContractTestsCodePipelineActionRoleDefaultPolicy7A27111E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-inventory/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelineinventoryProductionDeployDeployToEKSCodePipelineActionRoleDefaultPolicyCC423A26"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Source/GitHub_Source/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingSourceGitHubSourceCodePipelineActionRoleDefaultPolicyA5709821"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/Commit/Commit_Build_Test/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingCommitCommitBuildTestCodePipelineActionRoleDefaultPolicy5F77741A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/IntegrationTest/Integration_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingIntegrationTestIntegrationTestsCodePipelineActionRoleDefaultPolicyFD057650"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-reporting/ProductionDeploy/Deploy_To_EKS/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinereportingProductionDeployDeployToEKSCodePipelineActionRoleDefaultPolicy52D01414"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Source/GitHub_Source/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendSourceGitHubSourceCodePipelineActionRoleDefaultPolicy30874D1C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Commit/FE_Commit_Build_Test/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendCommitFECommitBuildTestCodePipelineActionRoleDefaultPolicy5DABFF11"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/IntegrationTest/FE_Component_Tests/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendIntegrationTestFEComponentTestsCodePipelineActionRoleDefaultPolicy409ECB41"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/E2ETest/Playwright_Lighthouse/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendE2ETestPlaywrightLighthouseCodePipelineActionRoleDefaultPolicy3B5EAAF7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-cicd/Pipeline-frontend/Deploy/S3_CloudFront_Deploy/CodePipelineActionRole/DefaultPolicy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PipelinefrontendDeployS3CloudFrontDeployCodePipelineActionRoleDefaultPolicyD72E59F9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ]
 }

@@ -5,13 +5,13 @@
    "Properties": {
     "Content": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "24fbe344d97d22a2818e978b5ecf7bd9ba705ec2706f6a018aeda5b534d2ced3.zip"
+     "S3Key": "77f2fbedf887c224c993e7147ddd23874b0cb3559499ab7f0652701e74fbe1c7.zip"
     },
     "Description": "/opt/nodejs/node_modules/proxy-agent"
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/NodeProxyAgentLayer/Resource",
-    "aws:asset:path": "asset.24fbe344d97d22a2818e978b5ecf7bd9ba705ec2706f6a018aeda5b534d2ced3.zip",
+    "aws:asset:path": "asset.77f2fbedf887c224c993e7147ddd23874b0cb3559499ab7f0652701e74fbe1c7.zip",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Content"
    }
@@ -69,7 +69,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "96a09fb8334bfe16e99fe7ed414e9c219142e37a41b3b45952358518aa85632a.zip"
+     "S3Key": "c0f2acb79e175acd0a5b78626b80ad3d22de574e33183b8efa9034f7ad1e36f6.zip"
     },
     "Description": "onEvent handler for EKS cluster resource provider",
     "Environment": {
@@ -89,7 +89,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Tags": [
      {
       "Key": "Environment",
@@ -111,7 +111,7 @@
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/OnEventHandler/Resource",
-    "aws:asset:path": "asset.96a09fb8334bfe16e99fe7ed414e9c219142e37a41b3b45952358518aa85632a",
+    "aws:asset:path": "asset.c0f2acb79e175acd0a5b78626b80ad3d22de574e33183b8efa9034f7ad1e36f6",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Code"
    }
@@ -169,7 +169,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "96a09fb8334bfe16e99fe7ed414e9c219142e37a41b3b45952358518aa85632a.zip"
+     "S3Key": "c0f2acb79e175acd0a5b78626b80ad3d22de574e33183b8efa9034f7ad1e36f6.zip"
     },
     "Description": "isComplete handler for EKS cluster resource provider",
     "Environment": {
@@ -189,7 +189,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Tags": [
      {
       "Key": "Environment",
@@ -211,7 +211,7 @@
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/IsCompleteHandler/Resource",
-    "aws:asset:path": "asset.96a09fb8334bfe16e99fe7ed414e9c219142e37a41b3b45952358518aa85632a",
+    "aws:asset:path": "asset.c0f2acb79e175acd0a5b78626b80ad3d22de574e33183b8efa9034f7ad1e36f6",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Code"
    }
@@ -367,7 +367,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+     "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip"
     },
     "Description": "AWS CDK resource provider framework - onEvent (coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider)",
     "Environment": {
@@ -400,7 +400,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Tags": [
      {
       "Key": "Environment",
@@ -423,7 +423,7 @@
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onEvent/Resource",
-    "aws:asset:path": "asset.07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57",
+    "aws:asset:path": "asset.5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Code"
    }
@@ -572,7 +572,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+     "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip"
     },
     "Description": "AWS CDK resource provider framework - isComplete (coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider)",
     "Environment": {
@@ -602,7 +602,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Tags": [
      {
       "Key": "Environment",
@@ -625,7 +625,7 @@
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-isComplete/Resource",
-    "aws:asset:path": "asset.07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57",
+    "aws:asset:path": "asset.5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Code"
    }
@@ -774,7 +774,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+     "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip"
     },
     "Description": "AWS CDK resource provider framework - onTimeout (coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider)",
     "Environment": {
@@ -804,7 +804,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Tags": [
      {
       "Key": "Environment",
@@ -827,7 +827,7 @@
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onTimeout/Resource",
-    "aws:asset:path": "asset.07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57",
+    "aws:asset:path": "asset.5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Code"
    }
@@ -994,7 +994,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/1VQTU/DMAz9LdxTg1rEfUPiBNM0JDhGXuoVr20yxcmgivrfSbrtsNP7cJ71nBrq5waeHvBXKtP21cB7SBuSQO1nQNOrAcd9i3rAiby2riV98u5v0tiRDbDJxrboVZHv5ZHKq3SSRqMIBYFVASUNrKPpKaxR6LoU0uvBLpkv8sLOqrdoTSgkD258VowjpJ0bqNgLbt3AZirywmaVC58O14RAHuT2gT7Q/LClWS0lstWx7ZSJEtyoPYmL3pBAyiecuc3dv5ED+bvsrMrVcJTHc93AS/6rozBXPtrAI8Hugv92vdlBSAEAAA=="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/1VPTU/DMAz9LbunBjqJj+OGxAmmaUhwjLzEK17TZIrTQVX1v5N048DpfdjPeq6hfniC2wV+S2VsWznew7ghSWTfE5pWOez2FrXDgaL2wZI+xfAzaGzIJ9hkY1v0qsjXsqTyKT3KUqMIJYFVASVLWPempbRGoetRGJ8Pfs58UBQOXr303qRC8uCPT4qxg3EXHBV7xm1wbIYiL2xSufDpcE0I5EFun+gNzRd7mtRcIlsN+0aZXlLodCQJfTQkMOYXzmxz90/kRPFfdlLlazjKzbm+h0e4WxyFuYq9T9wR7C74C9mxffBIAQAA"
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-compute/@aws-cdk--aws-eks.ClusterResourceProvider/CDKMetadata/Default"

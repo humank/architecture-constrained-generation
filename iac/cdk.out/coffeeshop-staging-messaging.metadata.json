@@ -1,6 +1,17 @@
 {
   "/coffeeshop-staging-messaging": [
     {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshop-staging-messaging.template.json"
+    },
+    {
       "type": "aws:cdk:stack-tags",
       "data": [
         {
@@ -22,282 +33,677 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "Topicorderingevents"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:110 (:)",
+        "Array.forEach (:)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:109:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Topic-preparation-events": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Topicpreparationevents"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:110 (:)",
+        "Array.forEach (:)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:109:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Topic-inventory-events": [
     {
       "type": "aws:cdk:logicalId",
       "data": "Topicinventoryevents"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:110 (:)",
+        "Array.forEach (:)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:109:33)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/OrderingEventsTopic/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "OrderingEventsTopicA3C8AA12"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Topic2 in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:30:38)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/PreparationEventsTopic/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "PreparationEventsTopicC401A7D2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Topic2 in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:35:41)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/InventoryEventsTopic/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "InventoryEventsTopicBD02F970"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Topic2 in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:40:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/preparation-from-ordering-dlq/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "preparationfromorderingdlq5ECBEADD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:116:17)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:48:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/preparation-from-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "preparationfromordering1DD587E7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:124:19)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:48:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/ordering-from-preparation-dlq/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "orderingfrompreparationdlqDD9D91FE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:116:17)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:60:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/ordering-from-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "orderingfrompreparationB4262829"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:124:19)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:60:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/inventory-from-preparation-dlq/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "inventoryfrompreparationdlq97819957"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:116:17)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:73:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/inventory-from-preparation/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "inventoryfrompreparationDAFB6C47"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:124:19)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:73:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-ordering-dlq/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfromorderingdlq53EA8A20"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:116:17)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:85:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-ordering/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfromordering39E4ABF5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:124:19)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:85:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-inventory-dlq/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfrominventorydlqE03894C4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:116:17)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:97:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-inventory/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfrominventory99F82EBD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Queue2 in aws-cdk-lib...",
+        "MessagingStack.createQueueWithDlq (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:124:19)",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:97:10)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Ref\":\"OrderingEventsTopicA3C8AA12\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefOrderingEventsTopicA3C8AA121FB7E52F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"orderingfrompreparationB4262829\",\"Arn\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttorderingfrompreparationB4262829Arn608F0966"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Ref\":\"PreparationEventsTopicC401A7D2\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefPreparationEventsTopicC401A7D22C14D665"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"preparationfromordering1DD587E7\",\"Arn\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttpreparationfromordering1DD587E7Arn96FD192C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Ref\":\"InventoryEventsTopicBD02F970\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefInventoryEventsTopicBD02F9700169DFB2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"inventoryfrompreparationDAFB6C47\",\"Arn\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttinventoryfrompreparationDAFB6C47ArnAC7E9568"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"reportingfromordering39E4ABF5\",\"Arn\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttreportingfromordering39E4ABF5Arn73C45592"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"reportingfrominventory99F82EBD\",\"Arn\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttreportingfrominventory99F82EBDArn631C15D3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"preparationfromorderingdlq5ECBEADD\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttpreparationfromorderingdlq5ECBEADDQueueName31289E5C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"orderingfrompreparationdlqDD9D91FE\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttorderingfrompreparationdlqDD9D91FEQueueName7A56F0A3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"inventoryfrompreparationdlq97819957\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttinventoryfrompreparationdlq97819957QueueName055E5278"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"reportingfromorderingdlq53EA8A20\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttreportingfromorderingdlq53EA8A20QueueName75306640"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"reportingfrominventorydlqE03894C4\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttreportingfrominventorydlqE03894C4QueueNameA3A7F871"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"preparationfromordering1DD587E7\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttpreparationfromordering1DD587E7QueueName70CC1941"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"orderingfrompreparationB4262829\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttorderingfrompreparationB4262829QueueName779F33FB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"inventoryfrompreparationDAFB6C47\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttinventoryfrompreparationDAFB6C47QueueName3A53FB81"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"reportingfromordering39E4ABF5\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttreportingfromordering39E4ABF5QueueName6B773BF1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/Exports/Output{\"Fn::GetAtt\":[\"reportingfrominventory99F82EBD\",\"QueueName\"]}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputFnGetAttreportingfrominventory99F82EBDQueueName6A717A2A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/preparation-from-ordering/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "preparationfromorderingPolicyB1CF2C99"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:49:36)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/preparation-from-ordering/coffeeshopstagingmessagingOrderingEventsTopic5C12DAB3/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "preparationfromorderingcoffeeshopstagingmessagingOrderingEventsTopic5C12DAB3DABDAD82"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:49:36)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/ordering-from-preparation/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "orderingfrompreparationPolicy63748F7C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:61:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/ordering-from-preparation/coffeeshopstagingmessagingPreparationEventsTopic11CBA5CE/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "orderingfrompreparationcoffeeshopstagingmessagingPreparationEventsTopic11CBA5CE26B80B57"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:61:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/inventory-from-preparation/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "inventoryfrompreparationPolicy69C73286"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:74:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/inventory-from-preparation/coffeeshopstagingmessagingPreparationEventsTopic11CBA5CE/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "inventoryfrompreparationcoffeeshopstagingmessagingPreparationEventsTopic11CBA5CEBBF82D03"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:74:39)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-ordering/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfromorderingPolicy5E4616C5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:86:36)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-ordering/coffeeshopstagingmessagingOrderingEventsTopic5C12DAB3/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfromorderingcoffeeshopstagingmessagingOrderingEventsTopic5C12DAB3A70DC234"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:86:36)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-inventory/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfrominventoryPolicy38A5CBE2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:98:37)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-messaging/reporting-from-inventory/coffeeshopstagingmessagingInventoryEventsTopic5BA1D9BB/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "reportingfrominventorycoffeeshopstagingmessagingInventoryEventsTopic5BA1D9BB20E2775B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.addSubscription in aws-cdk-lib...",
+        "new MessagingStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/messaging-stack.ts:98:37)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:43:24)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ]
 }

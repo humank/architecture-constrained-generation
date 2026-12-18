@@ -207,7 +207,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/2VPyw6CMBD8Fu+lGjDeVRLjyQS8m6WsWKCFtFs9NP13i2hi9DSz88hkU56uM75awMMmou6SXlbclwSiY1G6eIvCIFkFGho00XrdbH/VbzbDGUyDtKVYvCnUX4FfJzBTW+5zIKjA4lFbAi2Qla7SSAczuHEq57s/4RMNTILivhh6nIwJQ5jYydHo4oAeauStXd7TjG/ib62VMjFOk1TIixmf1cukSfgAAAA="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/2WNyw6CMBBFv4V9GZWFj6VKYlyZgHszwIjlUUg71QXpv0tFE6Orc+c+MhFEqw3MA3yYMC/qsJEZDCljXovRugyGck1sWlRYkh6j1y32V/VWE86oS+Itj8NbS+qr8Js4oQsDQ4yMGRo6KsOochKpzRTxQXe29+N492d8qk5IbGFIuoZ84OmcVyfLvR0fqK4gqMzsHi1hDYugMlKG2iqWLUEy8Qkuq78q+AAAAA=="
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-data/CDKMetadata/Default"

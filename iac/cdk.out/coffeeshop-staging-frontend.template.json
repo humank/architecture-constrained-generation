@@ -197,7 +197,7 @@
    "Properties": {
     "Code": {
      "S3Bucket": "cdk-hnb659fds-assets-584518143473-us-east-1",
-     "S3Key": "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6.zip"
+     "S3Key": "6dba3da2af96b69a187d689b326e5272b9abc8671c0427845a8bed243e02877d.zip"
     },
     "Timeout": 900,
     "MemorySize": 128,
@@ -208,7 +208,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Description": {
      "Fn::Join": [
       "",
@@ -227,7 +227,7 @@
    ],
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-frontend/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler",
-    "aws:asset:path": "asset.faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6",
+    "aws:asset:path": "asset.6dba3da2af96b69a187d689b326e5272b9abc8671c0427845a8bed243e02877d",
     "aws:asset:property": "Code"
    }
   },
@@ -347,7 +347,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/5VQO0/DMBD+LWR2DEoQA1ua7q3aESGUONfqEseufOcCsvzfceKhZWBgusf3Ol0lq+daPj10n1SqYSo19jIcuVOTSKuPQLUMG68mYNGeTO7eQjHjF5ritbiXLfxEXyGSmdp4tlvQwLDrR1BMRXwXGdpbjer75prnf3hnQbqVYQazWkehtPXDyVnDMmyR2GHvGa0Rx3rn8IymUQqI2kRwVi/pf6zvxTGK1hPb+QBkvVOwEG79L2jv7BUHcJuOQDREwOnCFHBeszxfPEdh7ABypMdrVcuX9P2REEvnDeMM8pDrD329RZ2aAQAA"
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/5WOzW7CMBCEn4WcHbcEqX+3EO4gOFZVlTgL2sSxkXcNray8e534AD300JPXO9/MbCGL51f5uKivlKu2zzU2Mhy4Vr2Iq89AKxnWXvXAojqaNL2HbMAvNNlbdm+b+IjPEsmElp7tBjQwbJsOFFM2fogk7axG9X1LTf9/ZCdDvJVhADNHj0Jp69ujs4Zl2CCxw8YzWiMOq63DE5pSKSCqIuCsntr/WN+bx1FUntgOeyDrnYIJuM2/pJ2zF2zBrWsCURIBxwtjwWnu8nz2PApjW5AdPVyKJ/kil4uOEHPnDeMAcp/eHx4BLbWaAQAA"
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-frontend/CDKMetadata/Default"

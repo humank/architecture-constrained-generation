@@ -1,16 +1,16 @@
 {
-  "version": "52.0.0",
+  "version": "55.0.0",
   "files": {
-    "4c6cb9246785b8e4a477f576a5229691c905d63da6641d25a35eaad5cb55b3a9": {
+    "5bc95952198f1b5de972673e7b82aa73dd1d8cf0a4b50f25d54317297696fc97": {
       "displayName": "coffeeshop-staging-data Template",
       "source": {
         "path": "coffeeshop-staging-data.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "584518143473-us-east-1-645ea035": {
+        "584518143473-us-east-1-0a1d52ea": {
           "bucketName": "cdk-hnb659fds-assets-584518143473-us-east-1",
-          "objectKey": "4c6cb9246785b8e4a477f576a5229691c905d63da6641d25a35eaad5cb55b3a9.json",
+          "objectKey": "5bc95952198f1b5de972673e7b82aa73dd1d8cf0a4b50f25d54317297696fc97.json",
           "region": "us-east-1",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-file-publishing-role-584518143473-us-east-1"
         }

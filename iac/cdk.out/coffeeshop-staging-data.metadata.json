@@ -1,6 +1,52 @@
 {
   "/coffeeshop-staging-data": [
     {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node, ts-node, ts-node..."
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "No cross-stack-reference strength configured, defaulting to \"strong\". We recommend you set feature flag \"@aws-cdk/core:defaultCrossStackReferences\" to \"both\", then deploy everywhere, then set it to \"weak\". Alternatively, set it to \"strong\" explicitly to lock in the current producer-protecting behavior. (See: https://github.com/aws/aws-cdk/blob/main/packages/aws-cdk-lib/README.md#reference-strength) [ack: @aws-cdk/core:crossStackReferencesDefaultStrong]",
+      "trace": [
+        "Annotations.addMessage (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/annotations.js:1:4179)",
+        "Annotations.addWarningV2 (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2785)",
+        "resolveValue (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:6587)",
+        "resolveReferencesInElements (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:4199)",
+        "resolveReferences (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:3846)",
+        "prepareApp (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/private/prepare-app.js:1:1240)",
+        "synthesize (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/private/synthesis.js:1:2625)",
+        "App.synth (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/stage.js:1:5061)",
+        "App.synth (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/node_modules/aws-cdk-lib/core/lib/app.js:1:5491)",
+        "Object.<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "Module._compile (node:internal/modules/cjs/loader:1934:14)",
+        "Module.m._compile (/Users/yikaikao/.npm/_npx/1bf7c3c15bf47d04/node_modules/ts-node/src/index.ts:1618:23)",
+        "node:internal/modules/cjs/loader:2074:10",
+        "Object.require.extensions.<computed> [as .ts] (/Users/yikaikao/.npm/_npx/1bf7c3c15bf47d04/node_modules/ts-node/src/index.ts:1621:12)",
+        "Module.load (node:internal/modules/cjs/loader:1656:32)",
+        "Module._load (node:internal/modules/cjs/loader:1448:12)",
+        "wrapModuleLoad (node:internal/modules/cjs/loader:261:19)",
+        "Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)",
+        "phase4 (/Users/yikaikao/.npm/_npx/1bf7c3c15bf47d04/node_modules/ts-node/src/bin.ts:649:14)",
+        "bootstrap (/Users/yikaikao/.npm/_npx/1bf7c3c15bf47d04/node_modules/ts-node/src/bin.ts:95:10)",
+        "main (/Users/yikaikao/.npm/_npx/1bf7c3c15bf47d04/node_modules/ts-node/src/bin.ts:55:10)",
+        "Object.<anonymous> (/Users/yikaikao/.npm/_npx/1bf7c3c15bf47d04/node_modules/ts-node/src/bin.ts:800:3)",
+        "Module._compile (node:internal/modules/cjs/loader:1934:14)",
+        "Object.<anonymous> (node:internal/modules/cjs/loader:2074:10)",
+        "Module.load (node:internal/modules/cjs/loader:1656:32)",
+        "Module._load (node:internal/modules/cjs/loader:1448:12)",
+        "wrapModuleLoad (node:internal/modules/cjs/loader:261:19)",
+        "Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)",
+        "node:internal/main/run_main_module:33:47"
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "coffeeshop-staging-data.template.json"
+    },
+    {
       "type": "aws:cdk:stack-tags",
       "data": [
         {
@@ -22,66 +68,156 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "DbEndpoint"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:69:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/DbSecretArn": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DbSecretArn"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:72:5)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-data/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-data/DbCredentials/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DbCredentials798065DE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Secret2 in aws-cdk-lib...",
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:24:27)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/CoffeeshopDb/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopDb588DA245"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:37:23)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/CDKMetadata/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:98:5)",
+        "...node internals..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/Exports/Output{\"Ref\":\"DbCredentials798065DE\"}": [
     {
       "type": "aws:cdk:logicalId",
       "data": "ExportsOutputRefDbCredentials798065DEB60EE37A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
     }
   ],
   "/coffeeshop-staging-data/DbCredentials/Attachment/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "DbCredentialsAttachmentD2151D4F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:37:23)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/CoffeeshopDb/SubnetGroup/Default": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopDbSubnetGroupC0071036"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:37:23)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ],
   "/coffeeshop-staging-data/CoffeeshopDb/MonitoringRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CoffeeshopDbMonitoringRole067A712F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new DataStack (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/lib/data-stack.ts:37:23)",
+        "<anonymous> (/Users/yikaikao/orca/workspaces/architecture-constrained-generation/deps-dec18/iac/bin/app.ts:35:19)",
+        "...node internals, ts-node..."
+      ]
     }
   ]
 }

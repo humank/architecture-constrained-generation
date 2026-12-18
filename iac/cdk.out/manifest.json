@@ -1,5 +1,5 @@
 {
-  "version": "52.0.0",
+  "version": "55.0.0",
   "artifacts": {
     "coffeeshop-staging-network.assets": {
       "type": "cdk:asset-manifest",
@@ -23,7 +23,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/29e2832d69f171a36314e64f27dcef478c8d3a640ff82cb6ea5ccaa6dac2cb44.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/e4c47eda14b38b9c95280254985ca763223e1904a9c959a5c6950a87a7a7792d.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -63,7 +63,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/4c6cb9246785b8e4a477f576a5229691c905d63da6641d25a35eaad5cb55b3a9.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/5bc95952198f1b5de972673e7b82aa73dd1d8cf0a4b50f25d54317297696fc97.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -104,7 +104,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/37b1e2ca004658c7761088ebc4531999ddd1130b286ad0a8880c88f3a158ba68.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/ba18f8b22834da510cf002796b4a58ee84210a0d11cb978805a12949e722d759.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -144,7 +144,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/a197430f76d1d7455e9397f772f91b6598f08a1c7b48ed4d368853e2883d0cf0.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/6f20be7e0661e92f36704d328fe01e6eed2f8e6a0bc89b6da284f976a1e46d7f.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -187,7 +187,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/c168c7e1882d81e18e7da5ddac7188ca35488ecd2a9c2af91d40947c09a66830.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/f98ab6b5480e7584feae381886e11601b2ec40433337921bdf9bf5936002f5ee.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -227,7 +227,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/df6594ed11276c500f33cb3eaef228070451185150a4a7cd9a0e2b35d7beb59a.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/2a6a8be5c5de23c70ed25dd74c9106fd1fa89f040a8fcd2a765d8b46384c6f81.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -267,7 +267,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/dba80331f2073bf4931f2fc7b2b791963b8e19bf52f4d797977c5c3b79fd70a1.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/4acafc700d6e01e6c110f43222b48b2c03d2429be76d976552eadcc830b1d579.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -308,7 +308,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/9b6a177c5e39f84cf3c22f8cb92be6abe668b902281638847837eb864d4888de.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/ac3d7c3c6280533a599f2218884be5cc870ba77f451bcc7e96794d8201b07f33.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -753,9 +753,81 @@
             "recommendedValue": true,
             "explanation": "Use the `Distribution` resource instead of `CloudFrontWebDistribution`"
           },
+          "@aws-cdk/aws-cloudfront:defaultFunctionRuntimeV2_0": {
+            "recommendedValue": true,
+            "explanation": "Use cloudfront-js-2.0 as the default runtime for CloudFront Functions"
+          },
+          "@aws-cdk/aws-elasticloadbalancingv2:usePostQuantumTlsPolicy": {
+            "recommendedValue": true,
+            "explanation": "When enabled, HTTPS/TLS listeners use post-quantum TLS policy by default"
+          },
           "@aws-cdk/core:automaticL1Traits": {
             "recommendedValue": true,
             "explanation": "Automatically use the default L1 traits for L1 constructs`",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-batch:defaultToAL2023": {
+            "recommendedValue": true,
+            "explanation": "Use AL2023 as the default imageType for EC2 Batch compute environments instead of the deprecated AL2"
+          },
+          "@aws-cdk/aws-eks:defaultToAL2023": {
+            "recommendedValue": true,
+            "explanation": "Use AL2023 as the default AMI type for EKS managed node groups using non-GPU instance types instead of the deprecated AL2"
+          },
+          "@aws-cdk/core:annotationsInValidationReport": {
+            "recommendedValue": true,
+            "explanation": "Include construct annotations (warnings and errors) in the policy validation report"
+          },
+          "@aws-cdk/core:defaultCrossStackReferences": {
+            "recommendedValue": "weak",
+            "explanation": "Controls whether cross-stack references are strong, weak, or both",
+            "unconfiguredBehavesLike": {
+              "v2": "strong"
+            }
+          },
+          "@aws-cdk/core:validateAgainstDefaultRules": {
+            "recommendedValue": true,
+            "explanation": "Treat CloudFormation Validate findings as errors"
+          },
+          "@aws-cdk/aws-ecs:removeEmptyLoadBalancers": {
+            "recommendedValue": true,
+            "explanation": "Render an empty `LoadBalancers` array on an ECS service that has no target groups"
+          },
+          "@aws-cdk/aws-cloudfront:defaultViewerProtocolPolicyRedirectToHttps": {
+            "recommendedValue": true,
+            "explanation": "Default Distribution cache behaviors to redirect HTTP viewer requests to HTTPS"
+          },
+          "@aws-cdk/aws-apigateway:logGroupDestinationArnWithoutWildcard": {
+            "recommendedValue": true,
+            "explanation": "Render the API Gateway access log destination ARN without the trailing `:*`"
+          },
+          "@aws-cdk/aws-s3-deployment:modernResource": {
+            "recommendedValue": true,
+            "explanation": "Use the new BucketDeployment resource"
+          },
+          "@aws-cdk/aws-stepfunctions-tasks:evaluateExpressionDedicatedFunction": {
+            "recommendedValue": true,
+            "explanation": "When enabled, each EvaluateExpression task gets its own Lambda function",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-iam:importedUserAndGroupStackSafeDefaultPolicyName": {
+            "recommendedValue": true,
+            "explanation": "When enabled, the default policy of an imported user or group gets a name that includes the stack name"
+          },
+          "@aws-cdk/aws-stepfunctions-tasks:callAwsServiceCrossRegionDedicatedFunction": {
+            "recommendedValue": true,
+            "explanation": "When enabled, each CallAwsServiceCrossRegion task gets its own Lambda function and execution role",
+            "unconfiguredBehavesLike": {
+              "v2": true
+            }
+          },
+          "@aws-cdk/aws-events-targets:awsApiDedicatedFunction": {
+            "recommendedValue": true,
+            "explanation": "When enabled, each AwsApi event rule target gets its own Lambda function and execution role",
             "unconfiguredBehavesLike": {
               "v2": true
             }
@@ -764,5 +836,5 @@
       }
     }
   },
-  "minimumCliVersion": "2.1107.0"
+  "minimumCliVersion": "2.1149.0"
 }
