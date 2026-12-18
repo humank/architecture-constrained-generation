@@ -29,4 +29,13 @@ subprojects {
     tasks.withType<Test> {
         useJUnitPlatform()
     }
+
+    // Spring Boot services ship only the executable boot jar. Without this,
+    // `build` also writes a `-plain.jar` to build/libs, and the Dockerfiles'
+    // `COPY .../build/libs/*.jar app.jar` would match two files.
+    plugins.withId("org.springframework.boot") {
+        tasks.named<Jar>("jar") {
+            enabled = false
+        }
+    }
 }

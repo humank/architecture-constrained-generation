@@ -4,6 +4,11 @@ WORKDIR /app
 COPY gradlew .
 COPY gradle gradle
 COPY build.gradle.kts settings.gradle.kts ./
+# settings.gradle.kts includes every service, and Gradle 9 refuses to configure
+# a project whose directory does not exist. Create empty placeholders so only
+# this service's sources are copied into the builder (and its cache key).
+RUN mkdir -p services/ordering-service services/preparation-service \
+             services/inventory-service services/reporting-service
 COPY shared-kernel shared-kernel
 COPY services/ordering-service services/ordering-service
 RUN chmod +x gradlew && ./gradlew :services:ordering-service:bootJar --no-daemon -x test
