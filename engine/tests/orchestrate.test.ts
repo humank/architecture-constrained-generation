@@ -13,7 +13,7 @@ import {
   statusText,
 } from "../src/orchestrate.ts";
 import { importFromArch } from "../src/importer.ts";
-import { loadState, saveState } from "../src/state.ts";
+import { loadState, saveState, transition } from "../src/state.ts";
 import { loadLessons } from "../src/lessons.ts";
 import { lockAssessment } from "../src/assess.ts";
 import { REPO, cleanup, editArchText, readArch, scratchRoot, writeArch } from "./helpers.ts";
@@ -233,6 +233,22 @@ describe("report", () => {
     expect(rec.blockers?.[0]?.message).toBe("hotspot unresolved");
   });
 
+  test("rejected on a pending phase walks pending → in_progress → revising and keeps the reason", () => {
+    // Two legal steps on purpose: `revising` has no edge from `pending`, and leaving
+    // the phase `pending` would drop the human reason from the record.
+    const root = scratch();
+    importFromArch(root);
+    const state = loadState(root);
+    state.phases["01b-storm"].state = "pending";
+    state.phases["01b-storm"].blockers = [];
+    writeState(root, state);
+    expect(report("01b-storm", "rejected", "not started, but wrong", root).ok).toBe(true);
+    const rec = loadState(root).phases["01b-storm"];
+    expect(rec.state).toBe("revising");
+    expect(rec.blockers?.[0]?.sensor).toBe("human-rejected");
+    expect(rec.blockers?.[0]?.message).toBe("not started, but wrong");
+  });
+
   for (const [finished, mark] of [
     ["completed", "[x]"],
     ["skipped", "[S]"],
@@ -381,6 +397,31 @@ describe("jump and redo", () => {
     expect(loadState(root).phases["01b-storm"].state).toBe("pending");
     expect(loadState(root).phases["02-strategic"].state).toBe("pending");
     expect(loadState(root).phases["01a-dst"].state).toBe("completed");
+  });
+
+  test("redo resets phases the transition table cannot send to pending, and leaves them usable", () => {
+    // redo is the documented reset, not a step in LEGAL: the cascade has to reach
+    // later phases that are in progress, awaiting approval or revising.
+    const root = scratch();
+    importFromArch(root);
+    const state = loadState(root);
+    const open = { "01b-storm": "in_progress", "02-strategic": "awaiting_approval", "03-tactical": "revising" } as const;
+    for (const [id, s] of Object.entries(open)) {
+      state.phases[id].state = s;
+      state.phases[id].blockers = [{ sensor: "x", status: "fail", blocking: true, message: "stale" }];
+    }
+    writeState(root, state);
+    redo("01b-storm", root);
+    const after = loadState(root);
+    for (const id of Object.keys(open)) {
+      const rec = after.phases[id];
+      expect(rec.state, id).toBe("pending");
+      expect(rec.blockers, id).toEqual([]);
+      expect(rec.review ?? null, id).toBeNull();
+      expect(rec.approved_with_lock ?? null, id).toBeNull();
+      // A reset phase starts again through the state machine like any pending one.
+      expect(() => transition(after, id, "in_progress"), id).not.toThrow();
+    }
   });
 
   test("redo --only touches one phase", () => {

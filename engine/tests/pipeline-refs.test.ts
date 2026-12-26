@@ -1,8 +1,10 @@
 import { afterEach, describe, expect, test } from "bun:test";
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { pipelineRefsExist } from "../src/sensors/pipeline-refs-exist.ts";
 import { splitCommand, UNRESOLVED } from "../src/sensors/pipeline-model.ts";
+import { readGradleBuild } from "../src/sensors/gradle-model.ts";
 import { lockAssessment } from "../src/assess.ts";
 import type { SensorFinding } from "../src/types.ts";
 import { cleanup, editArchText, fails, fixtureRoot, lockFixture } from "./helpers.ts";
@@ -424,5 +426,46 @@ describe("the shell reader", () => {
     const segs = splitCommand('export T=$(cat f | grep x) && echo "a | b"', {});
     expect(segs).toHaveLength(2);
     expect(segs[1]!.words[1]).toBe("a | b");
+  });
+});
+
+describe("the Gradle reader", () => {
+  test("allprojects {} reaches the root and every subproject; subprojects {} only the subprojects", () => {
+    const root = mkdtempSync(join(tmpdir(), "acg-gradle-"));
+    roots.push(root);
+    put(root, "settings.gradle.kts", 'include("services:a", "services:b")\n');
+    put(
+      root,
+      "build.gradle.kts",
+      [
+        "allprojects {",
+        '    apply(plugin = "com.example.everywhere")',
+        '    tasks.register("everywhereTask")',
+        "}",
+        "subprojects {",
+        '    apply(plugin = "java")',
+        '    tasks.register("belowTask")',
+        "}",
+        'tasks.register("rootTask")',
+        "",
+      ].join("\n"),
+    );
+    put(root, "services/a/build.gradle.kts", 'plugins {\n    id("com.example.everywhere")\n}\n');
+    const build = readGradleBuild(root)!;
+    const at = (path: string) => build.projects.find((p) => p.path === path)!;
+
+    expect(at(":").tasks.has("everywhereTask")).toBe(true);
+    expect(at(":").tasks.has("rootTask")).toBe(true);
+    expect(at(":").tasks.has("belowTask")).toBe(false);
+    expect(at(":").tasks.has("compileJava")).toBe(false);
+    for (const sub of [":services:a", ":services:b"]) {
+      expect(at(sub).tasks.has("everywhereTask"), sub).toBe(true);
+      expect(at(sub).tasks.has("belowTask"), sub).toBe(true);
+      expect(at(sub).tasks.has("compileJava"), sub).toBe(true);
+      expect(at(sub).tasks.has("rootTask"), sub).toBe(false);
+    }
+    // An unknown plugin applied by allprojects {} and again by the project is named once.
+    expect(at(":").unknownPlugins).toEqual(["com.example.everywhere"]);
+    expect(at(":services:a").unknownPlugins).toEqual(["com.example.everywhere"]);
   });
 });

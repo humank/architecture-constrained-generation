@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, test } from "bun:test";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import {
   emptyState,
   loadState,
@@ -113,6 +114,22 @@ describe("scope", () => {
 });
 
 describe("engine write guard", () => {
+  test("the engine spawns no subprocess, so nothing inherits the ACG_ENGINE marker", () => {
+    // markEngineWrite() sets the marker process-wide, and a child process would inherit
+    // it. That is safe only while the engine starts no children; one that does must
+    // strip ACG_ENGINE from the child's environment, and then this list changes.
+    const engine = join(import.meta.dir, "..");
+    const spawning = /\bchild_process\b|\bBun\.(?:spawn|spawnSync|\$)|\bnode:worker_threads\b|\bnew Worker\(/;
+    const offenders: string[] = [];
+    for (const dir of ["src", "hooks"]) {
+      for (const rel of readdirSync(join(engine, dir), { recursive: true }) as string[]) {
+        if (!rel.endsWith(".ts")) continue;
+        if (spawning.test(readFileSync(join(engine, dir, rel), "utf8"))) offenders.push(`${dir}/${rel}`);
+      }
+    }
+    expect(offenders).toEqual([]);
+  });
+
   test("saveState refuses to write without the engine marker", () => {
     const r = root();
     const previous = process.env.ACG_ENGINE;

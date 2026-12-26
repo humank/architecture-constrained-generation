@@ -427,6 +427,26 @@ describe("checkWrite through symlinks", () => {
     symlinkSync(join(root, ".arch"), join(root, "a"));
     expect(realPathOf(join(root, "a/nope/x.yaml"))).toBe(join(real, ".arch/nope/x.yaml"));
   });
+
+  test("realPathOf follows 40 links, as Linux's MAXSYMLINKS does, and a 41st is ELOOP", () => {
+    // A dangling chain: the kernel never sees it, so only the hand walk's bound applies.
+    // l1 → l2 → … → lN → "missing"; resolving l1 follows exactly N links.
+    const chain = (n: number): string => {
+      const dir = realpathSync(outside());
+      for (let i = 1; i <= n; i++) symlinkSync(i === n ? "missing" : `l${i + 1}`, join(dir, `l${i}`));
+      return dir;
+    };
+    const forty = chain(40);
+    expect(realPathOf(join(forty, "l1"))).toBe(join(forty, "missing"));
+    const fortyOne = chain(41);
+    let code: unknown;
+    try {
+      realPathOf(join(fortyOne, "l1"));
+    } catch (err) {
+      code = (err as NodeJS.ErrnoException).code;
+    }
+    expect(code).toBe("ELOOP");
+  });
 });
 
 describe("checkWrite and case-only variants", () => {
