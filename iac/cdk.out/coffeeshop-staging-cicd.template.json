@@ -2048,7 +2048,7 @@
       "Value": "coffeeshop"
      }
     ],
-    "TimeoutInMinutes": 15
+    "TimeoutInMinutes": 30
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-ordering/Resource"
@@ -4632,7 +4632,7 @@
       "Value": "coffeeshop"
      }
     ],
-    "TimeoutInMinutes": 15
+    "TimeoutInMinutes": 30
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-preparation/Resource"
@@ -7103,7 +7103,7 @@
       "Value": "coffeeshop"
      }
     ],
-    "TimeoutInMinutes": 15
+    "TimeoutInMinutes": 30
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-inventory/Resource"
@@ -9012,7 +9012,7 @@
       "Value": "coffeeshop"
      }
     ],
-    "TimeoutInMinutes": 15
+    "TimeoutInMinutes": 30
    },
    "Metadata": {
     "aws:cdk:path": "coffeeshop-staging-cicd/Deploy-reporting/Resource"

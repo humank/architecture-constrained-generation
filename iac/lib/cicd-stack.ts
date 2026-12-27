@@ -457,7 +457,7 @@ export class CiCdStack extends cdk.Stack {
           SERVICE_PORT: { value: String(svc.port) },
           IMAGE_REPOSITORY: { value: `${prefix}/${svc.full}` },
         },
-        15,
+        30, // fits scripts/ci/helm-upgrade.sh: up to 11.5 min lock wait + our own 10 min upgrade
       );
 
       deployProject.addToRolePolicy(

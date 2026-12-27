@@ -424,6 +424,42 @@ describe("jump and redo", () => {
     }
   });
 
+  test("redo also clears a pending phase that carries a verdict or findings from before", () => {
+    // report(approved) on a pending phase records its blockers without leaving
+    // pending, and review() records a verdict on whatever state the phase is in. A
+    // redo that skipped pending phases kept those: a stale `approved` review would let
+    // the redone phase through its reviewer gate without a fresh review.
+    const root = scratch();
+    importFromArch(root);
+    const state = loadState(root);
+    for (const id of ["05-delivery", "06-review", "08-implementation"]) state.phases[id].state = "pending";
+    writeState(root, state);
+    // 05-delivery keeps the sample's red lights, so approving it is refused with blockers.
+    expect(report("05-delivery", "approved", undefined, root).ok).toBe(false);
+    review("06-review", "approved", "looked at the old artifacts", root);
+    review("08-implementation", "rejected", "old code", root);
+    const before = loadState(root);
+    expect(before.phases["05-delivery"].state).toBe("pending");
+    expect(before.phases["05-delivery"].blockers?.length).toBeGreaterThan(0);
+    expect(before.phases["06-review"].state).toBe("pending");
+    expect(before.phases["06-review"].review?.verdict).toBe("approved");
+    expect(before.phases["08-implementation"].state).toBe("pending");
+    expect(before.phases["08-implementation"].blockers?.length).toBeGreaterThan(0);
+
+    const touched = redo("04-specification", root);
+    const after = loadState(root);
+    for (const id of ["05-delivery", "06-review", "08-implementation"]) {
+      const rec = after.phases[id];
+      expect(touched, id).toContain(id);
+      expect(rec.state, id).toBe("pending");
+      expect(rec.blockers ?? [], id).toEqual([]);
+      expect(rec.advisories ?? [], id).toEqual([]);
+      expect(rec.review ?? null, id).toBeNull();
+    }
+    // A pending phase with nothing on it is still left alone and not reported.
+    expect(redo("05-delivery", root)).toEqual([]);
+  });
+
   test("redo --only touches one phase", () => {
     const root = scratch();
     importFromArch(root);

@@ -340,6 +340,47 @@ describe("pipeline-refs-exist", () => {
   });
 });
 
+describe("scripts/ci/helm-upgrade.sh", () => {
+  test("retries exactly the release-lock errors (fake helm, no cluster)", () => {
+    const run = Bun.spawnSync(["bash", join(REPO, "scripts/ci/helm-upgrade.test.sh")]);
+    expect(run.stdout.toString()).not.toContain("FAIL");
+    expect(run.exitCode).toBe(0);
+  });
+
+  test("the lock wait plus the upgrade's own timeout fits every deploy project's timeout", () => {
+    const script = readFileSync(join(REPO, "scripts/ci/helm-upgrade.sh"), "utf8");
+    const attempts = Number(/HELM_LOCK_ATTEMPTS:-(\d+)/.exec(script)?.[1]);
+    const interval = Number(/HELM_LOCK_INTERVAL:-(\d+)/.exec(script)?.[1]);
+    expect(attempts).toBeGreaterThan(0);
+    // No sleep after the last attempt.
+    const waitSeconds = (attempts - 1) * interval;
+    const template = JSON.parse(
+      readFileSync(join(REPO, "iac/cdk.out/coffeeshop-staging-cicd.template.json"), "utf8"),
+    );
+    const deploys = Object.values(template.Resources as Record<string, any>).filter(
+      (r) =>
+        r.Type === "AWS::CodeBuild::Project" &&
+        typeof r.Properties.Source.BuildSpec === "string" &&
+        r.Properties.Source.BuildSpec.includes("scripts/ci/helm-upgrade.sh"),
+    );
+    expect(deploys.length).toBeGreaterThan(0);
+    const setupSeconds = 120; // install: fetch and verify kubectl and helm, write the kubeconfig
+    for (const d of deploys) {
+      const commands: string[] = JSON.parse(d.Properties.Source.BuildSpec).phases.build.commands;
+      const helm = commands.find((c) => c.includes("helm-upgrade.sh"))!;
+      const helmSeconds = Number(/--timeout (\d+)m/.exec(helm)?.[1]) * 60;
+      const rollout = commands.find((c) => c.includes("rollout status")) ?? "";
+      const rolloutSeconds = Number(/--timeout=(\d+)s/.exec(rollout)?.[1] ?? 0);
+      expect(helmSeconds, d.Properties.Name).toBeGreaterThan(0);
+      // Waiting must outlast a concurrent holder, whose upgrade is capped by the same
+      // --timeout, or the retry only ever helps with upgrades that were nearly done.
+      expect(waitSeconds, d.Properties.Name).toBeGreaterThan(helmSeconds);
+      const budget = setupSeconds + waitSeconds + helmSeconds + rolloutSeconds;
+      expect(budget, d.Properties.Name).toBeLessThanOrEqual(d.Properties.TimeoutInMinutes * 60);
+    }
+  });
+});
+
 describe("registry", () => {
   test("every sensor named in the phase graph is registered", () => {
     const registered = new Set(sensorIds());
