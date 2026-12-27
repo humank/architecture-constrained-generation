@@ -17,7 +17,7 @@ import { intentFor } from "./intent.ts";
 import { applicablePaths, allPaths, evaluate, planSensors } from "./applicability.ts";
 import { repoRoot } from "./paths.ts";
 import { STATE_MARK } from "./types.ts";
-import type { AcgState, Directive, PhaseDef, ReportResult, SensorFinding } from "./types.ts";
+import type { AcgState, Directive, PhaseDef, PhaseRecord, ReportResult, SensorFinding } from "./types.ts";
 
 export function statusText(root = repoRoot()): string {
   const state = loadState(root);
@@ -406,6 +406,18 @@ export function review(
     : `${phaseId} review recorded: rejected → revising`;
 }
 
+/** Nothing a redo would clear: no findings, no verdict, no recorded lock or skip. */
+function isClean(r: PhaseRecord): boolean {
+  return (
+    !r.completed_at &&
+    !r.blockers?.length &&
+    !r.advisories?.length &&
+    !r.review &&
+    !r.approved_with_lock &&
+    r.skip_reason === undefined
+  );
+}
+
 export function redo(phaseId: string, root = repoRoot(), cascade = true): string[] {
   const state = loadState(root);
   const rec = state.phases[phaseId];
@@ -418,7 +430,11 @@ export function redo(phaseId: string, root = repoRoot(), cascade = true): string
   for (const p of targets) {
     const r = state.phases[p.id];
     if (!r) continue;
-    if (r.state === "pending") continue;
+    // A pending phase can still carry findings or a verdict: report(approved) refused on
+    // sensors records blockers without leaving pending, and review() records a verdict
+    // in any state. Those belong to work the redo throws away (a stale `approved` review
+    // would pass the reviewer gate unseen), so only a clean pending phase is skipped.
+    if (r.state === "pending" && isClean(r)) continue;
     r.state = "pending";
     r.completed_at = null;
     r.blockers = [];
