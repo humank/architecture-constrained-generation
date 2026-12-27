@@ -308,7 +308,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-deploy-role-584518143473-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::584518143473:role/cdk-hnb659fds-cfn-exec-role-584518143473-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/ea8f11e6ce9ab88ba806d0da0d57730bd75e164d83d0e8e6b59c96db819800e5.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-584518143473-us-east-1/3c504a8913cb56bf1ac1d17295f67a6dfbbd5242a893030378cd2bbb98432927.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
